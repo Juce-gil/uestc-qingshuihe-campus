@@ -1,0 +1,152 @@
+{
+  "step": "Complete",
+  "meshes": {
+    "CampusLife_SM_DormLife": {
+      "role": "Atrium",
+      "triangles": 14220,
+      "import_delta": 0
+    },
+    "CampusLife_SM_StudyLife": {
+      "role": "Atrium",
+      "triangles": 26018,
+      "import_delta": 0
+    },
+    "Shores_SM_ShoresSlabs": {
+      "role": "Stone",
+      "triangles": 3692,
+      "import_delta": 0
+    },
+    "Shores_SM_ShoresBronze": {
+      "role": "Bronze",
+      "triangles": 2016,
+      "import_delta": 0
+    },
+    "Shores_SM_ShoresAmber": {
+      "role": "Amber",
+      "triangles": 1008,
+      "import_delta": 0
+    }
+  },
+  "levels": {
+    "Day": {
+      "objects": [
+        {
+          "name": "学知苑 · 织物与桌边陈设",
+          "material": "M_Q_Atrium",
+          "profile": "NoCollision"
+        },
+        {
+          "name": "校园生活 · 研讨室、阅览桌与餐盘",
+          "material": "M_Q_Atrium",
+          "profile": "NoCollision"
+        },
+        {
+          "name": "主楼 · 拼石铺沿与花岗岩球",
+          "material": "M_Q_Stone",
+          "profile": "NoCollision"
+        },
+        {
+          "name": "主楼 · 弧形草坪灯架与拉丝饰边",
+          "material": "M_Q_Bronze",
+          "profile": "NoCollision"
+        },
+        {
+          "name": "主楼 · 暖白弧灯灯罩",
+          "material": "M_Q_Amber",
+          "profile": "NoCollision"
+        }
+      ],
+      "lights": []
+    },
+    "Dusk": {
+      "objects": [
+        {
+          "name": "学知苑 · 织物与桌边陈设",
+          "material": "M_Q_Atrium",
+          "profile": "NoCollision"
+        },
+        {
+          "name": "校园生活 · 研讨室、阅览桌与餐盘",
+          "material": "M_Q_Atrium",
+          "profile": "NoCollision"
+        },
+        {
+          "name": "主楼 · 拼石铺沿与花岗岩球",
+          "material": "M_Q_Stone",
+          "profile": "NoCollision"
+        },
+        {
+          "name": "主楼 · 弧形草坪灯架与拉丝饰边",
+          "material": "M_Q_Bronze",
+          "profile": "NoCollision"
+        },
+        {
+          "name": "主楼 · 暖白弧灯灯罩",
+          "material": "M_Q_Amber",
+          "profile": "NoCollision"
+        }
+      ],
+      "lights": []
+    },
+    "Night": {
+      "objects": [
+        {
+          "name": "学知苑 · 织物与桌边陈设",
+          "material": "M_Q_Atrium_Night",
+          "profile": "NoCollision"
+        },
+        {
+          "name": "校园生活 · 研讨室、阅览桌与餐盘",
+          "material": "M_Q_Atrium_Night",
+          "profile": "NoCollision"
+        },
+        {
+          "name": "主楼 · 拼石铺沿与花岗岩球",
+          "material": "M_Q_Stone_Night",
+          "profile": "NoCollision"
+        },
+        {
+          "name": "主楼 · 弧形草坪灯架与拉丝饰边",
+          "material": "M_Q_Bronze_Night",
+          "profile": "NoCollision"
+        },
+        {
+          "name": "主楼 · 暖白弧灯灯罩",
+          "material": "M_Q_Amber_Night",
+          "profile": "NoCollision"
+        }
+      ],
+      "lights": [
+        "主楼 · 草坪灯 01",
+        "主楼 · 草坪灯 02",
+        "主楼 · 草坪灯 03",
+        "主楼 · 草坪灯 04",
+        "主楼 · 草坪灯 05",
+        "主楼 · 草坪灯 06",
+        "主楼 · 草坪灯 07",
+        "主楼 · 草坪灯 08",
+        "主楼 · 草坪灯 09",
+        "主楼 · 草坪灯 10",
+        "主楼 · 草坪灯 11",
+        "主楼 · 草坪灯 12",
+        "主楼 · 草坪灯 13",
+        "主楼 · 草坪灯 14"
+      ]
+    }
+  },
+  "errors": [],
+  "props": {
+    "bedding_sets": 4,
+    "throws": 3,
+    "book_ledges": 4,
+    "shelf_books": 40,
+    "hardbacks": 64,
+    "desk_lamps": 4,
+    "hanging_bags": 3,
+    "cups": 22,
+    "succulents": 2,
+    "laptops": 6,
+    "notebooks": 20,
+    "trays": 7
+  }
+}

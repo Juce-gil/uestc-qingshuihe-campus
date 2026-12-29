@@ -1,0 +1,41 @@
+{
+  "objects": [
+    {
+      "id": "SM_CampusTrees1",
+      "name": "行道树 · 西南林带",
+      "tri": 141216,
+      "role": "Foliage",
+      "collision": false
+    },
+    {
+      "id": "SM_CampusTrees2",
+      "name": "行道树 · 东南林带",
+      "tri": 175344,
+      "role": "Foliage",
+      "collision": false
+    },
+    {
+      "id": "SM_CampusTrees3",
+      "name": "行道树 · 西北林带",
+      "tri": 74748,
+      "role": "Foliage",
+      "collision": false
+    },
+    {
+      "id": "SM_CampusTrees4",
+      "name": "行道树 · 东北林带",
+      "tri": 128076,
+      "role": "Foliage",
+      "collision": false
+    }
+  ],
+  "cameras": [],
+  "lights": [],
+  "triangles": 519384,
+  "replaces": [
+    "SM_Trees"
+  ],
+  "stems_removed": 42,
+  "triangles_removed": 2016,
+  "note": "按操场面、看台、转弯和入口范围保留外围行道树，单独减少对应的叶簇实例。"
+}

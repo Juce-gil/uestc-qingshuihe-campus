@@ -1,0 +1,62 @@
+{
+  "objects": [
+    {
+      "id": "SM_DormLife",
+      "name": "学知苑 · 织物与桌边陈设",
+      "tri": 14220,
+      "role": "Atrium",
+      "collision": false,
+      "min_triangle_m2": 2.416e-06,
+      "bbox_m": [
+        [
+          183.9513,
+          528.572,
+          0.881
+        ],
+        [
+          189.296,
+          534.1035,
+          2.5539
+        ]
+      ]
+    },
+    {
+      "id": "SM_StudyLife",
+      "name": "校园生活 · 研讨室、阅览桌与餐盘",
+      "tri": 26018,
+      "role": "Atrium",
+      "collision": false,
+      "min_triangle_m2": 4.18e-07,
+      "bbox_m": [
+        [
+          -181.739,
+          -187.0755,
+          1.075
+        ],
+        [
+          293.6665,
+          459.3336,
+          3.6891
+        ]
+      ]
+    }
+  ],
+  "cameras": [],
+  "lights": [],
+  "triangles": 40238,
+  "reference": "Original decorative dressing of unmeasured staged sample interiors. No personal information.",
+  "props": {
+    "bedding_sets": 4,
+    "throws": 3,
+    "book_ledges": 4,
+    "shelf_books": 40,
+    "hardbacks": 64,
+    "desk_lamps": 4,
+    "hanging_bags": 3,
+    "cups": 22,
+    "succulents": 2,
+    "laptops": 6,
+    "notebooks": 20,
+    "trays": 7
+  }
+}

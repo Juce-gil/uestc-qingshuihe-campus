@@ -1,0 +1,385 @@
+{
+  "objects": [
+    {
+      "id": "SM_Walkway",
+      "name": "主楼 · 边道、踏步与嵌石",
+      "tri": 8078,
+      "role": "Stone",
+      "collision": false,
+      "max_distance": 245
+    },
+    {
+      "id": "SM_ParallelPath",
+      "name": "主楼 · 草坪尽端慢行道",
+      "tri": 12,
+      "role": "Tarmac",
+      "collision": false,
+      "max_distance": 245
+    },
+    {
+      "id": "SM_CastSlats",
+      "name": "湖岸与前庭 · 青铜座脚与格栅",
+      "tri": 14744,
+      "role": "Bronze",
+      "collision": false,
+      "max_distance": 155
+    },
+    {
+      "id": "SM_LacquerBench",
+      "name": "湖边 · 木座椅与台板",
+      "tri": 1452,
+      "role": "Cedar",
+      "collision": false,
+      "max_distance": 155
+    },
+    {
+      "id": "SM_DeckWarm",
+      "name": "湖边 · 栈道灯与露台光带",
+      "tri": 608,
+      "role": "Lantern",
+      "collision": false,
+      "max_distance": 155
+    },
+    {
+      "id": "SM_WaterSteps",
+      "name": "湖边 · 驳岸与台阶",
+      "tri": 1152,
+      "role": "Stone",
+      "collision": false,
+      "max_distance": 155
+    },
+    {
+      "id": "SM_Osier",
+      "name": "湖边 · 柳树的枝干",
+      "tri": 11820,
+      "role": "Cedar",
+      "collision": false,
+      "max_distance": 245
+    },
+    {
+      "id": "SM_Fronds",
+      "name": "湖边 · 柳叶与绣线菊",
+      "tri": 94632,
+      "role": "Herbarium",
+      "collision": false,
+      "max_distance": 245
+    },
+    {
+      "id": "SM_Buxus",
+      "name": "主楼 · 绿篱与草花",
+      "tri": 47840,
+      "role": "Herbarium",
+      "collision": false,
+      "max_distance": 245
+    },
+    {
+      "id": "SM_Sedge",
+      "name": "湖边 · 香蒲与水草",
+      "tri": 8748,
+      "role": "Herbarium",
+      "collision": false,
+      "max_distance": 155
+    }
+  ],
+  "cameras": [
+    {
+      "key": "steps",
+      "title": "主楼 · 石阶与窗拱",
+      "eye": [
+        -285.6885986328125,
+        -419.598876953125,
+        1.6710000038146973
+      ],
+      "look": [
+        -286.9248046875,
+        -449.95941162109375,
+        8.720999717712402
+      ],
+      "fov": 71
+    },
+    {
+      "key": "promenade",
+      "title": "主楼 · 芳草灯径",
+      "eye": [
+        -215.11572265625,
+        -466.3475341796875,
+        1.6729999780654907
+      ],
+      "look": [
+        -267.3954162597656,
+        -459.6094665527344,
+        6.309999942779541
+      ],
+      "fov": 78
+    },
+    {
+      "key": "boardwalk",
+      "title": "湖岸 · 柳下长椅",
+      "eye": [
+        159.2158203125,
+        -480.2982177734375,
+        2.1710000038146973
+      ],
+      "look": [
+        164.21824645996094,
+        -478.0356750488281,
+        1.774999976158142
+      ],
+      "fov": 73
+    },
+    {
+      "key": "willow",
+      "title": "东湖 · 柳影",
+      "eye": [
+        138.96267700195312,
+        -482.6505432128906,
+        2.4019999504089355
+      ],
+      "look": [
+        160.55882263183594,
+        -482.0354919433594,
+        3.2839999198913574
+      ],
+      "fov": 77
+    }
+  ],
+  "lights": [
+    {
+      "name": "前庭 · 树池 -1 0",
+      "point": [
+        -262.3360900878906,
+        -458.8450927734375,
+        0.5400000214576721
+      ],
+      "radius": 4.61,
+      "power": 3.55,
+      "source_radius_cm": 32.0,
+      "rgb": [
+        0.737,
+        1.0,
+        0.438
+      ],
+      "max_draw_distance_cm": 8100.0,
+      "night_only": true
+    },
+    {
+      "name": "前庭 · 树池 -1 2",
+      "point": [
+        -253.80528259277344,
+        -465.0351867675781,
+        0.5400000214576721
+      ],
+      "radius": 4.61,
+      "power": 3.55,
+      "source_radius_cm": 32.0,
+      "rgb": [
+        0.737,
+        1.0,
+        0.438
+      ],
+      "max_draw_distance_cm": 8100.0,
+      "night_only": true
+    },
+    {
+      "name": "前庭 · 树池 1 0",
+      "point": [
+        -304.9252624511719,
+        -427.941650390625,
+        0.5400000214576721
+      ],
+      "radius": 4.61,
+      "power": 3.55,
+      "source_radius_cm": 32.0,
+      "rgb": [
+        0.737,
+        1.0,
+        0.438
+      ],
+      "max_draw_distance_cm": 8100.0,
+      "night_only": true
+    },
+    {
+      "name": "前庭 · 树池 1 2",
+      "point": [
+        -313.4560546875,
+        -421.7515563964844,
+        0.5400000214576721
+      ],
+      "radius": 4.61,
+      "power": 3.55,
+      "source_radius_cm": 32.0,
+      "rgb": [
+        0.737,
+        1.0,
+        0.438
+      ],
+      "max_draw_distance_cm": 8100.0,
+      "night_only": true
+    },
+    {
+      "name": "湖岸 · 路灯 01",
+      "point": [
+        168.17459106445312,
+        -488.135009765625,
+        1.0838522911071777
+      ],
+      "power": 4.1,
+      "radius": 3.4,
+      "source_radius_cm": 21.0,
+      "rgb": [
+        1.0,
+        0.702,
+        0.385
+      ],
+      "max_draw_distance_cm": 6850.0,
+      "night_only": true
+    },
+    {
+      "name": "湖岸 · 路灯 02",
+      "point": [
+        170.24588012695312,
+        -485.34600830078125,
+        1.0838522911071777
+      ],
+      "power": 4.1,
+      "radius": 3.4,
+      "source_radius_cm": 21.0,
+      "rgb": [
+        1.0,
+        0.702,
+        0.385
+      ],
+      "max_draw_distance_cm": 6850.0,
+      "night_only": true
+    },
+    {
+      "name": "湖岸 · 路灯 03",
+      "point": [
+        166.1204833984375,
+        -486.6094665527344,
+        1.3245251178741455
+      ],
+      "power": 4.1,
+      "radius": 3.4,
+      "source_radius_cm": 21.0,
+      "rgb": [
+        1.0,
+        0.702,
+        0.385
+      ],
+      "max_draw_distance_cm": 6850.0,
+      "night_only": true
+    },
+    {
+      "name": "湖岸 · 路灯 04",
+      "point": [
+        168.1917724609375,
+        -483.8204650878906,
+        1.3245251178741455
+      ],
+      "power": 4.1,
+      "radius": 3.4,
+      "source_radius_cm": 21.0,
+      "rgb": [
+        1.0,
+        0.702,
+        0.385
+      ],
+      "max_draw_distance_cm": 6850.0,
+      "night_only": true
+    },
+    {
+      "name": "湖岸 · 路灯 05",
+      "point": [
+        164.06637573242188,
+        -485.08392333984375,
+        1.470112681388855
+      ],
+      "power": 4.1,
+      "radius": 3.4,
+      "source_radius_cm": 21.0,
+      "rgb": [
+        1.0,
+        0.702,
+        0.385
+      ],
+      "max_draw_distance_cm": 6850.0,
+      "night_only": true
+    },
+    {
+      "name": "湖岸 · 路灯 06",
+      "point": [
+        166.13766479492188,
+        -482.294921875,
+        1.470112681388855
+      ],
+      "power": 4.1,
+      "radius": 3.4,
+      "source_radius_cm": 21.0,
+      "rgb": [
+        1.0,
+        0.702,
+        0.385
+      ],
+      "max_draw_distance_cm": 6850.0,
+      "night_only": true
+    },
+    {
+      "name": "湖岸 · 路灯 07",
+      "point": [
+        162.01226806640625,
+        -483.55841064453125,
+        1.5127675533294678
+      ],
+      "power": 4.1,
+      "radius": 3.4,
+      "source_radius_cm": 21.0,
+      "rgb": [
+        1.0,
+        0.702,
+        0.385
+      ],
+      "max_draw_distance_cm": 6850.0,
+      "night_only": true
+    },
+    {
+      "name": "湖岸 · 路灯 08",
+      "point": [
+        164.08355712890625,
+        -480.7694091796875,
+        1.5127675533294678
+      ],
+      "power": 4.1,
+      "radius": 3.4,
+      "source_radius_cm": 21.0,
+      "rgb": [
+        1.0,
+        0.702,
+        0.385
+      ],
+      "max_draw_distance_cm": 6850.0,
+      "night_only": true
+    }
+  ],
+  "triangles": 189086,
+  "counts": {
+    "treads": 23,
+    "benches": 5,
+    "plant_tufts": 863,
+    "shrubs": 120,
+    "approach_boards": 44,
+    "garden_lights": 8,
+    "willow_sprays": 1700,
+    "willows": 5,
+    "bulrushes": 67
+  },
+  "source_photos": [
+    5,
+    6,
+    7,
+    9,
+    12
+  ],
+  "metres": true,
+  "collision": false
+}

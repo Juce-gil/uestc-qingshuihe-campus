@@ -1,0 +1,455 @@
+{
+  "objects": [
+    {
+      "id": "SM_PinCourtyard",
+      "name": "品学楼 · 门楣与转角石材",
+      "tri": 12780,
+      "role": "Stone",
+      "collision": false,
+      "max_distance": 218
+    },
+    {
+      "id": "SM_CourtRelief",
+      "name": "品学楼 · 廊灯、窗棂与浮雕",
+      "tri": 13800,
+      "role": "Bronze",
+      "collision": false,
+      "max_distance": 218
+    },
+    {
+      "id": "SM_BasinRim",
+      "name": "品学楼 · 三层花钵纹饰",
+      "tri": 12460,
+      "role": "Bronze",
+      "collision": false,
+      "max_distance": 218
+    },
+    {
+      "id": "SM_BasinPour",
+      "name": "品学楼 · 层叠水面与水滴",
+      "tri": 9968,
+      "role": "Pool",
+      "collision": false,
+      "max_distance": 116
+    },
+    {
+      "id": "SM_HonorBand",
+      "name": "品学楼 · 迎新牌与金边",
+      "tri": 2256,
+      "role": "Court",
+      "collision": false,
+      "max_distance": 218
+    },
+    {
+      "id": "SM_PinLawn",
+      "name": "品学楼 · 绿篱细叶",
+      "tri": 46500,
+      "role": "Orchard",
+      "collision": false,
+      "max_distance": 218
+    },
+    {
+      "id": "SM_PinBranches",
+      "name": "品学楼 · 庭院小乔木与树池",
+      "tri": 18000,
+      "role": "Cedar",
+      "collision": false,
+      "max_distance": 218
+    },
+    {
+      "id": "SM_PinCeiling",
+      "name": "品学楼 · 廊下洗墙灯",
+      "tri": 2448,
+      "role": "Lantern",
+      "collision": false,
+      "max_distance": 218
+    }
+  ],
+  "cameras": [
+    {
+      "key": "welcome",
+      "title": "品学楼 · 迎新牌",
+      "eye": [
+        109.17242323609554,
+        68.40373907359076,
+        2.172
+      ],
+      "look": [
+        188.27753421763276,
+        81.09209831696396,
+        6.552
+      ],
+      "fov": 43.4
+    },
+    {
+      "key": "basin",
+      "title": "品学楼 · 叠水",
+      "eye": [
+        126.2409817642457,
+        77.35825785829213,
+        2.757
+      ],
+      "look": [
+        129.24090915469463,
+        71.73063452340038,
+        1.691
+      ],
+      "fov": 65.4
+    },
+    {
+      "key": "arcade",
+      "title": "品学楼 · 连廊",
+      "eye": [
+        158.49053955078125,
+        69.2324447631836,
+        1.5839999914169312
+      ],
+      "look": [
+        185.63575744628906,
+        78.81013488769531,
+        7.293000221252441
+      ],
+      "fov": 74
+    }
+  ],
+  "lights": [
+    {
+      "name": "校训连廊 · 梁下 00",
+      "point": [
+        184.52365112304688,
+        89.63632202148438,
+        6.5929999351501465
+      ],
+      "power": 34,
+      "radius": 9.51,
+      "source_radius_cm": 45.0,
+      "max_draw_distance_cm": 11200.0,
+      "rgb": [
+        1.0,
+        0.747,
+        0.438
+      ],
+      "night_only": true
+    },
+    {
+      "name": "校训连廊 · 梁下 01",
+      "point": [
+        185.6422882080078,
+        82.31124877929688,
+        6.5929999351501465
+      ],
+      "power": 34,
+      "radius": 9.51,
+      "source_radius_cm": 45.0,
+      "max_draw_distance_cm": 11200.0,
+      "rgb": [
+        1.0,
+        0.747,
+        0.438
+      ],
+      "night_only": true
+    },
+    {
+      "name": "校训连廊 · 梁下 02",
+      "point": [
+        186.5752410888672,
+        76.20207214355469,
+        6.5929999351501465
+      ],
+      "power": 34,
+      "radius": 9.51,
+      "source_radius_cm": 45.0,
+      "max_draw_distance_cm": 11200.0,
+      "rgb": [
+        1.0,
+        0.747,
+        0.438
+      ],
+      "night_only": true
+    },
+    {
+      "name": "校训连廊 · 梁下 03",
+      "point": [
+        187.69387817382812,
+        68.87699890136719,
+        6.5929999351501465
+      ],
+      "power": 34,
+      "radius": 9.51,
+      "source_radius_cm": 45.0,
+      "max_draw_distance_cm": 11200.0,
+      "rgb": [
+        1.0,
+        0.747,
+        0.438
+      ],
+      "night_only": true
+    },
+    {
+      "name": "校训连廊 · 铭文 00",
+      "point": [
+        180.53103637695312,
+        87.31700134277344,
+        10.97700023651123
+      ],
+      "power": 10.33,
+      "radius": 6.52,
+      "source_radius_cm": 63.0,
+      "max_draw_distance_cm": 12900.0,
+      "rgb": [
+        1.0,
+        0.718,
+        0.337
+      ],
+      "night_only": true
+    },
+    {
+      "name": "校训连廊 · 铭文 01",
+      "point": [
+        181.86102294921875,
+        78.60797119140625,
+        10.97700023651123
+      ],
+      "power": 10.33,
+      "radius": 6.52,
+      "source_radius_cm": 63.0,
+      "max_draw_distance_cm": 12900.0,
+      "rgb": [
+        1.0,
+        0.718,
+        0.337
+      ],
+      "night_only": true
+    },
+    {
+      "name": "校训连廊 · 铭文 02",
+      "point": [
+        183.19100952148438,
+        69.89894104003906,
+        10.97700023651123
+      ],
+      "power": 10.33,
+      "radius": 6.52,
+      "source_radius_cm": 63.0,
+      "max_draw_distance_cm": 12900.0,
+      "rgb": [
+        1.0,
+        0.718,
+        0.337
+      ],
+      "night_only": true
+    },
+    {
+      "name": "校训连廊 · 喷泉 00",
+      "point": [
+        128.64947509765625,
+        69.35437774658203,
+        1.0889999866485596
+      ],
+      "power": 4.83,
+      "radius": 4.736,
+      "source_radius_cm": 24.0,
+      "rgb": [
+        0.631,
+        0.841,
+        1.0
+      ],
+      "max_draw_distance_cm": 6450.0,
+      "night_only": true
+    },
+    {
+      "name": "校训连廊 · 喷泉 02",
+      "point": [
+        127.2138900756836,
+        73.47630310058594,
+        1.0889999866485596
+      ],
+      "power": 4.83,
+      "radius": 4.736,
+      "source_radius_cm": 24.0,
+      "rgb": [
+        0.631,
+        0.841,
+        1.0
+      ],
+      "max_draw_distance_cm": 6450.0,
+      "night_only": true
+    },
+    {
+      "name": "校训连廊 · 喷泉 04",
+      "point": [
+        131.50137329101562,
+        72.6585922241211,
+        1.0889999866485596
+      ],
+      "power": 4.83,
+      "radius": 4.736,
+      "source_radius_cm": 24.0,
+      "rgb": [
+        0.631,
+        0.841,
+        1.0
+      ],
+      "max_draw_distance_cm": 6450.0,
+      "night_only": true
+    },
+    {
+      "name": "校训连廊 · 沿灯 -1 00",
+      "point": [
+        172.99490356445312,
+        88.32891845703125,
+        0.7910000085830688
+      ],
+      "power": 3.09,
+      "radius": 3.02,
+      "source_radius_cm": 17.0,
+      "rgb": [
+        1.0,
+        0.695,
+        0.332
+      ],
+      "max_draw_distance_cm": 5650.0,
+      "night_only": true
+    },
+    {
+      "name": "校训连廊 · 沿灯 -1 02",
+      "point": [
+        160.16563415527344,
+        86.36972045898438,
+        0.7910000085830688
+      ],
+      "power": 3.09,
+      "radius": 3.02,
+      "source_radius_cm": 17.0,
+      "rgb": [
+        1.0,
+        0.695,
+        0.332
+      ],
+      "max_draw_distance_cm": 5650.0,
+      "night_only": true
+    },
+    {
+      "name": "校训连廊 · 沿灯 -1 04",
+      "point": [
+        147.3363800048828,
+        84.4105224609375,
+        0.7910000085830688
+      ],
+      "power": 3.09,
+      "radius": 3.02,
+      "source_radius_cm": 17.0,
+      "rgb": [
+        1.0,
+        0.695,
+        0.332
+      ],
+      "max_draw_distance_cm": 5650.0,
+      "night_only": true
+    },
+    {
+      "name": "校训连廊 · 沿灯 -1 06",
+      "point": [
+        134.50711059570312,
+        82.45132446289062,
+        0.7910000085830688
+      ],
+      "power": 3.09,
+      "radius": 3.02,
+      "source_radius_cm": 17.0,
+      "rgb": [
+        1.0,
+        0.695,
+        0.332
+      ],
+      "max_draw_distance_cm": 5650.0,
+      "night_only": true
+    },
+    {
+      "name": "校训连廊 · 沿灯 1 00",
+      "point": [
+        176.30038452148438,
+        66.68386840820312,
+        0.7910000085830688
+      ],
+      "power": 3.09,
+      "radius": 3.02,
+      "source_radius_cm": 17.0,
+      "rgb": [
+        1.0,
+        0.695,
+        0.332
+      ],
+      "max_draw_distance_cm": 5650.0,
+      "night_only": true
+    },
+    {
+      "name": "校训连廊 · 沿灯 1 02",
+      "point": [
+        163.4711151123047,
+        64.72467041015625,
+        0.7910000085830688
+      ],
+      "power": 3.09,
+      "radius": 3.02,
+      "source_radius_cm": 17.0,
+      "rgb": [
+        1.0,
+        0.695,
+        0.332
+      ],
+      "max_draw_distance_cm": 5650.0,
+      "night_only": true
+    },
+    {
+      "name": "校训连廊 · 沿灯 1 04",
+      "point": [
+        150.64186096191406,
+        62.76547622680664,
+        0.7910000085830688
+      ],
+      "power": 3.09,
+      "radius": 3.02,
+      "source_radius_cm": 17.0,
+      "rgb": [
+        1.0,
+        0.695,
+        0.332
+      ],
+      "max_draw_distance_cm": 5650.0,
+      "night_only": true
+    },
+    {
+      "name": "校训连廊 · 沿灯 1 06",
+      "point": [
+        137.81259155273438,
+        60.806278228759766,
+        0.7910000085830688
+      ],
+      "power": 3.09,
+      "radius": 3.02,
+      "source_radius_cm": 17.0,
+      "rgb": [
+        1.0,
+        0.695,
+        0.332
+      ],
+      "max_draw_distance_cm": 5650.0,
+      "night_only": true
+    }
+  ],
+  "triangles": 118212,
+  "counts": {
+    "glazed_bays": 9,
+    "stone_windows": 32,
+    "carvings": 250,
+    "spills": 52,
+    "paving_grates": 16,
+    "courtyard_trees": 5
+  },
+  "source_photos": [
+    10
+  ],
+  "metres": true,
+  "collision": false
+}

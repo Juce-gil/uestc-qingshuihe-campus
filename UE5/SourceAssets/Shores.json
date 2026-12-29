@@ -1,0 +1,347 @@
+{
+  "objects": [
+    {
+      "id": "SM_ShoresSlabs",
+      "name": "主楼 · 拼石铺沿与花岗岩球",
+      "tri": 3692,
+      "role": "Stone",
+      "collision": false
+    },
+    {
+      "id": "SM_ShoresBronze",
+      "name": "主楼 · 弧形草坪灯架与拉丝饰边",
+      "tri": 2016,
+      "role": "Bronze",
+      "collision": false
+    },
+    {
+      "id": "SM_ShoresAmber",
+      "name": "主楼 · 暖白弧灯灯罩",
+      "tri": 1008,
+      "role": "Amber",
+      "collision": false
+    }
+  ],
+  "cameras": [],
+  "lights": [
+    {
+      "name": "主楼 · 草坪灯 01",
+      "point": [
+        -227.06093,
+        -464.65063,
+        0.658
+      ],
+      "power": 2.65,
+      "radius": 2.36,
+      "rgb": [
+        1.0,
+        0.842,
+        0.625
+      ],
+      "night_only": true,
+      "source_radius_cm": 11.0,
+      "max_draw_distance_cm": 6400.0
+    },
+    {
+      "name": "主楼 · 草坪灯 02",
+      "point": [
+        -230.84879,
+        -461.9021,
+        0.658
+      ],
+      "power": 2.65,
+      "radius": 2.36,
+      "rgb": [
+        1.0,
+        0.842,
+        0.625
+      ],
+      "night_only": true,
+      "source_radius_cm": 11.0,
+      "max_draw_distance_cm": 6400.0
+    },
+    {
+      "name": "主楼 · 草坪灯 03",
+      "point": [
+        -234.63666,
+        -459.15353,
+        0.658
+      ],
+      "power": 2.65,
+      "radius": 2.36,
+      "rgb": [
+        1.0,
+        0.842,
+        0.625
+      ],
+      "night_only": true,
+      "source_radius_cm": 11.0,
+      "max_draw_distance_cm": 6400.0
+    },
+    {
+      "name": "主楼 · 草坪灯 04",
+      "point": [
+        -238.22217,
+        -456.55182,
+        0.658
+      ],
+      "power": 2.65,
+      "radius": 2.36,
+      "rgb": [
+        1.0,
+        0.842,
+        0.625
+      ],
+      "night_only": true,
+      "source_radius_cm": 11.0,
+      "max_draw_distance_cm": 6400.0
+    },
+    {
+      "name": "主楼 · 草坪灯 05",
+      "point": [
+        -241.88441,
+        -453.7153,
+        0.869
+      ],
+      "power": 2.65,
+      "radius": 2.36,
+      "rgb": [
+        1.0,
+        0.842,
+        0.625
+      ],
+      "night_only": true,
+      "source_radius_cm": 11.0,
+      "max_draw_distance_cm": 6400.0
+    },
+    {
+      "name": "主楼 · 草坪灯 06",
+      "point": [
+        -245.88271,
+        -450.81406,
+        0.869
+      ],
+      "power": 2.65,
+      "radius": 2.36,
+      "rgb": [
+        1.0,
+        0.842,
+        0.625
+      ],
+      "night_only": true,
+      "source_radius_cm": 11.0,
+      "max_draw_distance_cm": 6400.0
+    },
+    {
+      "name": "主楼 · 草坪灯 07",
+      "point": [
+        -249.88101,
+        -447.91281,
+        0.869
+      ],
+      "power": 2.65,
+      "radius": 2.36,
+      "rgb": [
+        1.0,
+        0.842,
+        0.625
+      ],
+      "night_only": true,
+      "source_radius_cm": 11.0,
+      "max_draw_distance_cm": 6400.0
+    },
+    {
+      "name": "主楼 · 草坪灯 08",
+      "point": [
+        -222.93576,
+        -458.96561,
+        0.658
+      ],
+      "power": 2.65,
+      "radius": 2.36,
+      "rgb": [
+        1.0,
+        0.842,
+        0.625
+      ],
+      "night_only": true,
+      "source_radius_cm": 11.0,
+      "max_draw_distance_cm": 6400.0
+    },
+    {
+      "name": "主楼 · 草坪灯 09",
+      "point": [
+        -226.72363,
+        -456.21704,
+        0.658
+      ],
+      "power": 2.65,
+      "radius": 2.36,
+      "rgb": [
+        1.0,
+        0.842,
+        0.625
+      ],
+      "night_only": true,
+      "source_radius_cm": 11.0,
+      "max_draw_distance_cm": 6400.0
+    },
+    {
+      "name": "主楼 · 草坪灯 10",
+      "point": [
+        -230.51149,
+        -453.46851,
+        0.658
+      ],
+      "power": 2.65,
+      "radius": 2.36,
+      "rgb": [
+        1.0,
+        0.842,
+        0.625
+      ],
+      "night_only": true,
+      "source_radius_cm": 11.0,
+      "max_draw_distance_cm": 6400.0
+    },
+    {
+      "name": "主楼 · 草坪灯 11",
+      "point": [
+        -234.09702,
+        -450.86679,
+        0.658
+      ],
+      "power": 2.65,
+      "radius": 2.36,
+      "rgb": [
+        1.0,
+        0.842,
+        0.625
+      ],
+      "night_only": true,
+      "source_radius_cm": 11.0,
+      "max_draw_distance_cm": 6400.0
+    },
+    {
+      "name": "主楼 · 草坪灯 12",
+      "point": [
+        -237.92957,
+        -448.26498,
+        0.869
+      ],
+      "power": 2.65,
+      "radius": 2.36,
+      "rgb": [
+        1.0,
+        0.842,
+        0.625
+      ],
+      "night_only": true,
+      "source_radius_cm": 11.0,
+      "max_draw_distance_cm": 6400.0
+    },
+    {
+      "name": "主楼 · 草坪灯 13",
+      "point": [
+        -241.92787,
+        -445.36374,
+        0.869
+      ],
+      "power": 2.65,
+      "radius": 2.36,
+      "rgb": [
+        1.0,
+        0.842,
+        0.625
+      ],
+      "night_only": true,
+      "source_radius_cm": 11.0,
+      "max_draw_distance_cm": 6400.0
+    },
+    {
+      "name": "主楼 · 草坪灯 14",
+      "point": [
+        -245.92616,
+        -442.46249,
+        0.869
+      ],
+      "power": 2.65,
+      "radius": 2.36,
+      "rgb": [
+        1.0,
+        0.842,
+        0.625
+      ],
+      "night_only": true,
+      "source_radius_cm": 11.0,
+      "max_draw_distance_cm": 6400.0
+    }
+  ],
+  "triangles": 6716,
+  "source_photo": 6,
+  "fixture_count": 14,
+  "stone_spheres": 2,
+  "metal_posts": 2,
+  "night_only_lights": true,
+  "collision": false,
+  "frame_residual_m": 0.00028,
+  "min_lamp_to_existing_tree_m": 3.511,
+  "side_preview_centers_1920": [
+    [
+      242,
+      865
+    ],
+    [
+      531,
+      839
+    ],
+    [
+      736,
+      820
+    ],
+    [
+      882,
+      807
+    ],
+    [
+      1005,
+      788
+    ],
+    [
+      1105,
+      780
+    ],
+    [
+      1186,
+      773
+    ],
+    [
+      547,
+      916
+    ],
+    [
+      846,
+      872
+    ],
+    [
+      1040,
+      844
+    ],
+    [
+      1169,
+      825
+    ],
+    [
+      1263,
+      800
+    ],
+    [
+      1345,
+      789
+    ],
+    [
+      1410,
+      781
+    ]
+  ]
+}

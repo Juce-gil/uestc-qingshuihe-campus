@@ -1,0 +1,24 @@
+{
+  "step": "Complete",
+  "levels": {
+    "Day": {
+      "actors": 4,
+      "lights": 0
+    },
+    "Dusk": {
+      "actors": 4,
+      "lights": 0
+    },
+    "Night": {
+      "actors": 4,
+      "lights": 2
+    }
+  },
+  "errors": [],
+  "meshes": {
+    "SM_PlazaBronze": 620,
+    "SM_PlazaFoliage": 5136,
+    "SM_PlazaLights": 96,
+    "SM_PlazaStone": 1816
+  }
+}

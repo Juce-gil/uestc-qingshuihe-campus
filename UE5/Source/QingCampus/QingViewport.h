@@ -1,0 +1,129 @@
+#pragma once
+
+#include "CoreMinimal.h"
+#include "Engine/GameViewportClient.h"
+#include "QingViewport.generated.h"
+
+class UCanvas;
+class UTexture2D;
+struct FCompositeFont;
+class AQingCrowd;
+
+struct FQingPlace
+{
+    FString Code;
+    FString Title;
+    FString Key;
+    FString Group;
+    FVector Position=FVector::ZeroVector;
+    FRotator Angle=FRotator::ZeroRotator;
+    float Fov=90.f;
+    bool bQuiet=false;
+};
+
+struct FQingHit
+{
+    FVector2D A;
+    FVector2D B;
+    int32 Action=INDEX_NONE;
+    bool Contains(const FVector2D& V) const {return V.X>=A.X && V.X<B.X && V.Y>=A.Y && V.Y<B.Y;}
+};
+
+enum class EQingPage : uint8 { Live, Home, Guide, Keys, Prefs, Exit };
+
+namespace QingCmd
+{
+    constexpr int32 Resume=1, Guide=2, Controls=3, Prefs=4, Exit=5, Back=6, Quit=7, Leave=8, HideHints=9, Jump=10;
+    constexpr int32 ShiftLeft=11, ShiftRight=12, Prev=13, Next=14, Reset=15, Detail=16;
+    constexpr int32 Scene=20, Mode=30, Pace=40, Quality=50, Look=60, People=70, Hint=80, Reverse=90;
+    constexpr int32 Light=100, Place=110, Pin=200;
+}
+
+UCLASS(Transient)
+class QINGCAMPUS_API UQingViewport : public UGameViewportClient
+{
+    GENERATED_BODY()
+public:
+    virtual void Tick(float DeltaTime) override;
+    virtual bool InputKey(const FInputKeyEventArgs& Event) override;
+    virtual bool InputAxis(FViewport* In, FInputDeviceId Device, FKey Key, float Delta, float DeltaTime, int32 Samples=1, bool bGamepad=false) override;
+    virtual void PostRender(UCanvas* Canvas) override;
+#if UE_ALLOW_EXEC_COMMANDS
+    virtual bool Exec(UWorld* InWorld, const TCHAR* Cmd, FOutputDevice& Ar) override;
+#endif
+private:
+    EQingPage Page=EQingPage::Live;
+    UPROPERTY(Transient)
+    TObjectPtr<UTexture2D> Plan;
+    UPROPERTY(Transient)
+    TObjectPtr<UTexture2D> Card;
+    TSharedPtr<FCompositeFont> Face;
+    TSharedPtr<FCompositeFont> Latin;
+    TWeakObjectPtr<APawn> BoundPawn;
+    TWeakObjectPtr<AQingCrowd> Crowd;
+    TArray<FQingPlace> Places;
+    TArray<FQingHit> Hits;
+    TArray<int32> Order;
+    int32 Focus=1;
+    int32 Hover=INDEX_NONE;
+    int32 Index=0;
+    int32 Offset=0;
+    int32 Tone=0;
+    int32 Pace=1;
+    int32 Quality=1;
+    int32 Gain=2;
+    int32 Density=2;
+    int32 Hints=1;
+    int32 Invert=0;
+    int32 Brightness=1;
+    float BaseGamma=2.2f;
+    int32 Requested=-1;
+    int32 QueuePace=-1;
+    int32 PendingArrival=-1;
+    FQingPlace Anchor;
+    bool bHaveAnchor=false;
+    bool bFlight=false;
+    bool bStarted=false;
+    bool bCaptureLock=false;
+    bool bWaiting=false;
+    bool bQuickMap=false;
+    bool bDevHide=false;
+    bool bSaving=true;
+    bool bPreviouslyPaused=false;
+    float WorldAge=0.f;
+    float TipAge=0.f;
+    float MapScale=1.f;
+    FVector2D Padding=FVector2D::ZeroVector;
+    FVector2D LastPointer=FVector2D(-1,-1);
+    FString Notice;
+    FString Nearest;
+    FString LastMessage;
+    FString CardCode;
+    double LastPlaceAt=0.;
+    TSet<FKey> Held;
+    int32 TrialFrame=0;
+    TMultiMap<int32,FString> Trials;
+    void Trial();
+    void LogState() const;
+    void Setup();
+    void Store() const;
+    void PageTo(EQingPage Target);
+    void Announce(const FString& Message);
+    void Position();
+    void Pick(int32 Id);
+    void Perform(int32 Action);
+    void SetDrive(int32 NewSpeed);
+    void SetGraphics(int32 Preset);
+    void SetBrightness(int32 Preset);
+    void Travel(int32 When,bool Flight, int32 Destination=-1);
+    void Locate(const FQingPlace& Target);
+    void BindPawn(APawn* Pawn);
+    bool Navigate(FKey Key);
+    int32 Hit(const FVector2D& At) const;
+    FVector2D Pointer() const;
+    void AdjustFocus(int32 Step);
+    void AdjustLine(int32 Step);
+    void CheckCrowd();
+    int32 PlaceIndex(const FString& Key) const;
+    void PushHit(float X,float Y,float W,float H,int32 Action,bool bKeyboard=true);
+};

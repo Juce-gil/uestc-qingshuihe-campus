@@ -1,0 +1,33 @@
+{
+  "frames": 1440,
+  "scenes": {
+    "Day": {
+      "frames": 924,
+      "cuts": 11,
+      "start": 0
+    },
+    "Dusk": {
+      "frames": 216,
+      "cuts": 2,
+      "start": 924
+    },
+    "Night": {
+      "frames": 300,
+      "cuts": 3,
+      "start": 1140
+    }
+  },
+  "fps": 24,
+  "size": [
+    1920,
+    1080
+  ],
+  "sound": "silent",
+  "expected_seconds": 60.0,
+  "shots": 16,
+  "different_frame_signatures": 1440,
+  "bytes": 79642287,
+  "readback_frames": 1440,
+  "readback_fps": 24.0,
+  "sha256": "204bb6b4493e7fbf13c192d833912f65063fe0eb83a45258183cb3ea33f90c67"
+}

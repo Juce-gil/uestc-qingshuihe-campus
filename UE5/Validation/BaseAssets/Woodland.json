@@ -1,0 +1,38 @@
+{
+  "maps": {
+    "Day": {
+      "count": 11046,
+      "types": 13,
+      "motto": 1
+    },
+    "Dusk": {
+      "count": 11046,
+      "types": 13,
+      "motto": 1
+    },
+    "Night": {
+      "count": 11046,
+      "types": 13,
+      "motto": 1
+    }
+  },
+  "errors": [],
+  "step": "Complete",
+  "meshes": {
+    "SM_GroveFringe01": 2152,
+    "SM_GroveFringe02": 2152,
+    "SM_GroveFringe03": 2152,
+    "SM_GroveFringe04": 2152,
+    "SM_GroveFringe05": 2152,
+    "SM_GroveFringe06": 2152,
+    "SM_GroveFringe07": 2152,
+    "SM_GroveFringe08": 2152,
+    "SM_GroveFringe09": 2152,
+    "SM_GroveFringe10": 2152,
+    "SM_VergeGrass01": 1119,
+    "SM_VergeGrass02": 1134,
+    "SM_VergeGrass03": 1122
+  },
+  "trees": 10425,
+  "tufts": 621
+}

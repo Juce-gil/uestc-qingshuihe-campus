@@ -1,0 +1,24 @@
+{
+  "phase": "Saved /Game/Qing/Maps/Campus",
+  "errors": [],
+  "warnings": [],
+  "batches": {
+    "DIN.fbx": 4,
+    "DOR.fbx": 8,
+    "LIB.fbx": 7,
+    "LIR.fbx": 6,
+    "PIN.fbx": 6,
+    "Shells.fbx": 178,
+    "Site.fbx": 26,
+    "Trees.fbx": 3
+  },
+  "centimeters_per_imported_meter": 99.99999977019732,
+  "anchor_error_m": 4.504037637946049e-05,
+  "swapped_xy": false,
+  "sign": [
+    1,
+    -1
+  ],
+  "photo_cameras": 12,
+  "objects": 238
+}

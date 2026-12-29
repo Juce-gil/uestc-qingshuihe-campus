@@ -1,0 +1,735 @@
+{
+  "objects": [
+    {
+      "id": "SM_TrailMetal",
+      "name": "湖畔 · 灯龛与铜制防眩罩",
+      "tri": 3672,
+      "role": "Bronze",
+      "collision": false,
+      "shadow": false
+    },
+    {
+      "id": "SM_TrailLamps",
+      "name": "湖畔 · 低位引导灯",
+      "tri": 612,
+      "role": "Amber",
+      "collision": false,
+      "shadow": false
+    }
+  ],
+  "cameras": [],
+  "lights": [
+    {
+      "name": "西湖栈桥灯 · 01",
+      "point": [
+        -358.0416259765625,
+        -27.53886604309082,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 2.72,
+      "radius": 3.71,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "西湖栈桥灯 · 02",
+      "point": [
+        -361.418212890625,
+        -26.03110122680664,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 2.72,
+      "radius": 3.71,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "西湖栈桥灯 · 03",
+      "point": [
+        -366.3713073730469,
+        -26.923786163330078,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 2.72,
+      "radius": 3.71,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "西湖栈桥灯 · 04",
+      "point": [
+        -371.3243713378906,
+        -27.816471099853516,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 2.72,
+      "radius": 3.71,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "西湖栈桥灯 · 05",
+      "point": [
+        -376.2774658203125,
+        -28.709156036376953,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 2.72,
+      "radius": 3.71,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "西湖栈桥灯 · 06",
+      "point": [
+        -381.2305603027344,
+        -29.60184097290039,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 2.72,
+      "radius": 3.71,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "西湖栈桥灯 · 07",
+      "point": [
+        -386.1836242675781,
+        -30.494525909423828,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 2.72,
+      "radius": 3.71,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "西湖栈桥灯 · 08",
+      "point": [
+        -391.13671875,
+        -31.387210845947266,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 2.72,
+      "radius": 3.71,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "西湖栈桥灯 · 09",
+      "point": [
+        -396.08978271484375,
+        -32.2798957824707,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 2.72,
+      "radius": 3.71,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "西湖栈桥灯 · 10",
+      "point": [
+        -401.0428771972656,
+        -33.17258071899414,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 2.72,
+      "radius": 3.71,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "西湖栈桥灯 · 11",
+      "point": [
+        -404.98699951171875,
+        -33.45905685424805,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 2.72,
+      "radius": 3.71,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "西湖栈桥灯 · 12",
+      "point": [
+        -305.0172424316406,
+        -50.149784088134766,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 2.72,
+      "radius": 3.71,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "西湖栈桥灯 · 13",
+      "point": [
+        -309.6488952636719,
+        -47.7052116394043,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 2.72,
+      "radius": 3.71,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "西湖栈桥灯 · 14",
+      "point": [
+        -314.28057861328125,
+        -45.26063537597656,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 2.72,
+      "radius": 3.71,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "西湖栈桥灯 · 15",
+      "point": [
+        -318.9122314453125,
+        -42.816062927246094,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 2.72,
+      "radius": 3.71,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "红栏灯 · 01",
+      "point": [
+        -212.5259246826172,
+        395.018798828125,
+        0.9089999794960022
+      ],
+      "rgb": [
+        1.0,
+        0.571,
+        0.31
+      ],
+      "power": 4.5,
+      "radius": 4.96,
+      "source_radius_cm": 24.0,
+      "max_draw_distance_cm": 12800.0,
+      "night_only": true,
+      "specular": 0.22
+    },
+    {
+      "name": "红栏灯 · 02",
+      "point": [
+        -215.4983673095703,
+        387.3589172363281,
+        0.9089999794960022
+      ],
+      "rgb": [
+        1.0,
+        0.571,
+        0.31
+      ],
+      "power": 4.5,
+      "radius": 4.96,
+      "source_radius_cm": 24.0,
+      "max_draw_distance_cm": 12800.0,
+      "night_only": true,
+      "specular": 0.22
+    },
+    {
+      "name": "红栏灯 · 03",
+      "point": [
+        -218.47080993652344,
+        379.6990966796875,
+        0.9089999794960022
+      ],
+      "rgb": [
+        1.0,
+        0.571,
+        0.31
+      ],
+      "power": 4.5,
+      "radius": 4.96,
+      "source_radius_cm": 24.0,
+      "max_draw_distance_cm": 12800.0,
+      "night_only": true,
+      "specular": 0.22
+    },
+    {
+      "name": "红栏灯 · 04",
+      "point": [
+        -221.4432373046875,
+        372.03924560546875,
+        0.9089999794960022
+      ],
+      "rgb": [
+        1.0,
+        0.571,
+        0.31
+      ],
+      "power": 4.5,
+      "radius": 4.96,
+      "source_radius_cm": 24.0,
+      "max_draw_distance_cm": 12800.0,
+      "night_only": true,
+      "specular": 0.22
+    },
+    {
+      "name": "红栏灯 · 05",
+      "point": [
+        -224.41566467285156,
+        364.37939453125,
+        0.9089999794960022
+      ],
+      "rgb": [
+        1.0,
+        0.571,
+        0.31
+      ],
+      "power": 4.5,
+      "radius": 4.96,
+      "source_radius_cm": 24.0,
+      "max_draw_distance_cm": 12800.0,
+      "night_only": true,
+      "specular": 0.22
+    },
+    {
+      "name": "红栏灯 · 06",
+      "point": [
+        -227.38812255859375,
+        356.71954345703125,
+        0.9089999794960022
+      ],
+      "rgb": [
+        1.0,
+        0.571,
+        0.31
+      ],
+      "power": 4.5,
+      "radius": 4.96,
+      "source_radius_cm": 24.0,
+      "max_draw_distance_cm": 12800.0,
+      "night_only": true,
+      "specular": 0.22
+    },
+    {
+      "name": "红栏灯 · 07",
+      "point": [
+        -230.36058044433594,
+        349.0596923828125,
+        0.9089999794960022
+      ],
+      "rgb": [
+        1.0,
+        0.571,
+        0.31
+      ],
+      "power": 4.5,
+      "radius": 4.96,
+      "source_radius_cm": 24.0,
+      "max_draw_distance_cm": 12800.0,
+      "night_only": true,
+      "specular": 0.22
+    },
+    {
+      "name": "红栏灯 · 08",
+      "point": [
+        -233.3330078125,
+        341.3998718261719,
+        0.9089999794960022
+      ],
+      "rgb": [
+        1.0,
+        0.571,
+        0.31
+      ],
+      "power": 4.5,
+      "radius": 4.96,
+      "source_radius_cm": 24.0,
+      "max_draw_distance_cm": 12800.0,
+      "night_only": true,
+      "specular": 0.22
+    },
+    {
+      "name": "红栏灯 · 09",
+      "point": [
+        -236.30543518066406,
+        333.7400207519531,
+        0.9089999794960022
+      ],
+      "rgb": [
+        1.0,
+        0.571,
+        0.31
+      ],
+      "power": 4.5,
+      "radius": 4.96,
+      "source_radius_cm": 24.0,
+      "max_draw_distance_cm": 12800.0,
+      "night_only": true,
+      "specular": 0.22
+    },
+    {
+      "name": "红栏灯 · 10",
+      "point": [
+        -239.2778778076172,
+        326.0801696777344,
+        0.9089999794960022
+      ],
+      "rgb": [
+        1.0,
+        0.571,
+        0.31
+      ],
+      "power": 4.5,
+      "radius": 4.96,
+      "source_radius_cm": 24.0,
+      "max_draw_distance_cm": 12800.0,
+      "night_only": true,
+      "specular": 0.22
+    },
+    {
+      "name": "红栏灯 · 11",
+      "point": [
+        -242.2503204345703,
+        318.4203186035156,
+        0.9089999794960022
+      ],
+      "rgb": [
+        1.0,
+        0.571,
+        0.31
+      ],
+      "power": 4.5,
+      "radius": 4.96,
+      "source_radius_cm": 24.0,
+      "max_draw_distance_cm": 12800.0,
+      "night_only": true,
+      "specular": 0.22
+    },
+    {
+      "name": "银杏步桥灯 · 01",
+      "point": [
+        105.52774047851562,
+        24.735366821289062,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 3.1,
+      "radius": 3.93,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "银杏步桥灯 · 02",
+      "point": [
+        104.56071472167969,
+        31.525848388671875,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 3.1,
+      "radius": 3.93,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "银杏步桥灯 · 03",
+      "point": [
+        114.01314544677734,
+        32.10649871826172,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 3.1,
+      "radius": 3.93,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "银杏步桥灯 · 04",
+      "point": [
+        115.11421203613281,
+        24.855932235717773,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 3.1,
+      "radius": 3.93,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "银杏步桥灯 · 05",
+      "point": [
+        116.21527862548828,
+        17.605361938476562,
+        0.9829999804496765
+      ],
+      "rgb": [
+        1.0,
+        0.64,
+        0.32
+      ],
+      "power": 3.1,
+      "radius": 3.93,
+      "source_radius_cm": 25.0,
+      "max_draw_distance_cm": 10800.0,
+      "night_only": true,
+      "specular": 0.095
+    },
+    {
+      "name": "荷塘 · 月光 01",
+      "point": [
+        -409.9700012207031,
+        -112.66999816894531,
+        4.079999923706055
+      ],
+      "rgb": [
+        0.51,
+        0.754,
+        1.0
+      ],
+      "power": 39.0,
+      "radius": 9.3,
+      "source_radius_cm": 92.0,
+      "max_draw_distance_cm": 7800.0,
+      "night_only": true,
+      "specular": 0.066
+    },
+    {
+      "name": "荷塘 · 月光 02",
+      "point": [
+        -414.42999267578125,
+        -122.5,
+        4.739999771118164
+      ],
+      "rgb": [
+        0.51,
+        0.754,
+        1.0
+      ],
+      "power": 39.0,
+      "radius": 9.3,
+      "source_radius_cm": 92.0,
+      "max_draw_distance_cm": 7800.0,
+      "night_only": true,
+      "specular": 0.066
+    },
+    {
+      "name": "荷塘 · 月光 03",
+      "point": [
+        -406.3699951171875,
+        -104.2699966430664,
+        4.619999885559082
+      ],
+      "rgb": [
+        0.51,
+        0.754,
+        1.0
+      ],
+      "power": 39.0,
+      "radius": 9.3,
+      "source_radius_cm": 92.0,
+      "max_draw_distance_cm": 7800.0,
+      "night_only": true,
+      "specular": 0.066
+    },
+    {
+      "name": "浅岸 · 倒影 01",
+      "point": [
+        -362.7099914550781,
+        -29.1200008392334,
+        4.380000114440918
+      ],
+      "rgb": [
+        0.51,
+        0.78,
+        1.0
+      ],
+      "power": 18.0,
+      "radius": 8.7,
+      "source_radius_cm": 84.0,
+      "max_draw_distance_cm": 11200.0,
+      "night_only": true,
+      "specular": 0.081
+    },
+    {
+      "name": "浅岸 · 倒影 02",
+      "point": [
+        -321.42999267578125,
+        -43.31999969482422,
+        4.559999942779541
+      ],
+      "rgb": [
+        0.51,
+        0.78,
+        1.0
+      ],
+      "power": 18.0,
+      "radius": 8.7,
+      "source_radius_cm": 84.0,
+      "max_draw_distance_cm": 11200.0,
+      "night_only": true,
+      "specular": 0.081
+    },
+    {
+      "name": "浅岸 · 倒影 03",
+      "point": [
+        -381.6499938964844,
+        -31.399999618530273,
+        5.5
+      ],
+      "rgb": [
+        0.51,
+        0.78,
+        1.0
+      ],
+      "power": 18.0,
+      "radius": 8.7,
+      "source_radius_cm": 84.0,
+      "max_draw_distance_cm": 11200.0,
+      "night_only": true,
+      "specular": 0.081
+    }
+  ],
+  "triangles": 4284,
+  "replaces": [],
+  "features": {
+    "westwalk": 30,
+    "canal": 11,
+    "ginkgo": 10,
+    "night_only": 37
+  },
+  "note": "低位铜灯及夜间补光由游戏画面推定，不作为实地照明记录。"
+}

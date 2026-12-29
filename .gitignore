@@ -1,0 +1,27 @@
+# Unreal Engine local build outputs
+**/Binaries/
+**/Build/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+**/Content/Developers/
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.VC.db
+*.log
+*.pdb
+*.tmp
+*.pyc
+__pycache__/
+Thumbs.db
+.DS_Store
+*.zip
+*.blend1
+.env
+.env.*
+# Raw exports are included in the Creator release
+*.blend
+*.fbx

@@ -1,0 +1,44 @@
+{
+  "errors": [],
+  "new_details": {
+    "bicycles": 9,
+    "benches": 10,
+    "litter_stations": 4,
+    "refinished_futsal": 4,
+    "refinished_tennis": 21,
+    "drifting_clusters": 43,
+    "leaves_per_cluster": 5
+  },
+  "levels": {
+    "Day": {
+      "field_lights": 0,
+      "scenic_actors": 51,
+      "camera_count": 5,
+      "leaf_tracks": 43
+    },
+    "Dusk": {
+      "field_lights": 0,
+      "scenic_actors": 51,
+      "camera_count": 5,
+      "leaf_tracks": 43
+    },
+    "Night": {
+      "field_lights": 24,
+      "scenic_actors": 51,
+      "camera_count": 5,
+      "leaf_tracks": 43
+    }
+  },
+  "step": "Complete",
+  "meshes": {
+    "SM_Astro": 9414,
+    "SM_CollegeCycles": 18828,
+    "SM_CourtFrames": 22348,
+    "SM_CourtLights": 1152,
+    "SM_CycleTrim": 6876,
+    "SM_GardenDetails": 2704,
+    "SM_GinkgoFurniture": 4336,
+    "SM_LeafDrift": 60,
+    "SM_StadiumNet": 23008
+  }
+}

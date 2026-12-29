@@ -1,0 +1,57 @@
+{
+  "blender": "4.5.3 LTS",
+  "verified": "Blender round trip. Bounds, faces, UV layer and color attributes verified. UE runtime verification is reported separately.",
+  "batches": [
+    {
+      "file": "DIN.fbx",
+      "meshes": 4,
+      "triangles": 101997,
+      "max_error_m": 7.2e-05
+    },
+    {
+      "file": "DOR.fbx",
+      "meshes": 8,
+      "triangles": 258751,
+      "max_error_m": 8.2e-05
+    },
+    {
+      "file": "LIB.fbx",
+      "meshes": 7,
+      "triangles": 282754,
+      "max_error_m": 6.5e-05
+    },
+    {
+      "file": "LIR.fbx",
+      "meshes": 6,
+      "triangles": 308027,
+      "max_error_m": 7.6e-05
+    },
+    {
+      "file": "PIN.fbx",
+      "meshes": 6,
+      "triangles": 401360,
+      "max_error_m": 9.2e-05
+    },
+    {
+      "file": "Shells.fbx",
+      "meshes": 178,
+      "triangles": 428177,
+      "max_error_m": 0.000195
+    },
+    {
+      "file": "Site.fbx",
+      "meshes": 26,
+      "triangles": 261934,
+      "max_error_m": 0.000136
+    },
+    {
+      "file": "Trees.fbx",
+      "meshes": 3,
+      "triangles": 1431090,
+      "max_error_m": 0.000139
+    }
+  ],
+  "total": 3474090,
+  "instanced_leaf_meshes": 26,
+  "leaf_instances": 1717
+}

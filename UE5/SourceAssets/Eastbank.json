@@ -1,0 +1,74 @@
+{
+  "objects": [
+    {
+      "id": "SM_EastDial",
+      "name": "宣邦楼 · 青铜表圈和立体时标",
+      "tri": 10544,
+      "role": "Bronze",
+      "collision": false
+    },
+    {
+      "id": "SM_EastDome",
+      "name": "宣邦楼 · 金属瓦顶与穹顶",
+      "tri": 2868,
+      "role": "Stone",
+      "collision": false
+    },
+    {
+      "id": "SM_EastArcade",
+      "name": "宣邦楼 · 窗楣与拱廊石作",
+      "tri": 30160,
+      "role": "Cladding",
+      "collision": false
+    },
+    {
+      "id": "SM_EastFrames",
+      "name": "宣邦楼 · 铝窗与幕墙竖梃",
+      "tri": 15676,
+      "role": "Stone",
+      "collision": false
+    },
+    {
+      "id": "SM_EastTopiary",
+      "name": "东湖 · 坡岸绿篱与灌丛",
+      "tri": 27188,
+      "role": "Grass",
+      "collision": false
+    },
+    {
+      "id": "SM_EastQuay",
+      "name": "东湖 · 驳岸与木平台细部",
+      "tri": 3492,
+      "role": "Stone",
+      "collision": false
+    }
+  ],
+  "cameras": [],
+  "lights": [],
+  "triangles": 89928,
+  "reference_photos": [
+    9,
+    12
+  ],
+  "features": {
+    "dials": 4,
+    "hour_batons": 48,
+    "minute_marks": 192,
+    "hands": 8,
+    "shaft_openings": 72,
+    "drum_archlights": 12,
+    "standing_seams": 24,
+    "cornice_dentils": 179,
+    "fanlights": 29,
+    "triplet_leaves": 288,
+    "gallery_sets": 24,
+    "pavilions": 2,
+    "glass_fins": 36,
+    "return_windows": 48,
+    "shrub_islands": 91,
+    "coping_blocks": 159,
+    "baluster_caps": 8
+  },
+  "pose": "10:09",
+  "collision": false
+}

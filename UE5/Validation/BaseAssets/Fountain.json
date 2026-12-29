@@ -1,0 +1,109 @@
+{
+  "cycle_seconds": 10,
+  "fps": 24,
+  "scenes": {
+    "Day": {
+      "path": "/Game/Qing/Tours/LS_Fountain_Day",
+      "mesh_tracks": {
+        "JetCrown": {
+          "amplitude": [
+            0.7866280461775272,
+            1.213371953822473
+          ],
+          "scale": 1.0,
+          "base_z": 0.0,
+          "keys": 81
+        },
+        "JetSpray": {
+          "amplitude": [
+            0.7998390763277293,
+            1.2565144867528537
+          ],
+          "scale": 1.0,
+          "base_z": 0.0,
+          "keys": 81
+        },
+        "JetRing": {
+          "amplitude": [
+            0.7118194529796389,
+            1.1785652830923556
+          ],
+          "scale": 1.0,
+          "base_z": 0.0,
+          "keys": 81
+        }
+      },
+      "loop": -1,
+      "autoplay": true
+    },
+    "Dusk": {
+      "path": "/Game/Qing/Tours/LS_Fountain_Dusk",
+      "mesh_tracks": {
+        "JetCrown": {
+          "amplitude": [
+            0.7866280461775272,
+            1.213371953822473
+          ],
+          "scale": 1.0,
+          "base_z": 0.0,
+          "keys": 81
+        },
+        "JetSpray": {
+          "amplitude": [
+            0.7998390763277293,
+            1.2565144867528537
+          ],
+          "scale": 1.0,
+          "base_z": 0.0,
+          "keys": 81
+        },
+        "JetRing": {
+          "amplitude": [
+            0.7118194529796389,
+            1.1785652830923556
+          ],
+          "scale": 1.0,
+          "base_z": 0.0,
+          "keys": 81
+        }
+      },
+      "loop": -1,
+      "autoplay": true
+    },
+    "Night": {
+      "path": "/Game/Qing/Tours/LS_Fountain_Night",
+      "mesh_tracks": {
+        "JetCrown": {
+          "amplitude": [
+            0.7866280461775272,
+            1.213371953822473
+          ],
+          "scale": 1.0,
+          "base_z": 0.0,
+          "keys": 81
+        },
+        "JetSpray": {
+          "amplitude": [
+            0.7998390763277293,
+            1.2565144867528537
+          ],
+          "scale": 1.0,
+          "base_z": 0.0,
+          "keys": 81
+        },
+        "JetRing": {
+          "amplitude": [
+            0.7118194529796389,
+            1.1785652830923556
+          ],
+          "scale": 1.0,
+          "base_z": 0.0,
+          "keys": 81
+        }
+      },
+      "loop": -1,
+      "autoplay": true
+    }
+  },
+  "errors": []
+}

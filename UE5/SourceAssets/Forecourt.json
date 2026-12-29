@@ -1,0 +1,304 @@
+{
+  "objects": [
+    {
+      "id": "SM_FlagStone",
+      "name": "主楼 · 旗台花池与石材分缝",
+      "tri": 1708,
+      "role": "Stone",
+      "collision": true
+    },
+    {
+      "id": "SM_FlagPost",
+      "name": "主楼 · 旗杆与立面小品",
+      "tri": 2244,
+      "role": "Bronze",
+      "collision": false
+    },
+    {
+      "id": "SM_FlagSilk",
+      "name": "主楼 · 五星与绸面",
+      "tri": 4800,
+      "role": "Print",
+      "collision": false
+    },
+    {
+      "id": "SM_Parterre",
+      "name": "主楼 · 绿篱与弧形花带",
+      "tri": 43708,
+      "role": "Herbarium",
+      "collision": false
+    },
+    {
+      "id": "SM_Blossoms",
+      "name": "主楼 · 石竹与黄花",
+      "tri": 36725,
+      "role": "Orchard",
+      "collision": false,
+      "max_distance": 189
+    },
+    {
+      "id": "SM_FieldGlow",
+      "name": "前庭与广场 · 琥珀地灯",
+      "tri": 6624,
+      "role": "Amber",
+      "collision": false,
+      "shadow": false
+    },
+    {
+      "id": "SM_PlinthRing",
+      "name": "时间广场 · 同心嵌石和接缝",
+      "tri": 5376,
+      "role": "Stone",
+      "collision": false
+    },
+    {
+      "id": "SM_HourRim",
+      "name": "时间广场 · 镂空日晷与四向刻槽",
+      "tri": 33964,
+      "role": "Bronze",
+      "collision": false
+    },
+    {
+      "id": "SM_RingLight",
+      "name": "时间广场 · 灯座与黄铜分度",
+      "tri": 27560,
+      "role": "Bronze",
+      "collision": false
+    },
+    {
+      "id": "SM_DialPlinth",
+      "name": "时间广场 · 双层圆台与说明牌",
+      "tri": 3636,
+      "role": "Stone",
+      "collision": true
+    }
+  ],
+  "cameras": [
+    {
+      "key": "parterre",
+      "title": "主楼 · 前庭花带",
+      "eye": [
+        -245.9017333984375,
+        -412.3327941894531,
+        1.9730000495910645
+      ],
+      "look": [
+        -267.42559814453125,
+        -420.33880615234375,
+        5.043000221252441
+      ],
+      "fov": 70
+    },
+    {
+      "key": "flagcourt",
+      "title": "主楼 · 旗台与广场",
+      "eye": [
+        -260.22802734375,
+        -373.6708984375,
+        4.692999839782715
+      ],
+      "look": [
+        -267.67291259765625,
+        -421.39483642578125,
+        7.692999839782715
+      ],
+      "fov": 62
+    },
+    {
+      "key": "dialdetail",
+      "title": "时间广场 · 金属刻盘",
+      "eye": [
+        -49.97990798950195,
+        -115.42018127441406,
+        4.110000133514404
+      ],
+      "look": [
+        -52.15592956542969,
+        -120.19953918457031,
+        3.319999933242798
+      ],
+      "fov": 49
+    },
+    {
+      "key": "plazalights",
+      "title": "时间广场 · 同心圆铺装",
+      "eye": [
+        -3.8709821701049805,
+        -149.767333984375,
+        45.290000915527344
+      ],
+      "look": [
+        -57.4552001953125,
+        -118.41973114013672,
+        0.28999999165534973
+      ],
+      "fov": 58
+    }
+  ],
+  "lights": [
+    {
+      "name": "主楼 · 花带东",
+      "point": [
+        -253.269775390625,
+        -415.1658630371094,
+        2.183000087738037
+      ],
+      "rgb": [
+        1.0,
+        0.74,
+        0.46
+      ],
+      "power": 29.0,
+      "radius": 7.0,
+      "night_only": true,
+      "source_radius_cm": 26.0,
+      "max_draw_distance_cm": 12000.0
+    },
+    {
+      "name": "主楼 · 花带西",
+      "point": [
+        -266.22027587890625,
+        -405.7698669433594,
+        2.183000087738037
+      ],
+      "rgb": [
+        1.0,
+        0.74,
+        0.46
+      ],
+      "power": 29.0,
+      "radius": 7.0,
+      "night_only": true,
+      "source_radius_cm": 26.0,
+      "max_draw_distance_cm": 12000.0
+    },
+    {
+      "name": "时间广场 · 环灯 00",
+      "point": [
+        -27.98348617553711,
+        -116.80232238769531,
+        0.47999998927116394
+      ],
+      "rgb": [
+        1.0,
+        0.6,
+        0.24
+      ],
+      "power": 3.2,
+      "radius": 3.4,
+      "night_only": true,
+      "source_radius_cm": 19.0,
+      "max_draw_distance_cm": 9900.0
+    },
+    {
+      "name": "时间广场 · 环灯 08",
+      "point": [
+        -43.011783599853516,
+        -97.56697845458984,
+        0.47999998927116394
+      ],
+      "rgb": [
+        1.0,
+        0.6,
+        0.24
+      ],
+      "power": 3.2,
+      "radius": 3.4,
+      "night_only": true,
+      "source_radius_cm": 19.0,
+      "max_draw_distance_cm": 9900.0
+    },
+    {
+      "name": "时间广场 · 环灯 16",
+      "point": [
+        -67.1842269897461,
+        -100.96419525146484,
+        0.47999998927116394
+      ],
+      "rgb": [
+        1.0,
+        0.6,
+        0.24
+      ],
+      "power": 3.2,
+      "radius": 3.4,
+      "night_only": true,
+      "source_radius_cm": 19.0,
+      "max_draw_distance_cm": 9900.0
+    },
+    {
+      "name": "时间广场 · 环灯 24",
+      "point": [
+        -76.328369140625,
+        -123.59675598144531,
+        0.47999998927116394
+      ],
+      "rgb": [
+        1.0,
+        0.6,
+        0.24
+      ],
+      "power": 3.2,
+      "radius": 3.4,
+      "night_only": true,
+      "source_radius_cm": 19.0,
+      "max_draw_distance_cm": 9900.0
+    },
+    {
+      "name": "时间广场 · 环灯 32",
+      "point": [
+        -61.30007553100586,
+        -142.83209228515625,
+        0.47999998927116394
+      ],
+      "rgb": [
+        1.0,
+        0.6,
+        0.24
+      ],
+      "power": 3.2,
+      "radius": 3.4,
+      "night_only": true,
+      "source_radius_cm": 19.0,
+      "max_draw_distance_cm": 9900.0
+    },
+    {
+      "name": "时间广场 · 环灯 40",
+      "point": [
+        -37.12763595581055,
+        -139.43487548828125,
+        0.47999998927116394
+      ],
+      "rgb": [
+        1.0,
+        0.6,
+        0.24
+      ],
+      "power": 3.2,
+      "radius": 3.4,
+      "night_only": true,
+      "source_radius_cm": 19.0,
+      "max_draw_distance_cm": 9900.0
+    }
+  ],
+  "triangles": 166345,
+  "replaces": [
+    "SM_SundialBronze",
+    "SM_SundialStone"
+  ],
+  "observations": [
+    1,
+    3,
+    4,
+    20
+  ],
+  "features": {
+    "court_flag": 1,
+    "parterres": 2,
+    "perimeter_lights": 72,
+    "radial_grooves": 4,
+    "steps": 2,
+    "major_inlays": 3
+  },
+  "note": "主楼旗台、花池和时间广场取材于不同年份照片。方位和尺寸为示意，日晷沿用既有位置。"
+}

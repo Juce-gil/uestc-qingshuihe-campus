@@ -1,0 +1,22 @@
+{
+  "meshes": [
+    {
+      "name": "SM_DormLife",
+      "triangles": 14220,
+      "uv": 1,
+      "paint": 1,
+      "delta_m": 8.23e-05
+    },
+    {
+      "name": "SM_StudyLife",
+      "triangles": 26018,
+      "uv": 1,
+      "paint": 1,
+      "delta_m": 4.29e-05
+    }
+  ],
+  "points": 95,
+  "largest_delta_m": 0.0,
+  "failed": [],
+  "ok": true
+}

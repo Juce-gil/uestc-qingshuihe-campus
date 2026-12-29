@@ -1,0 +1,103 @@
+{
+  "objects": [
+    {
+      "id": "SM_LibraryFront",
+      "name": "图书馆 · 石材门框与侧翼窗楣",
+      "tri": 5412,
+      "role": "Cladding",
+      "collision": true
+    },
+    {
+      "id": "SM_LibrarySash",
+      "name": "图书馆 · 窗棂与旗杆",
+      "tri": 5436,
+      "role": "Bronze",
+      "collision": false
+    },
+    {
+      "id": "SM_LibraryPlinth",
+      "name": "图书馆 · 坡脚勒石与旗台",
+      "tri": 872,
+      "role": "Stone",
+      "collision": true
+    },
+    {
+      "id": "SM_LibraryTurf",
+      "name": "图书馆 · 双侧层叠草坡",
+      "tri": 40,
+      "role": "Grass",
+      "collision": true
+    },
+    {
+      "id": "SM_LibraryHedge",
+      "name": "图书馆 · 紫叶篱与小叶绿篱",
+      "tri": 13632,
+      "role": "Herbarium",
+      "collision": false
+    },
+    {
+      "id": "SM_LibraryGuide",
+      "name": "图书馆 · 门廊与庭边微光",
+      "tri": 324,
+      "role": "Amber",
+      "collision": false
+    },
+    {
+      "id": "SM_LibraryBanners",
+      "name": "图书馆 · 三色素面旗",
+      "tri": 3168,
+      "role": "Atrium",
+      "collision": false
+    }
+  ],
+  "cameras": [
+    {
+      "key": "libfront",
+      "title": "图书馆 · 临阶正面",
+      "eye": [
+        -78.99514770507812,
+        -100.34567260742188,
+        5.199999809265137
+      ],
+      "look": [
+        -126.96446228027344,
+        -62.77402877807617,
+        10.430000305175781
+      ],
+      "fov": 68
+    },
+    {
+      "key": "libgarden",
+      "title": "图书馆 · 旗台坡庭",
+      "eye": [
+        -96.60723114013672,
+        -69.08758544921875,
+        4.360000133514404
+      ],
+      "look": [
+        -120.96292114257812,
+        -57.177032470703125,
+        8.359999656677246
+      ],
+      "fov": 76
+    }
+  ],
+  "lights": [],
+  "triangles": 28884,
+  "replaces": [],
+  "features": {
+    "recess_panes": 56,
+    "narrow_window_bands": 10,
+    "vertical_slots": 28,
+    "hedges": 6,
+    "flagpoles": 3
+  },
+  "observations": [
+    2,
+    14
+  ],
+  "entry_node": "11990400727",
+  "terrace": 2.63,
+  "source": "Map data © OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+  "note": "图书馆入口外观参考照片 02、14。三根旗杆移至右侧草坡，为中轴步行通道让行。旗面为素色示意。"
+}

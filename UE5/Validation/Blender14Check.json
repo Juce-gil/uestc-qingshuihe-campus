@@ -1,0 +1,15 @@
+{
+  "cameras": 100,
+  "start": "银杏大道 · 课间漫步",
+  "meshes": 2371,
+  "crowns": 10383,
+  "roles": 208,
+  "seated": 16,
+  "animated_hands": 16,
+  "moving": 174,
+  "animated_feet": 174,
+  "max_speed": 1.2958243196805617,
+  "min_speed": 1.0069132157367664,
+  "external_unpacked_files": 0,
+  "linked_libraries": 0
+}

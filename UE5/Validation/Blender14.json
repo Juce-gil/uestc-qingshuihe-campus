@@ -1,0 +1,65 @@
+{
+  "scene": "电子科技大学 | 清水河校区",
+  "removed": [
+    [
+      "SM_B_217855231",
+      "B_217855231_综合训练馆"
+    ],
+    [
+      "SM_B_217855275",
+      "B_217855275_体育馆"
+    ],
+    [
+      "SM_B_217855276",
+      "B_217855276_看台"
+    ],
+    [
+      "SM_B_217855279",
+      "B_217855279_游泳馆"
+    ],
+    [
+      "SM_B_601600526",
+      "B_601600526_yes"
+    ],
+    [
+      "SM_SundialBronze",
+      "时间广场 · 铜晷与刻度"
+    ],
+    [
+      "SM_SundialStone",
+      "时间广场 · 花岗岩基台"
+    ],
+    [
+      "SM_Trees",
+      "05 · 林带 / 行道树"
+    ],
+    [
+      "SM_Courtyard",
+      "12 · 田径场与球场细节"
+    ]
+  ],
+  "new": 53,
+  "trees_removed": 42,
+  "triangles": {
+    "SportsCenter": 104817,
+    "WestWalk": 40649,
+    "Canal": 92068,
+    "Forecourt": 166345,
+    "LibraryGarden": 28884,
+    "Wetlands": 81499,
+    "TreeLine": 519384,
+    "Tracks": 33288,
+    "PathLights": 4284
+  },
+  "lights": 45,
+  "cameras": 20,
+  "people": {
+    "total": 208,
+    "moving": 174,
+    "idle": 18,
+    "seated": 16,
+    "routes": 58,
+    "styles": 8
+  },
+  "objects": 3092
+}

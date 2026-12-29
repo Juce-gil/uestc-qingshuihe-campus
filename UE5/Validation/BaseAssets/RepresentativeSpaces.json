@@ -1,0 +1,57 @@
+[
+  {
+    "name": "图书馆",
+    "entry": true,
+    "rooms": 10,
+    "steps_up": true,
+    "steps_down": true,
+    "reachable": 10,
+    "stair_clear": true,
+    "exterior_link": true,
+    "front_link": true
+  },
+  {
+    "name": "品学楼",
+    "entry": true,
+    "rooms": 36,
+    "steps_up": true,
+    "steps_down": true,
+    "reachable": 36,
+    "stair_clear": true,
+    "exterior_link": true,
+    "front_link": true
+  },
+  {
+    "name": "立人楼",
+    "entry": true,
+    "rooms": 30,
+    "steps_up": true,
+    "steps_down": true,
+    "reachable": 30,
+    "stair_clear": true,
+    "exterior_link": true,
+    "front_link": true
+  },
+  {
+    "name": "学知苑1栋",
+    "entry": true,
+    "rooms": 27,
+    "steps_up": true,
+    "steps_down": true,
+    "reachable": 27,
+    "stair_clear": true,
+    "exterior_link": true,
+    "front_link": true
+  },
+  {
+    "name": "银杏苑 · 银桦餐厅",
+    "entry": true,
+    "rooms": 20,
+    "steps_up": true,
+    "steps_down": true,
+    "reachable": 20,
+    "stair_clear": true,
+    "exterior_link": true,
+    "front_link": true
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "meshes": [
+    {
+      "name": "SM_ReadingCornice",
+      "triangles": 13560,
+      "uv": 1,
+      "paint": 1,
+      "delta_m": 2.11e-05
+    },
+    {
+      "name": "SM_ReadingScreens",
+      "triangles": 1908,
+      "uv": 1,
+      "paint": 1,
+      "delta_m": 4.56e-05
+    }
+  ]
+}

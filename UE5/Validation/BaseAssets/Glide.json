@@ -1,0 +1,24 @@
+{
+  "step": "Complete",
+  "errors": [],
+  "notes": [],
+  "components": [
+    "BP_Tideborn",
+    "RimSea_GEN_VARIABLE",
+    "KeySun_GEN_VARIABLE",
+    "FlyCamera_GEN_VARIABLE",
+    "FlyCamera_GEN_VARIABLE",
+    "ChaseArm_GEN_VARIABLE",
+    "Tideborn_GEN_VARIABLE",
+    "MeshComponent0",
+    "CollisionComponent0",
+    "MovementComponent0"
+  ],
+  "RimSea": "(bChannel0=False,bChannel1=True,bChannel2=False)",
+  "KeySun": "(bChannel0=False,bChannel1=True,bChannel2=False)",
+  "pilot_class": "/Game/Qing/Flight/BP_Tideborn.BP_Tideborn_C",
+  "mesh": "SK_Tideborn",
+  "clip": "AS_Flight",
+  "mode_class": "/Game/Qing/Flight/BP_GlideMode.BP_GlideMode_C",
+  "default_pawn": "BP_Tideborn_C"
+}

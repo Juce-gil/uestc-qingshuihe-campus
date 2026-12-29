@@ -1,0 +1,288 @@
+{
+  "objects": [
+    {
+      "id": "SM_ZoumaWater",
+      "name": "走马河 · 银杏大道桥下水面",
+      "tri": 12,
+      "role": "Lake",
+      "collision": false,
+      "bounds_m": [
+        [
+          89.0488,
+          -11.106,
+          0.079
+        ],
+        [
+          157.0667,
+          41.2453,
+          0.079
+        ]
+      ]
+    },
+    {
+      "id": "SM_ZoumaQuay",
+      "name": "走马河 · 层石驳岸与步道",
+      "tri": 6056,
+      "role": "Stone",
+      "collision": false,
+      "bounds_m": [
+        [
+          87.5572,
+          -14.0925,
+          -0.03
+        ],
+        [
+          158.612,
+          43.3238,
+          0.788
+        ]
+      ]
+    },
+    {
+      "id": "SM_ZoumaBridge",
+      "name": "银杏大道 · 两侧桥栏与桥面收边",
+      "tri": 3156,
+      "role": "Stone",
+      "collision": false,
+      "bounds_m": [
+        [
+          102.3339,
+          17.2752,
+          0.038
+        ],
+        [
+          117.7163,
+          36.9363,
+          1.418
+        ]
+      ]
+    },
+    {
+      "id": "SM_ZoumaBronze",
+      "name": "银杏大道 · 栏板金属嵌饰",
+      "tri": 12864,
+      "role": "Bronze",
+      "collision": false,
+      "bounds_m": [
+        [
+          89.2796,
+          -10.854,
+          0.066
+        ],
+        [
+          156.8359,
+          41.0192,
+          1.432
+        ]
+      ]
+    },
+    {
+      "id": "SM_HongguangWalk",
+      "name": "红光右支渠 · 灰石架空栈道",
+      "tri": 8916,
+      "role": "Stone",
+      "collision": false,
+      "bounds_m": [
+        [
+          -257.2024,
+          308.7998,
+          -0.027
+        ],
+        [
+          -207.7337,
+          403.1854,
+          0.788
+        ]
+      ]
+    },
+    {
+      "id": "SM_HongguangRails",
+      "name": "红光右支渠 · 深红栏杆和挑梁",
+      "tri": 11248,
+      "role": "Cedar",
+      "collision": false,
+      "bounds_m": [
+        [
+          -255.2297,
+          312.3838,
+          0.399
+        ],
+        [
+          -211.2087,
+          401.1933,
+          1.513
+        ]
+      ]
+    },
+    {
+      "id": "SM_HongguangRow",
+      "name": "红光右支渠 · 杉树与白刷树脚",
+      "tri": 21718,
+      "role": "Foliage",
+      "collision": false,
+      "bounds_m": [
+        [
+          -259.7984,
+          315.9941,
+          0.008
+        ],
+        [
+          -225.7118,
+          397.7672,
+          15.0699
+        ]
+      ]
+    },
+    {
+      "id": "SM_HongguangPlants",
+      "name": "红光右支渠 · 水生植物与枯穗",
+      "tri": 11668,
+      "role": "Herbarium",
+      "collision": false,
+      "bounds_m": [
+        [
+          -255.0578,
+          313.6114,
+          -0.024
+        ],
+        [
+          -208.7892,
+          399.7743,
+          1.268
+        ]
+      ]
+    },
+    {
+      "id": "SM_ZoumaPlants",
+      "name": "走马河 · 水岸草木与秋叶",
+      "tri": 16430,
+      "role": "Herbarium",
+      "collision": false,
+      "bounds_m": [
+        [
+          87.3448,
+          -12.8915,
+          -0.035
+        ],
+        [
+          160.1522,
+          44.6977,
+          1.5555
+        ]
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "key": "canal",
+      "title": "红光右支渠 · 杉岸与红栏",
+      "eye": [
+        -219.49166870117188,
+        385.4658508300781,
+        1.7280000448226929
+      ],
+      "look": [
+        -230.67694091796875,
+        365.2661437988281,
+        2.747999906539917
+      ],
+      "fov": 70.3
+    },
+    {
+      "key": "ginkgobridge",
+      "title": "走马河 · 银杏大道桥",
+      "eye": [
+        128.40371704101562,
+        9.678112030029297,
+        1.7419999837875366
+      ],
+      "look": [
+        116.80711364746094,
+        21.825422286987305,
+        1.5429999828338623
+      ],
+      "fov": 65.7
+    }
+  ],
+  "lights": [],
+  "triangles": 92068,
+  "reference_photos": [
+    8,
+    9,
+    12
+  ],
+  "counts": {
+    "coping_stones": 292,
+    "planted_end_screens": 2,
+    "river_paths": 2,
+    "stone_seats": 3,
+    "stream_length_m": 81.07,
+    "historic_post_sleeves": 36,
+    "bridge_panels": 32,
+    "existing_spans_dressed": 3,
+    "river_posts": 56,
+    "cantilever_ribs": 45,
+    "red_rail_panels": 44,
+    "branch_paths": 2,
+    "branch_length_m": 90.38,
+    "whitewashed_original_bases": 10,
+    "slender_trees": 9,
+    "sedge_tufts": 330,
+    "ginkgo_fans": 205,
+    "clipped_shrubs": 97
+  },
+  "osm_ways": {
+    "844548974": [
+      [
+        91.953498,
+        38.071041
+      ],
+      [
+        177.693146,
+        -25.676334
+      ]
+    ],
+    "693515475": [
+      [
+        -205.200684,
+        426.408963
+      ],
+      [
+        -257.678518,
+        291.175836
+      ]
+    ],
+    "683646721": [
+      [
+        108.7375965,
+        34.2018525
+      ],
+      [
+        110.891859,
+        20.1885165
+      ]
+    ],
+    "988857960": [
+      [
+        105.7695015,
+        23.037747
+      ],
+      [
+        103.8354525,
+        36.6187095
+      ]
+    ],
+    "988857962": [
+      [
+        114.013146,
+        32.106504
+      ],
+      [
+        116.215281,
+        17.605362
+      ]
+    ]
+  },
+  "note": "原始数据未含走马河明水面。按银杏大道桥下河线补局部水面，保留红光右支渠原水面。端景、宽度、栏板形式与植物配置属美术示意。",
+  "attribution": "© OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/copyright"
+}

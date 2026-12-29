@@ -1,0 +1,607 @@
+{
+  "step": "Complete",
+  "errors": [],
+  "data": {
+    "AutumnGrove": {
+      "meshes": {
+        "SM_AmberBranches": {
+          "triangles": 24704,
+          "import_delta": 0,
+          "role": "Cedar",
+          "label": "银杏大道 · 秋枝与叶柄"
+        },
+        "SM_GinkgoFans": {
+          "triangles": 58140,
+          "import_delta": 0,
+          "role": "Fans",
+          "label": "银杏大道 · 透光银杏扇叶"
+        },
+        "SM_BotanicVerge": {
+          "triangles": 28114,
+          "import_delta": 0,
+          "role": "Herbarium",
+          "label": "银杏大道 · 麦冬与秋草"
+        },
+        "SM_AutumnRill": {
+          "triangles": 25838,
+          "import_delta": 0,
+          "role": "Herbarium",
+          "label": "银杏大道 · 卷边落叶和金黄叶堆"
+        },
+        "SM_SplitCurb": {
+          "triangles": 13584,
+          "import_delta": 0,
+          "role": "Stone",
+          "label": "银杏大道 · 石缘分缝和雨水篦"
+        },
+        "SM_WoodlandHut": {
+          "triangles": 6420,
+          "import_delta": 0,
+          "role": "Cedar",
+          "label": "木屋 · 木作与鳞片屋瓦"
+        },
+        "SM_CopperHut": {
+          "triangles": 3312,
+          "import_delta": 0,
+          "role": "Bronze",
+          "label": "木屋 · 檐沟和铜配件"
+        },
+        "SM_LanternHut": {
+          "triangles": 936,
+          "import_delta": 0,
+          "role": "Lantern",
+          "label": "木屋 · 褶帘与暖灯"
+        }
+      },
+      "counts": {
+        "boughs": 148,
+        "canopy_fans": 13310,
+        "featured_ginkgo": 32,
+        "kerbstones": 200,
+        "rain_grilles": 10,
+        "ground_fans": 5722,
+        "grass_tufts": 832,
+        "shingle_tabs": 1086,
+        "porch_lanterns": 6
+      }
+    },
+    "Stonework": {
+      "meshes": {
+        "SM_StonePortico": {
+          "triangles": 13012,
+          "import_delta": 0,
+          "role": "Cladding",
+          "label": "主楼 · 叠拱门廊与压顶石"
+        },
+        "SM_StoneFrieze": {
+          "triangles": 19376,
+          "import_delta": 0,
+          "role": "Cladding",
+          "label": "主楼 · 柱列和阁楼窗饰"
+        },
+        "SM_StoneWings": {
+          "triangles": 29444,
+          "import_delta": 0,
+          "role": "Cladding",
+          "label": "主楼 · 两翼带形檐口与拱券"
+        },
+        "SM_StoneBronze": {
+          "triangles": 16444,
+          "import_delta": 0,
+          "role": "Bronze",
+          "label": "主楼 · 铜门五金与窗栏"
+        },
+        "SM_StoneLamps": {
+          "triangles": 1058,
+          "import_delta": 0,
+          "role": "Trim",
+          "label": "主楼 · 格窗透光与壁洗灯槽"
+        }
+      },
+      "counts": {
+        "arched_doorways": 5,
+        "pull_handles": 10,
+        "coffered_bays": 10,
+        "column_rings": 48,
+        "portico_roof_seams": 34,
+        "coping_slabs": 12,
+        "filtered_windows": 46,
+        "sash_windows": 256,
+        "baluster_rails": 206,
+        "high_fanlights": 41,
+        "upper_keys": 34,
+        "blind_windows": 18,
+        "framed_pilasters": 36,
+        "clerestory_bays": 17,
+        "wing_balconies": 8,
+        "wing_bays": 31
+      }
+    },
+    "Eastbank": {
+      "meshes": {
+        "SM_EastDial": {
+          "triangles": 10544,
+          "import_delta": 0,
+          "role": "Bronze",
+          "label": "宣邦楼 · 青铜表圈和立体时标"
+        },
+        "SM_EastDome": {
+          "triangles": 2868,
+          "import_delta": 0,
+          "role": "Stone",
+          "label": "宣邦楼 · 金属瓦顶与穹顶"
+        },
+        "SM_EastArcade": {
+          "triangles": 30160,
+          "import_delta": 0,
+          "role": "Cladding",
+          "label": "宣邦楼 · 窗楣与拱廊石作"
+        },
+        "SM_EastFrames": {
+          "triangles": 15676,
+          "import_delta": 0,
+          "role": "Stone",
+          "label": "宣邦楼 · 铝窗与幕墙竖梃"
+        },
+        "SM_EastTopiary": {
+          "triangles": 27188,
+          "import_delta": 0,
+          "role": "Grass",
+          "label": "东湖 · 坡岸绿篱与灌丛"
+        },
+        "SM_EastQuay": {
+          "triangles": 3492,
+          "import_delta": 0,
+          "role": "Stone",
+          "label": "东湖 · 驳岸与木平台细部"
+        }
+      },
+      "counts": {}
+    },
+    "RoomCraft": {
+      "meshes": {
+        "SM_CampusCraft": {
+          "triangles": 1544,
+          "import_delta": 0,
+          "role": "Atrium",
+          "label": "室内 · 纸张与桌面陈设"
+        },
+        "SM_CampusMetal": {
+          "triangles": 9348,
+          "import_delta": 0,
+          "role": "Bronze",
+          "label": "室内 · 五金配件"
+        },
+        "SM_CampusPanels": {
+          "triangles": 11636,
+          "import_delta": 0,
+          "role": "Print",
+          "label": "室内 · 课程与自助屏"
+        },
+        "SM_CampusReaders": {
+          "triangles": 115596,
+          "import_delta": 0,
+          "role": "Atrium",
+          "label": "图书馆 · 期刊与阅读角"
+        },
+        "SM_MealTime": {
+          "triangles": 80272,
+          "import_delta": 0,
+          "role": "Atrium",
+          "label": "银桦餐厅 · 碗碟与点餐灯箱"
+        },
+        "SM_HallBotany": {
+          "triangles": 6250,
+          "import_delta": 0,
+          "role": "Stone",
+          "label": "教学楼 · 室内绿植与花叶"
+        },
+        "SM_StudyPanels": {
+          "triangles": 34060,
+          "import_delta": 0,
+          "role": "Atrium",
+          "label": "教学楼 · 课程图板与椅面"
+        },
+        "SM_PersonalEffects": {
+          "triangles": 33330,
+          "import_delta": 0,
+          "role": "Atrium",
+          "label": "学知苑 · 织物与个人陈设"
+        },
+        "SM_QuietLamp": {
+          "triangles": 8744,
+          "import_delta": 0,
+          "role": "Lantern",
+          "label": "教学生活 · 阅读灯与吊灯"
+        }
+      },
+      "counts": {
+        "terminal_faces": 3,
+        "books": 437,
+        "plant_clumps": 74,
+        "letterings": 45,
+        "pendants": 61,
+        "wrapped_parcels": 9,
+        "study_bays": 264,
+        "dorm_rooms": 162,
+        "cushions": 4,
+        "mugs": 16,
+        "notebooks": 14,
+        "shelves": 240,
+        "reading_lamps": 160,
+        "library_rooms": 40,
+        "bowls": 387,
+        "dining_tables": 65,
+        "meal_bays": 40
+      }
+    },
+    "CampusGarden": {
+      "meshes": {
+        "SM_Walkway": {
+          "triangles": 8078,
+          "import_delta": 0,
+          "role": "Stone",
+          "label": "主楼 · 边道、踏步与嵌石"
+        },
+        "SM_ParallelPath": {
+          "triangles": 12,
+          "import_delta": 0,
+          "role": "Tarmac",
+          "label": "主楼 · 草坪尽端慢行道"
+        },
+        "SM_CastSlats": {
+          "triangles": 14744,
+          "import_delta": 0,
+          "role": "Bronze",
+          "label": "湖岸与前庭 · 青铜座脚与格栅"
+        },
+        "SM_LacquerBench": {
+          "triangles": 1452,
+          "import_delta": 0,
+          "role": "Cedar",
+          "label": "湖边 · 木座椅与台板"
+        },
+        "SM_DeckWarm": {
+          "triangles": 608,
+          "import_delta": 0,
+          "role": "Lantern",
+          "label": "湖边 · 栈道灯与露台光带"
+        },
+        "SM_WaterSteps": {
+          "triangles": 1152,
+          "import_delta": 0,
+          "role": "Stone",
+          "label": "湖边 · 驳岸与台阶"
+        },
+        "SM_Osier": {
+          "triangles": 11820,
+          "import_delta": 0,
+          "role": "Cedar",
+          "label": "湖边 · 柳树的枝干"
+        },
+        "SM_Fronds": {
+          "triangles": 94632,
+          "import_delta": 0,
+          "role": "Herbarium",
+          "label": "湖边 · 柳叶与绣线菊"
+        },
+        "SM_Buxus": {
+          "triangles": 47840,
+          "import_delta": 0,
+          "role": "Herbarium",
+          "label": "主楼 · 绿篱与草花"
+        },
+        "SM_Sedge": {
+          "triangles": 8748,
+          "import_delta": 0,
+          "role": "Herbarium",
+          "label": "湖边 · 香蒲与水草"
+        }
+      },
+      "counts": {
+        "treads": 23,
+        "benches": 5,
+        "plant_tufts": 863,
+        "shrubs": 120,
+        "approach_boards": 44,
+        "garden_lights": 8,
+        "willow_sprays": 1700,
+        "willows": 5,
+        "bulrushes": 67
+      }
+    },
+    "Riverside": {
+      "meshes": {
+        "SM_DuskLights": {
+          "triangles": 772,
+          "import_delta": 0,
+          "role": "Bronze",
+          "label": "东湖 · 木栈道与栏板灯座"
+        },
+        "SM_Recess": {
+          "triangles": 772,
+          "import_delta": 0,
+          "role": "Lantern",
+          "label": "东湖 · 低位嵌灯"
+        },
+        "SM_Gadwall": {
+          "triangles": 21168,
+          "import_delta": 0,
+          "role": "Plumage",
+          "label": "东湖 · 水鸟羽毛与眼睛"
+        },
+        "SM_Iris": {
+          "triangles": 37584,
+          "import_delta": 0,
+          "role": "Herbarium",
+          "label": "东湖 · 水边草与穗"
+        }
+      },
+      "counts": {
+        "railing_lamps": 8,
+        "shore_grass": 1392,
+        "lake_birds": 6
+      }
+    },
+    "Courtyard": {
+      "meshes": {
+        "SM_PinCourtyard": {
+          "triangles": 12780,
+          "import_delta": 0,
+          "role": "Stone",
+          "label": "品学楼 · 门楣与转角石材"
+        },
+        "SM_CourtRelief": {
+          "triangles": 13800,
+          "import_delta": 0,
+          "role": "Bronze",
+          "label": "品学楼 · 廊灯、窗棂与浮雕"
+        },
+        "SM_BasinRim": {
+          "triangles": 12460,
+          "import_delta": 0,
+          "role": "Bronze",
+          "label": "品学楼 · 三层花钵纹饰"
+        },
+        "SM_BasinPour": {
+          "triangles": 9968,
+          "import_delta": 0,
+          "role": "Pool",
+          "label": "品学楼 · 层叠水面与水滴"
+        },
+        "SM_HonorBand": {
+          "triangles": 2256,
+          "import_delta": 0,
+          "role": "Court",
+          "label": "品学楼 · 迎新牌与金边"
+        },
+        "SM_PinLawn": {
+          "triangles": 46500,
+          "import_delta": 0,
+          "role": "Orchard",
+          "label": "品学楼 · 绿篱细叶"
+        },
+        "SM_PinBranches": {
+          "triangles": 18000,
+          "import_delta": 0,
+          "role": "Cedar",
+          "label": "品学楼 · 庭院小乔木与树池"
+        },
+        "SM_PinCeiling": {
+          "triangles": 2448,
+          "import_delta": 0,
+          "role": "Lantern",
+          "label": "品学楼 · 廊下洗墙灯"
+        }
+      },
+      "counts": {
+        "glazed_bays": 9,
+        "stone_windows": 32,
+        "carvings": 250,
+        "spills": 52,
+        "paving_grates": 16,
+        "courtyard_trees": 5
+      }
+    },
+    "Stacks": {
+      "meshes": {
+        "SM_PageInk": {
+          "triangles": 4682,
+          "import_delta": 0,
+          "role": "Print",
+          "label": "校园生活 · 印刷插画"
+        },
+        "SM_DeskTrim": {
+          "triangles": 571,
+          "import_delta": 0,
+          "role": "Bronze",
+          "label": "校园生活 · 五金与灯座"
+        },
+        "SM_Periodicals": {
+          "triangles": 14352,
+          "import_delta": 0,
+          "role": "Atrium",
+          "label": "校园生活 · 书刊与窗口细部"
+        },
+        "SM_StallLights": {
+          "triangles": 48,
+          "import_delta": 0,
+          "role": "Lantern",
+          "label": "校园生活 · 橱窗灯具"
+        }
+      },
+      "counts": {
+        "journals": 4,
+        "window_bays": 4,
+        "tray_garnishes": 7
+      }
+    }
+  },
+  "maps": {
+    "Day": {
+      "new_meshes": 54,
+      "lights": [
+        "三角木屋 · 桌面暖光 01",
+        "三角木屋 · 桌面暖光 02",
+        "三角木屋 · 桌面暖光 03"
+      ],
+      "closeups": [
+        "宣邦楼 · 穹顶与钟盘 · east_crown",
+        "宣邦楼 · 青铜表圈 · east_dial",
+        "东湖 · 白栏与木平台 · east_quay",
+        "宣邦楼 · 湖畔拱廊 · east_bays",
+        "主楼 · 柱廊拱门 · main_door",
+        "林间木屋 · 门前 · hut",
+        "银杏 · 回望秋枝 · bough",
+        "银杏 · 路缘 · autumnpath",
+        "品学楼 · 信号演示 · display",
+        "立人楼 · 小组讨论 · worktable",
+        "图书馆 · 静读角 · quiet",
+        "图书馆 · 书架之间 · books",
+        "银桦餐厅 · 面点窗口 · window",
+        "主楼 · 石阶与窗拱 · steps",
+        "主楼 · 芳草灯径 · promenade",
+        "湖岸 · 柳下长椅 · boardwalk",
+        "东湖 · 柳影 · willow",
+        "东湖 · 水鸟 · waterbirds",
+        "品学楼 · 迎新牌 · welcome",
+        "品学楼 · 叠水 · basin",
+        "品学楼 · 连廊 · arcade",
+        "图书馆 · 借阅服务台 · counter",
+        "银桦 · 午餐桌 · meal",
+        "学知苑 · 公告栏 · clubs"
+      ]
+    },
+    "Dusk": {
+      "new_meshes": 54,
+      "lights": [
+        "三角木屋 · 桌面暖光 01",
+        "三角木屋 · 桌面暖光 02",
+        "三角木屋 · 桌面暖光 03"
+      ],
+      "closeups": [
+        "宣邦楼 · 穹顶与钟盘 · east_crown",
+        "宣邦楼 · 青铜表圈 · east_dial",
+        "东湖 · 白栏与木平台 · east_quay",
+        "宣邦楼 · 湖畔拱廊 · east_bays",
+        "主楼 · 柱廊拱门 · main_door",
+        "林间木屋 · 门前 · hut",
+        "银杏 · 回望秋枝 · bough",
+        "银杏 · 路缘 · autumnpath",
+        "品学楼 · 信号演示 · display",
+        "立人楼 · 小组讨论 · worktable",
+        "图书馆 · 静读角 · quiet",
+        "图书馆 · 书架之间 · books",
+        "银桦餐厅 · 面点窗口 · window",
+        "主楼 · 石阶与窗拱 · steps",
+        "主楼 · 芳草灯径 · promenade",
+        "湖岸 · 柳下长椅 · boardwalk",
+        "东湖 · 柳影 · willow",
+        "东湖 · 水鸟 · waterbirds",
+        "品学楼 · 迎新牌 · welcome",
+        "品学楼 · 叠水 · basin",
+        "品学楼 · 连廊 · arcade",
+        "图书馆 · 借阅服务台 · counter",
+        "银桦 · 午餐桌 · meal",
+        "学知苑 · 公告栏 · clubs"
+      ]
+    },
+    "Night": {
+      "new_meshes": 54,
+      "lights": [
+        "三角木屋 · 檐下灯 01",
+        "三角木屋 · 檐下灯 02",
+        "三角木屋 · 檐下灯 03",
+        "三角木屋 · 桌面暖光 01",
+        "三角木屋 · 桌面暖光 02",
+        "三角木屋 · 桌面暖光 03",
+        "前庭 · 树池 -1 0",
+        "前庭 · 树池 -1 2",
+        "前庭 · 树池 1 0",
+        "前庭 · 树池 1 2",
+        "湖岸 · 路灯 01",
+        "湖岸 · 路灯 02",
+        "湖岸 · 路灯 03",
+        "湖岸 · 路灯 04",
+        "湖岸 · 路灯 05",
+        "湖岸 · 路灯 06",
+        "湖岸 · 路灯 07",
+        "湖岸 · 路灯 08",
+        "湖滨 · 水榭 00",
+        "湖滨 · 水榭 02",
+        "湖滨 · 水榭 05",
+        "湖滨 · 水榭 07",
+        "湖滨 · 椅下 -1",
+        "湖滨 · 树荫 -1",
+        "湖滨 · 水影 -1",
+        "湖滨 · 椅下 1",
+        "湖滨 · 树荫 1",
+        "湖滨 · 水影 1",
+        "湖滨 · 柳岸 00",
+        "湖滨 · 柳岸 01",
+        "湖滨 · 柳岸 02",
+        "湖滨 · 柳岸 03",
+        "湖滨 · 柳岸 04",
+        "湖滨 · 拱门 00",
+        "湖滨 · 拱门 01",
+        "湖滨 · 拱门 02",
+        "湖滨 · 拱门 03",
+        "湖滨 · 拱门 04",
+        "湖滨 · 拱门 05",
+        "湖滨 · 拱门 06",
+        "校训连廊 · 梁下 00",
+        "校训连廊 · 梁下 01",
+        "校训连廊 · 梁下 02",
+        "校训连廊 · 梁下 03",
+        "校训连廊 · 铭文 00",
+        "校训连廊 · 铭文 01",
+        "校训连廊 · 铭文 02",
+        "校训连廊 · 喷泉 00",
+        "校训连廊 · 喷泉 02",
+        "校训连廊 · 喷泉 04",
+        "校训连廊 · 沿灯 -1 00",
+        "校训连廊 · 沿灯 -1 02",
+        "校训连廊 · 沿灯 -1 04",
+        "校训连廊 · 沿灯 -1 06",
+        "校训连廊 · 沿灯 1 00",
+        "校训连廊 · 沿灯 1 02",
+        "校训连廊 · 沿灯 1 04",
+        "校训连廊 · 沿灯 1 06"
+      ],
+      "closeups": [
+        "宣邦楼 · 穹顶与钟盘 · east_crown",
+        "宣邦楼 · 青铜表圈 · east_dial",
+        "东湖 · 白栏与木平台 · east_quay",
+        "宣邦楼 · 湖畔拱廊 · east_bays",
+        "主楼 · 柱廊拱门 · main_door",
+        "林间木屋 · 门前 · hut",
+        "银杏 · 回望秋枝 · bough",
+        "银杏 · 路缘 · autumnpath",
+        "品学楼 · 信号演示 · display",
+        "立人楼 · 小组讨论 · worktable",
+        "图书馆 · 静读角 · quiet",
+        "图书馆 · 书架之间 · books",
+        "银桦餐厅 · 面点窗口 · window",
+        "主楼 · 石阶与窗拱 · steps",
+        "主楼 · 芳草灯径 · promenade",
+        "湖岸 · 柳下长椅 · boardwalk",
+        "东湖 · 柳影 · willow",
+        "东湖 · 水鸟 · waterbirds",
+        "品学楼 · 迎新牌 · welcome",
+        "品学楼 · 叠水 · basin",
+        "品学楼 · 连廊 · arcade",
+        "图书馆 · 借阅服务台 · counter",
+        "银桦 · 午餐桌 · meal",
+        "学知苑 · 公告栏 · clubs"
+      ]
+    }
+  },
+  "shaders": [
+    "M_Q_Lake",
+    "M_Q_Lake_Night",
+    "M_Q_Drift",
+    "M_Q_Drift_Night",
+    "M_Q_Plumage",
+    "M_Q_Plumage_Night"
+  ]
+}

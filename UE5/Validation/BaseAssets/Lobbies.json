@@ -1,0 +1,40 @@
+{
+  "step": "Complete",
+  "levels": {
+    "Day": {
+      "lobby_actors": 5,
+      "lobby_lights": 10,
+      "woodland_components_updated": 13
+    },
+    "Dusk": {
+      "lobby_actors": 5,
+      "lobby_lights": 10,
+      "woodland_components_updated": 13
+    },
+    "Night": {
+      "lobby_actors": 5,
+      "lobby_lights": 10,
+      "woodland_components_updated": 13
+    }
+  },
+  "materials": [
+    "M_Q_Cladding",
+    "M_Q_Stone",
+    "M_Q_Atrium",
+    "M_Q_Canopy",
+    "M_Q_Distance",
+    "M_Q_Cladding_Night",
+    "M_Q_Stone_Night",
+    "M_Q_Atrium_Night",
+    "M_Q_Canopy_Night",
+    "M_Q_Distance_Night"
+  ],
+  "errors": [],
+  "meshes": {
+    "SM_LobbyLight": 2320,
+    "SM_LobbyMetal": 1644,
+    "SM_LobbyMillwork": 6596,
+    "SM_LobbyPlants": 9044,
+    "SM_LobbySign": 24664
+  }
+}

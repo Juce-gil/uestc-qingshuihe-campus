@@ -1,0 +1,180 @@
+{
+  "objects": [
+    {
+      "id": "SM_CampusCraft",
+      "name": "室内 · 纸张与桌面陈设",
+      "tri": 1544,
+      "role": "Atrium",
+      "collision": false,
+      "max_distance": 255
+    },
+    {
+      "id": "SM_CampusMetal",
+      "name": "室内 · 五金配件",
+      "tri": 9348,
+      "role": "Bronze",
+      "collision": false,
+      "max_distance": 255
+    },
+    {
+      "id": "SM_CampusPanels",
+      "name": "室内 · 课程与自助屏",
+      "tri": 11636,
+      "role": "Print",
+      "collision": false,
+      "max_distance": 255
+    },
+    {
+      "id": "SM_CampusReaders",
+      "name": "图书馆 · 期刊与阅读角",
+      "tri": 115596,
+      "role": "Atrium",
+      "collision": false,
+      "max_distance": 255
+    },
+    {
+      "id": "SM_MealTime",
+      "name": "银桦餐厅 · 碗碟与点餐灯箱",
+      "tri": 80272,
+      "role": "Atrium",
+      "collision": false,
+      "max_distance": 255
+    },
+    {
+      "id": "SM_HallBotany",
+      "name": "教学楼 · 室内绿植与花叶",
+      "tri": 6250,
+      "role": "Stone",
+      "collision": false,
+      "max_distance": 255
+    },
+    {
+      "id": "SM_StudyPanels",
+      "name": "教学楼 · 课程图板与椅面",
+      "tri": 34060,
+      "role": "Atrium",
+      "collision": false,
+      "max_distance": 255
+    },
+    {
+      "id": "SM_PersonalEffects",
+      "name": "学知苑 · 织物与个人陈设",
+      "tri": 33330,
+      "role": "Atrium",
+      "collision": false,
+      "max_distance": 255
+    },
+    {
+      "id": "SM_QuietLamp",
+      "name": "教学生活 · 阅读灯与吊灯",
+      "tri": 8744,
+      "role": "Lantern",
+      "collision": false,
+      "max_distance": 255
+    }
+  ],
+  "cameras": [
+    {
+      "key": "display",
+      "title": "品学楼 · 信号演示",
+      "eye": [
+        287.19927978515625,
+        56.142364501953125,
+        1.9399999380111694
+      ],
+      "look": [
+        290.07110595703125,
+        52.322566986083984,
+        1.9270000457763672
+      ],
+      "fov": 68
+    },
+    {
+      "key": "worktable",
+      "title": "立人楼 · 小组讨论",
+      "eye": [
+        131.8092803955078,
+        -181.37779235839844,
+        1.6380000114440918
+      ],
+      "look": [
+        129.3628692626953,
+        -183.05633544921875,
+        1.5570000410079956
+      ],
+      "fov": 62
+    },
+    {
+      "key": "quiet",
+      "title": "图书馆 · 静读角",
+      "eye": [
+        -179.053466796875,
+        -29.83603286743164,
+        3.8990001678466797
+      ],
+      "look": [
+        -180.47206115722656,
+        -27.852670669555664,
+        3.4720001220703125
+      ],
+      "fov": 67
+    },
+    {
+      "key": "books",
+      "title": "图书馆 · 书架之间",
+      "eye": [
+        -206.92385864257812,
+        -36.78125,
+        4.203000068664551
+      ],
+      "look": [
+        -210.060546875,
+        -34.5700569152832,
+        4.0
+      ],
+      "fov": 73
+    },
+    {
+      "key": "window",
+      "title": "银桦餐厅 · 面点窗口",
+      "eye": [
+        35.95895767211914,
+        476.7022705078125,
+        1.850000023841858
+      ],
+      "look": [
+        39.690948486328125,
+        479.5758056640625,
+        2.382999897003174
+      ],
+      "fov": 74
+    }
+  ],
+  "lights": [],
+  "triangles": 300780,
+  "counts": {
+    "terminal_faces": 3,
+    "books": 437,
+    "plant_clumps": 74,
+    "letterings": 45,
+    "pendants": 61,
+    "wrapped_parcels": 9,
+    "study_bays": 264,
+    "dorm_rooms": 162,
+    "cushions": 4,
+    "mugs": 16,
+    "notebooks": 14,
+    "shelves": 240,
+    "reading_lamps": 160,
+    "library_rooms": 40,
+    "bowls": 387,
+    "dining_tables": 65,
+    "meal_bays": 40
+  },
+  "source_photos": [
+    11
+  ],
+  "illustrative": true,
+  "metres": true,
+  "collision": false
+}

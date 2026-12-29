@@ -1,0 +1,497 @@
+{
+  "step": "Complete",
+  "errors": [],
+  "data": {
+    "SportsCenter": {
+      "SM_SportTerrace": {
+        "tris": 15073,
+        "delta": 0,
+        "label": "体育中心 · 共享台地与踏步",
+        "role": "Stone"
+      },
+      "SM_SportShell": {
+        "tris": 29704,
+        "delta": 0,
+        "label": "体育中心 · 银色壳体与敞口看台",
+        "role": "Cladding"
+      },
+      "SM_SportGlazing": {
+        "tris": 3188,
+        "delta": 0,
+        "label": "体育中心 · 弧幕与入口玻璃",
+        "role": "Trim"
+      },
+      "SM_SportRib": {
+        "tris": 54964,
+        "delta": 0,
+        "label": "体育中心 · 屋脊铝肋与外露桁架",
+        "role": "Bronze"
+      },
+      "SM_SportLantern": {
+        "tris": 1888,
+        "delta": 0,
+        "label": "体育中心 · 暖色檐灯与门灯",
+        "role": "Amber"
+      }
+    },
+    "WestWalk": {
+      "SM_WestTimber": {
+        "tris": 16800,
+        "delta": 0,
+        "label": "西湖 · 木栈桥与交叉扶栏",
+        "role": "Cedar"
+      },
+      "SM_WestPath": {
+        "tris": 1764,
+        "delta": 0,
+        "label": "西湖 · 岛径和接岸踏面",
+        "role": "Stone"
+      },
+      "SM_WestJoints": {
+        "tris": 9728,
+        "delta": 0,
+        "label": "西湖 · 栈桥节点与系梁",
+        "role": "Bronze"
+      },
+      "SM_WestFringe": {
+        "tris": 12165,
+        "delta": 0,
+        "label": "西湖 · 浅岸水草与浮叶",
+        "role": "Herbarium"
+      },
+      "SM_WestGuide": {
+        "tris": 192,
+        "delta": 0,
+        "label": "西湖 · 桥头微光",
+        "role": "Amber"
+      }
+    },
+    "Canal": {
+      "SM_ZoumaWater": {
+        "tris": 12,
+        "delta": 0,
+        "label": "走马河 · 银杏大道桥下水面",
+        "role": "Lake"
+      },
+      "SM_ZoumaQuay": {
+        "tris": 6056,
+        "delta": 0,
+        "label": "走马河 · 层石驳岸与步道",
+        "role": "Stone"
+      },
+      "SM_ZoumaBridge": {
+        "tris": 3156,
+        "delta": 0,
+        "label": "银杏大道 · 两侧桥栏与桥面收边",
+        "role": "Stone"
+      },
+      "SM_ZoumaBronze": {
+        "tris": 12864,
+        "delta": 0,
+        "label": "银杏大道 · 栏板金属嵌饰",
+        "role": "Bronze"
+      },
+      "SM_HongguangWalk": {
+        "tris": 8916,
+        "delta": 0,
+        "label": "红光右支渠 · 灰石架空栈道",
+        "role": "Stone"
+      },
+      "SM_HongguangRails": {
+        "tris": 11248,
+        "delta": 0,
+        "label": "红光右支渠 · 深红栏杆和挑梁",
+        "role": "Cedar"
+      },
+      "SM_HongguangRow": {
+        "tris": 21718,
+        "delta": 0,
+        "label": "红光右支渠 · 杉树与白刷树脚",
+        "role": "Foliage"
+      },
+      "SM_HongguangPlants": {
+        "tris": 11668,
+        "delta": 0,
+        "label": "红光右支渠 · 水生植物与枯穗",
+        "role": "Herbarium"
+      },
+      "SM_ZoumaPlants": {
+        "tris": 16430,
+        "delta": 0,
+        "label": "走马河 · 水岸草木与秋叶",
+        "role": "Herbarium"
+      }
+    },
+    "Forecourt": {
+      "SM_FlagStone": {
+        "tris": 1708,
+        "delta": 0,
+        "label": "主楼 · 旗台花池与石材分缝",
+        "role": "Stone"
+      },
+      "SM_FlagPost": {
+        "tris": 2244,
+        "delta": 0,
+        "label": "主楼 · 旗杆与立面小品",
+        "role": "Bronze"
+      },
+      "SM_FlagSilk": {
+        "tris": 4800,
+        "delta": 0,
+        "label": "主楼 · 五星与绸面",
+        "role": "Print"
+      },
+      "SM_Parterre": {
+        "tris": 43708,
+        "delta": 0,
+        "label": "主楼 · 绿篱与弧形花带",
+        "role": "Herbarium"
+      },
+      "SM_Blossoms": {
+        "tris": 36725,
+        "delta": 0,
+        "label": "主楼 · 石竹与黄花",
+        "role": "Orchard"
+      },
+      "SM_FieldGlow": {
+        "tris": 6624,
+        "delta": 0,
+        "label": "前庭与广场 · 琥珀地灯",
+        "role": "Amber"
+      },
+      "SM_PlinthRing": {
+        "tris": 5376,
+        "delta": 0,
+        "label": "时间广场 · 同心嵌石和接缝",
+        "role": "Stone"
+      },
+      "SM_HourRim": {
+        "tris": 33964,
+        "delta": 0,
+        "label": "时间广场 · 镂空日晷与四向刻槽",
+        "role": "Bronze"
+      },
+      "SM_RingLight": {
+        "tris": 27560,
+        "delta": 0,
+        "label": "时间广场 · 灯座与黄铜分度",
+        "role": "Bronze"
+      },
+      "SM_DialPlinth": {
+        "tris": 3636,
+        "delta": 0,
+        "label": "时间广场 · 双层圆台与说明牌",
+        "role": "Stone"
+      }
+    },
+    "LibraryGarden": {
+      "SM_LibraryFront": {
+        "tris": 5412,
+        "delta": 0,
+        "label": "图书馆 · 石材门框与侧翼窗楣",
+        "role": "Cladding"
+      },
+      "SM_LibrarySash": {
+        "tris": 5436,
+        "delta": 0,
+        "label": "图书馆 · 窗棂与旗杆",
+        "role": "Bronze"
+      },
+      "SM_LibraryPlinth": {
+        "tris": 872,
+        "delta": 0,
+        "label": "图书馆 · 坡脚勒石与旗台",
+        "role": "Stone"
+      },
+      "SM_LibraryTurf": {
+        "tris": 40,
+        "delta": 0,
+        "label": "图书馆 · 双侧层叠草坡",
+        "role": "Grass"
+      },
+      "SM_LibraryHedge": {
+        "tris": 13632,
+        "delta": 0,
+        "label": "图书馆 · 紫叶篱与小叶绿篱",
+        "role": "Herbarium"
+      },
+      "SM_LibraryGuide": {
+        "tris": 324,
+        "delta": 0,
+        "label": "图书馆 · 门廊与庭边微光",
+        "role": "Amber"
+      },
+      "SM_LibraryBanners": {
+        "tris": 3168,
+        "delta": 0,
+        "label": "图书馆 · 三色素面旗",
+        "role": "Atrium"
+      }
+    },
+    "Wetlands": {
+      "SM_WestEgrets": {
+        "tris": 14958,
+        "delta": 0,
+        "label": "西湖湿地 · 鹭鸟与羽饰",
+        "role": "Plumage"
+      },
+      "SM_WestLotus": {
+        "tris": 35171,
+        "delta": 0,
+        "label": "西湖湿地 · 荷叶与睡莲浮叶",
+        "role": "Herbarium"
+      },
+      "SM_WestBloom": {
+        "tris": 13432,
+        "delta": 0,
+        "label": "西湖湿地 · 芙蕖与莲蓬",
+        "role": "Plumage"
+      },
+      "SM_WestReeds": {
+        "tris": 15506,
+        "delta": 0,
+        "label": "西湖湿地 · 香蒲与芦苇",
+        "role": "Herbarium"
+      },
+      "SM_WestMargin": {
+        "tris": 2432,
+        "delta": 0,
+        "label": "西湖湿地 · 苔石与砾岸",
+        "role": "Stone"
+      }
+    },
+    "TreeLine": {
+      "SM_CampusTrees1": {
+        "tris": 141216,
+        "delta": 0,
+        "label": "行道树 · 西南林带",
+        "role": "Foliage"
+      },
+      "SM_CampusTrees2": {
+        "tris": 175344,
+        "delta": 0,
+        "label": "行道树 · 东南林带",
+        "role": "Foliage"
+      },
+      "SM_CampusTrees3": {
+        "tris": 74748,
+        "delta": 0,
+        "label": "行道树 · 西北林带",
+        "role": "Foliage"
+      },
+      "SM_CampusTrees4": {
+        "tris": 128076,
+        "delta": 0,
+        "label": "行道树 · 东北林带",
+        "role": "Foliage"
+      }
+    },
+    "Tracks": {
+      "SM_FieldPosts": {
+        "tris": 8584,
+        "delta": 0,
+        "label": "运动场 · 看台照明与球门",
+        "role": "SportsLight"
+      },
+      "SM_OvalTrack": {
+        "tris": 9068,
+        "delta": 0,
+        "label": "运动场 · 陶红弯道与缓冲区",
+        "role": "Track"
+      },
+      "SM_RollingField": {
+        "tris": 72,
+        "delta": 0,
+        "label": "运动场 · 修剪草坪",
+        "role": "Pitch"
+      },
+      "SM_LaneMark": {
+        "tris": 8508,
+        "delta": 0,
+        "label": "运动场 · 分道线和球场界线",
+        "role": "Chalk"
+      },
+      "SM_GoalWeb": {
+        "tris": 6816,
+        "delta": 0,
+        "label": "运动场 · 球门网与斜撑",
+        "role": "Chalk"
+      },
+      "SM_PitchFlag": {
+        "tris": 240,
+        "delta": 0,
+        "label": "运动场 · 角旗与起点标牌",
+        "role": "Print"
+      }
+    },
+    "PathLights": {
+      "SM_TrailMetal": {
+        "tris": 3672,
+        "delta": 0,
+        "label": "湖畔 · 灯龛与铜制防眩罩",
+        "role": "Bronze"
+      },
+      "SM_TrailLamps": {
+        "tris": 612,
+        "delta": 0,
+        "label": "湖畔 · 低位引导灯",
+        "role": "Amber"
+      }
+    }
+  },
+  "maps": {
+    "Day": {
+      "woodland": {
+        "before": 11004,
+        "after": 11004,
+        "groups": []
+      },
+      "removed": [],
+      "new": 53,
+      "lights": [],
+      "cameras": [
+        "体育运动中心 · 一场两馆 · sports",
+        "体育馆 · 弧形窗廊 · arena",
+        "体育场 · 曲面看台 · stand",
+        "综合训练馆 · 拱顶与桁架 · training",
+        "西湖 · 林岛木栈桥 · westwalk",
+        "西湖 · 木栏与浅岸 · westrail",
+        "西湖 · 串岛双桥 · westisland",
+        "红光右支渠 · 杉岸与红栏 · canal",
+        "走马河 · 银杏大道桥 · ginkgobridge",
+        "主楼 · 前庭花带 · parterre",
+        "主楼 · 旗台与广场 · flagcourt",
+        "时间广场 · 金属刻盘 · dialdetail",
+        "时间广场 · 同心圆铺装 · plazalights",
+        "图书馆 · 临阶正面 · libfront",
+        "图书馆 · 旗台坡庭 · libgarden",
+        "西湖湿地 · 白鹭 · egret",
+        "西湖湿地 · 叠荷 · lotus",
+        "体育场 · 弧形跑道与草坪 · southtrack",
+        "教学区 · 田径场与训练馆 · northtrack",
+        "银杏大道 · 课间漫步 · walkers"
+      ]
+    },
+    "Dusk": {
+      "woodland": {
+        "before": 11004,
+        "after": 11004,
+        "groups": []
+      },
+      "removed": [],
+      "new": 53,
+      "lights": [],
+      "cameras": [
+        "体育运动中心 · 一场两馆 · sports",
+        "体育馆 · 弧形窗廊 · arena",
+        "体育场 · 曲面看台 · stand",
+        "综合训练馆 · 拱顶与桁架 · training",
+        "西湖 · 林岛木栈桥 · westwalk",
+        "西湖 · 木栏与浅岸 · westrail",
+        "西湖 · 串岛双桥 · westisland",
+        "红光右支渠 · 杉岸与红栏 · canal",
+        "走马河 · 银杏大道桥 · ginkgobridge",
+        "主楼 · 前庭花带 · parterre",
+        "主楼 · 旗台与广场 · flagcourt",
+        "时间广场 · 金属刻盘 · dialdetail",
+        "时间广场 · 同心圆铺装 · plazalights",
+        "图书馆 · 临阶正面 · libfront",
+        "图书馆 · 旗台坡庭 · libgarden",
+        "西湖湿地 · 白鹭 · egret",
+        "西湖湿地 · 叠荷 · lotus",
+        "体育场 · 弧形跑道与草坪 · southtrack",
+        "教学区 · 田径场与训练馆 · northtrack",
+        "银杏大道 · 课间漫步 · walkers"
+      ]
+    },
+    "Night": {
+      "woodland": {
+        "before": 11004,
+        "after": 11004,
+        "groups": []
+      },
+      "removed": [],
+      "new": 53,
+      "lights": [
+        "主楼 · 花带东",
+        "主楼 · 花带西",
+        "时间广场 · 环灯 00",
+        "时间广场 · 环灯 08",
+        "时间广场 · 环灯 16",
+        "时间广场 · 环灯 24",
+        "时间广场 · 环灯 32",
+        "时间广场 · 环灯 40",
+        "西湖栈桥灯 · 01",
+        "西湖栈桥灯 · 02",
+        "西湖栈桥灯 · 03",
+        "西湖栈桥灯 · 04",
+        "西湖栈桥灯 · 05",
+        "西湖栈桥灯 · 06",
+        "西湖栈桥灯 · 07",
+        "西湖栈桥灯 · 08",
+        "西湖栈桥灯 · 09",
+        "西湖栈桥灯 · 10",
+        "西湖栈桥灯 · 11",
+        "西湖栈桥灯 · 12",
+        "西湖栈桥灯 · 13",
+        "西湖栈桥灯 · 14",
+        "西湖栈桥灯 · 15",
+        "红栏灯 · 01",
+        "红栏灯 · 02",
+        "红栏灯 · 03",
+        "红栏灯 · 04",
+        "红栏灯 · 05",
+        "红栏灯 · 06",
+        "红栏灯 · 07",
+        "红栏灯 · 08",
+        "红栏灯 · 09",
+        "红栏灯 · 10",
+        "红栏灯 · 11",
+        "银杏步桥灯 · 01",
+        "银杏步桥灯 · 02",
+        "银杏步桥灯 · 03",
+        "银杏步桥灯 · 04",
+        "银杏步桥灯 · 05",
+        "荷塘 · 月光 01",
+        "荷塘 · 月光 02",
+        "荷塘 · 月光 03",
+        "浅岸 · 倒影 01",
+        "浅岸 · 倒影 02",
+        "浅岸 · 倒影 03"
+      ],
+      "cameras": [
+        "体育运动中心 · 一场两馆 · sports",
+        "体育馆 · 弧形窗廊 · arena",
+        "体育场 · 曲面看台 · stand",
+        "综合训练馆 · 拱顶与桁架 · training",
+        "西湖 · 林岛木栈桥 · westwalk",
+        "西湖 · 木栏与浅岸 · westrail",
+        "西湖 · 串岛双桥 · westisland",
+        "红光右支渠 · 杉岸与红栏 · canal",
+        "走马河 · 银杏大道桥 · ginkgobridge",
+        "主楼 · 前庭花带 · parterre",
+        "主楼 · 旗台与广场 · flagcourt",
+        "时间广场 · 金属刻盘 · dialdetail",
+        "时间广场 · 同心圆铺装 · plazalights",
+        "图书馆 · 临阶正面 · libfront",
+        "图书馆 · 旗台坡庭 · libgarden",
+        "西湖湿地 · 白鹭 · egret",
+        "西湖湿地 · 叠荷 · lotus",
+        "体育场 · 弧形跑道与草坪 · southtrack",
+        "教学区 · 田径场与训练馆 · northtrack",
+        "银杏大道 · 课间漫步 · walkers"
+      ]
+    }
+  },
+  "retired": [
+    "Accents_SM_SundialBronze",
+    "Accents_SM_SundialStone",
+    "Shells_SM_B_217855231",
+    "Shells_SM_B_217855275",
+    "Shells_SM_B_217855276",
+    "Shells_SM_B_217855279",
+    "Shells_SM_B_601600526",
+    "Site_SM_Courtyard",
+    "Trees_SM_Trees"
+  ]
+}

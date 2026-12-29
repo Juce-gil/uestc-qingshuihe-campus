@@ -1,0 +1,109 @@
+{
+  "meshes": {
+    "SK_Walker01": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Walker02": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Walker03": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Walker04": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Walker05": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Walker06": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Walker07": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Walker08": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Seated01": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Seated02": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Seated03": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Seated04": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Seated05": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Seated06": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Seated07": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Seated08": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Diner01": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Diner02": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Diner03": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Diner04": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Diner05": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Diner06": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Diner07": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ],
+    "SK_Diner08": [
+      "M_Walker",
+      "SK_Walker01_Skeleton"
+    ]
+  },
+  "clips": {
+    "AS_Walk": 1.0666667222976685,
+    "AS_Idle": 4.0,
+    "AS_Read": 4.800000190734863,
+    "AS_Meal": 5.199999809265137
+  },
+  "errors": [],
+  "warnings": [],
+  "ok": true
+}

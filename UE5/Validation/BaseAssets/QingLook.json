@@ -1,0 +1,64 @@
+{
+  "steps": [
+    "Prepare Day",
+    "Loading base to create Day",
+    "Applying materials",
+    "Styling Day",
+    "Loading sky mesh",
+    "Placing sky mesh",
+    "Drawing sky",
+    "Placed sky",
+    "Installing accents",
+    "Adding foliage",
+    "Saving /Game/Qing/Maps/Day",
+    "Saved /Game/Qing/Maps/Day",
+    "Prepare Dusk",
+    "Loading base to create Dusk",
+    "Applying materials",
+    "Styling Dusk",
+    "Loading sky mesh",
+    "Placing sky mesh",
+    "Drawing sky",
+    "Placed sky",
+    "Installing accents",
+    "Adding foliage",
+    "Saving /Game/Qing/Maps/Dusk",
+    "Saved /Game/Qing/Maps/Dusk",
+    "Prepare Night",
+    "Loading base to create Night",
+    "Applying materials",
+    "Styling Night",
+    "Loading sky mesh",
+    "Placing sky mesh",
+    "Drawing sky",
+    "Placed sky",
+    "Installing accents",
+    "Adding foliage",
+    "Saving /Game/Qing/Maps/Night",
+    "Saved /Game/Qing/Maps/Night",
+    "Complete"
+  ],
+  "warnings": [],
+  "failures": [],
+  "accents": {
+    "meshes": 16,
+    "cameras": 9,
+    "lights": 13
+  },
+  "Day": {
+    "mesh_count": 238,
+    "instances": 1717,
+    "entry": "avenue"
+  },
+  "Dusk": {
+    "mesh_count": 238,
+    "instances": 1717,
+    "entry": "clock_dusk"
+  },
+  "matched_avenue_lights": 121,
+  "Night": {
+    "mesh_count": 238,
+    "instances": 1717,
+    "entry": "waterlight"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "AS_Hover": {
+    "file": "SK_Tideborn.fbx",
+    "sampled": 25,
+    "max_joint_error_m": 9e-07,
+    "frames": 73,
+    "dimensions_m": [
+      1.059413,
+      1.435893,
+      1.856178
+    ]
+  },
+  "AS_Flight": {
+    "file": "AS_Flight.fbx",
+    "sampled": 17,
+    "max_joint_error_m": 1e-06,
+    "frames": 49
+  },
+  "AS_Takeoff": {
+    "file": "AS_Takeoff.fbx",
+    "sampled": 13,
+    "max_joint_error_m": 1.4e-06,
+    "frames": 37
+  },
+  "glb": {
+    "bones": 30,
+    "actions": [
+      "AS_Flight",
+      "AS_Hover",
+      "AS_Takeoff"
+    ]
+  },
+  "checked": "4.5.3 LTS Blender readback. This does not validate the Unreal runtime."
+}

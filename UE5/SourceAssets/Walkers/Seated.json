@@ -1,0 +1,38 @@
+{
+  "meshes": [
+    "SK_Seated01",
+    "SK_Seated02",
+    "SK_Seated03",
+    "SK_Seated04",
+    "SK_Seated05",
+    "SK_Seated06",
+    "SK_Seated07",
+    "SK_Seated08",
+    "SK_Diner01",
+    "SK_Diner02",
+    "SK_Diner03",
+    "SK_Diner04",
+    "SK_Diner05",
+    "SK_Diner06",
+    "SK_Diner07",
+    "SK_Diner08"
+  ],
+  "clips": [
+    {
+      "name": "AS_Read",
+      "duration": 4.8,
+      "frames": 145
+    },
+    {
+      "name": "AS_Meal",
+      "duration": 5.2,
+      "frames": 157
+    }
+  ],
+  "pose_m_error": {
+    "AS_Read": 9.8e-07,
+    "AS_Meal": 1.7e-06
+  },
+  "axis": "+X",
+  "fps": 30
+}

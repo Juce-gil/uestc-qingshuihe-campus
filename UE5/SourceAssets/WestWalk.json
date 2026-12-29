@@ -1,0 +1,115 @@
+{
+  "objects": [
+    {
+      "id": "SM_WestTimber",
+      "name": "西湖 · 木栈桥与交叉扶栏",
+      "tri": 16800,
+      "role": "Cedar",
+      "collision": true
+    },
+    {
+      "id": "SM_WestPath",
+      "name": "西湖 · 岛径和接岸踏面",
+      "tri": 1764,
+      "role": "Stone",
+      "collision": true
+    },
+    {
+      "id": "SM_WestJoints",
+      "name": "西湖 · 栈桥节点与系梁",
+      "tri": 9728,
+      "role": "Bronze",
+      "collision": false
+    },
+    {
+      "id": "SM_WestFringe",
+      "name": "西湖 · 浅岸水草与浮叶",
+      "tri": 12165,
+      "role": "Herbarium",
+      "collision": false
+    },
+    {
+      "id": "SM_WestGuide",
+      "name": "西湖 · 桥头微光",
+      "tri": 192,
+      "role": "Amber",
+      "collision": false
+    }
+  ],
+  "cameras": [
+    {
+      "key": "westwalk",
+      "title": "西湖 · 林岛木栈桥",
+      "eye": [
+        -382.457,
+        -29.322,
+        2.285
+      ],
+      "look": [
+        -360.47,
+        -25.83,
+        1.57
+      ],
+      "fov": 73.0
+    },
+    {
+      "key": "westrail",
+      "title": "西湖 · 木栏与浅岸",
+      "eye": [
+        -363.98,
+        -35.87,
+        1.43
+      ],
+      "look": [
+        -360.71,
+        -27.04,
+        1.03
+      ],
+      "fov": 70
+    },
+    {
+      "key": "westisland",
+      "title": "西湖 · 串岛双桥",
+      "eye": [
+        -414.7,
+        -103.4,
+        69.2
+      ],
+      "look": [
+        -352.1,
+        -34.6,
+        2.2
+      ],
+      "fov": 64
+    }
+  ],
+  "lights": [],
+  "triangles": 40649,
+  "replaces": [],
+  "features": {
+    "deck_boards": 440,
+    "shore_ramps": 4,
+    "trestle_piles": 52,
+    "cross_braced_panels": 84,
+    "posts": 92,
+    "elbow_rails": 4,
+    "island_pavers": 46,
+    "shore_leaves": 1350,
+    "reed_heads": 45,
+    "floating_leaves": 165,
+    "reed_clusters": 15
+  },
+  "observations": [
+    17,
+    18
+  ],
+  "ways": [
+    "627377948",
+    "693513891",
+    "627377952"
+  ],
+  "straight_body_width_m": 2.3,
+  "verified_min_clear_width_m": 1.79,
+  "source": "Map data © OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+  "note": "西湖两段木栈桥与岛上步道，沿原模型桥面覆盖。木栏与植物为外观创作，另一座拱桥位置待核。"
+}

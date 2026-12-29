@@ -1,0 +1,164 @@
+{
+  "blender": "4.5.3 LTS",
+  "objects": 2359,
+  "meshes": 386,
+  "cameras": 80,
+  "selected": "东湖 · 柳影",
+  "extras": [
+    "林间 · 单车与长椅",
+    "木屋 · 林下步道",
+    "运动区 · 五人制球场",
+    "运动区 · 绿茵",
+    "运动区 · 网球场",
+    "林间木屋 · 门前"
+  ],
+  "animation_length": 288,
+  "fps": 24,
+  "instances": 43,
+  "drift_meshes": 1,
+  "missing": [],
+  "external_libraries": [],
+  "engine": "CYCLES",
+  "material_count": 90,
+  "collections": 33,
+  "seam_error_m": 0.0,
+  "active": 43,
+  "cycles_count": 43,
+  "passed": true,
+  "woodland": {
+    "types": 13,
+    "trees": 10425,
+    "tufts": 621,
+    "verified_instances": 11046
+  },
+  "added_interiors": {
+    "lenses": {
+      "LIB": [
+        -127.80999755859375,
+        -62.16999816894531,
+        4.329999923706055
+      ],
+      "PIN": [
+        193.22999572753906,
+        -13.199999809265137,
+        1.909999966621399
+      ],
+      "LIR": [
+        180.55999755859375,
+        -85.75,
+        1.909999966621399
+      ],
+      "DOR": [
+        163.77000427246094,
+        521.77001953125,
+        1.909999966621399
+      ],
+      "DIN": [
+        26.059999465942383,
+        441.75,
+        1.909999966621399
+      ]
+    },
+    "fill_lights": 10,
+    "triangles": {
+      "SM_LobbyMillwork": 6596,
+      "SM_LobbyMetal": 1644,
+      "SM_LobbyLight": 2320,
+      "SM_LobbySign": 24668,
+      "SM_LobbyPlants": 9044,
+      "SM_ReadingCornice": 13560,
+      "SM_ReadingScreens": 1908
+    }
+  },
+  "living_detail": {
+    "triangles": {
+      "SM_DormLife": 14220,
+      "SM_StudyLife": 26018,
+      "SM_ShoresSlabs": 3692,
+      "SM_ShoresBronze": 2016,
+      "SM_ShoresAmber": 1008
+    },
+    "garden_lamps": 14
+  },
+  "photo_detail": {
+    "groups": {
+      "AutumnGrove": {
+        "SM_AmberBranches": 24704,
+        "SM_GinkgoFans": 58140,
+        "SM_BotanicVerge": 28114,
+        "SM_AutumnRill": 25838,
+        "SM_SplitCurb": 13584,
+        "SM_WoodlandHut": 6420,
+        "SM_CopperHut": 3312,
+        "SM_LanternHut": 936
+      },
+      "Stonework": {
+        "SM_StonePortico": 13012,
+        "SM_StoneFrieze": 19376,
+        "SM_StoneWings": 29444,
+        "SM_StoneBronze": 16444,
+        "SM_StoneLamps": 1058
+      },
+      "Eastbank": {
+        "SM_EastDial": 10544,
+        "SM_EastDome": 2868,
+        "SM_EastArcade": 30160,
+        "SM_EastFrames": 15676,
+        "SM_EastTopiary": 27188,
+        "SM_EastQuay": 3492
+      },
+      "RoomCraft": {
+        "SM_CampusCraft": 1544,
+        "SM_CampusMetal": 9348,
+        "SM_CampusPanels": 11636,
+        "SM_CampusReaders": 115596,
+        "SM_MealTime": 80272,
+        "SM_HallBotany": 6250,
+        "SM_StudyPanels": 34060,
+        "SM_PersonalEffects": 33330,
+        "SM_QuietLamp": 8744
+      },
+      "CampusGarden": {
+        "SM_Walkway": 8078,
+        "SM_ParallelPath": 12,
+        "SM_CastSlats": 14744,
+        "SM_LacquerBench": 1452,
+        "SM_DeckWarm": 608,
+        "SM_WaterSteps": 1152,
+        "SM_Osier": 11820,
+        "SM_Fronds": 94632,
+        "SM_Buxus": 47840,
+        "SM_Sedge": 8748
+      },
+      "Courtyard": {
+        "SM_PinCourtyard": 12780,
+        "SM_CourtRelief": 13800,
+        "SM_BasinRim": 12460,
+        "SM_BasinPour": 9968,
+        "SM_HonorBand": 2256,
+        "SM_PinLawn": 46500,
+        "SM_PinBranches": 18000,
+        "SM_PinCeiling": 2448
+      },
+      "Riverside": {
+        "SM_DuskLights": 772,
+        "SM_Recess": 772,
+        "SM_Gadwall": 21168,
+        "SM_Iris": 37584
+      },
+      "Stacks": {
+        "SM_PageInk": 4682,
+        "SM_DeskTrim": 571,
+        "SM_Periodicals": 14352,
+        "SM_StallLights": 48
+      }
+    },
+    "cameras": 24,
+    "lamps": 60,
+    "meshes": 54,
+    "triangles": 1018337,
+    "plaza_meshes": 4,
+    "invalid": [],
+    "compared_with_source": true
+  }
+}

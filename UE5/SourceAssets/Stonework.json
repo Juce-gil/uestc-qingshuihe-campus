@@ -1,0 +1,67 @@
+{
+  "objects": [
+    {
+      "id": "SM_StonePortico",
+      "name": "主楼 · 叠拱门廊与压顶石",
+      "tri": 13012,
+      "role": "Cladding",
+      "collision": false
+    },
+    {
+      "id": "SM_StoneFrieze",
+      "name": "主楼 · 柱列和阁楼窗饰",
+      "tri": 19376,
+      "role": "Cladding",
+      "collision": false
+    },
+    {
+      "id": "SM_StoneWings",
+      "name": "主楼 · 两翼带形檐口与拱券",
+      "tri": 29444,
+      "role": "Cladding",
+      "collision": false
+    },
+    {
+      "id": "SM_StoneBronze",
+      "name": "主楼 · 铜门五金与窗栏",
+      "tri": 16444,
+      "role": "Bronze",
+      "collision": false
+    },
+    {
+      "id": "SM_StoneLamps",
+      "name": "主楼 · 格窗透光与壁洗灯槽",
+      "tri": 1058,
+      "role": "Trim",
+      "collision": false
+    }
+  ],
+  "cameras": [],
+  "lights": [],
+  "triangles": 79334,
+  "source_photos": [
+    5,
+    6,
+    7
+  ],
+  "props": {
+    "arched_doorways": 5,
+    "pull_handles": 10,
+    "coffered_bays": 10,
+    "column_rings": 48,
+    "portico_roof_seams": 34,
+    "coping_slabs": 12,
+    "filtered_windows": 46,
+    "sash_windows": 256,
+    "baluster_rails": 206,
+    "high_fanlights": 41,
+    "upper_keys": 34,
+    "blind_windows": 18,
+    "framed_pilasters": 36,
+    "clerestory_bays": 17,
+    "wing_balconies": 8,
+    "wing_bays": 31
+  },
+  "frame_residual_m": 0.0005116,
+  "collision": false
+}

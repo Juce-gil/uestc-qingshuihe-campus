@@ -1,0 +1,54 @@
+{
+  "objects": [
+    {
+      "id": "SM_ReadingCornice",
+      "name": "图书馆 · 白石梯裙与高窗格栅",
+      "tri": 13560,
+      "role": "Atrium",
+      "collision": false,
+      "min_triangle_m2": 0.000143309,
+      "bbox_m": [
+        [
+          -182.6263,
+          -52.0963,
+          2.049
+        ],
+        [
+          -147.3587,
+          -16.8287,
+          25.49
+        ]
+      ]
+    },
+    {
+      "id": "SM_ReadingScreens",
+      "name": "图书馆 · 银杏木框屏风",
+      "tri": 1908,
+      "role": "Atrium",
+      "collision": false,
+      "min_triangle_m2": 9.5945e-05,
+      "bbox_m": [
+        [
+          -171.1374,
+          -32.4286,
+          2.719
+        ],
+        [
+          -156.6996,
+          -27.3295,
+          4.7275
+        ]
+      ]
+    }
+  ],
+  "cameras": [],
+  "lights": [],
+  "triangles": 15468,
+  "reference": "User photo 11, staged study of the decorative inner atrium. No measured plan.",
+  "features": {
+    "stair_panels": 12,
+    "flights": 6,
+    "vent_grilles": 8,
+    "exhibits": 6
+  }
+}

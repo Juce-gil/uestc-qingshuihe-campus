@@ -1,0 +1,23 @@
+{
+  "scenes": {
+    "Day": {
+      "casters": 228,
+      "main_m": 282.0,
+      "far_m": 1370.0,
+      "cascades": 1
+    },
+    "Dusk": {
+      "casters": 228,
+      "main_m": 282.0,
+      "far_m": 1370.0,
+      "cascades": 1
+    },
+    "Night": {
+      "casters": 0,
+      "main_m": 282.0,
+      "far_m": 1370.0,
+      "cascades": 0
+    }
+  },
+  "errors": []
+}

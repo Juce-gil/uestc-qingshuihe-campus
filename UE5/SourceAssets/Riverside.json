@@ -1,0 +1,463 @@
+{
+  "objects": [
+    {
+      "id": "SM_DuskLights",
+      "name": "东湖 · 木栈道与栏板灯座",
+      "tri": 772,
+      "role": "Bronze",
+      "collision": false,
+      "max_distance": 178
+    },
+    {
+      "id": "SM_Recess",
+      "name": "东湖 · 低位嵌灯",
+      "tri": 772,
+      "role": "Lantern",
+      "collision": false,
+      "max_distance": 178
+    },
+    {
+      "id": "SM_Gadwall",
+      "name": "东湖 · 水鸟羽毛与眼睛",
+      "tri": 21168,
+      "role": "Plumage",
+      "collision": false,
+      "max_distance": 178
+    },
+    {
+      "id": "SM_Iris",
+      "name": "东湖 · 水边草与穗",
+      "tri": 37584,
+      "role": "Herbarium",
+      "collision": false,
+      "max_distance": 178
+    }
+  ],
+  "cameras": [
+    {
+      "key": "waterbirds",
+      "title": "东湖 · 水鸟",
+      "eye": [
+        115.551,
+        -431.07,
+        0.875
+      ],
+      "look": [
+        113.764,
+        -434.055,
+        0.409
+      ],
+      "fov": 55.0
+    }
+  ],
+  "lights": [
+    {
+      "name": "湖滨 · 水榭 00",
+      "point": [
+        154.41404724121094,
+        -484.4374694824219,
+        1.2089999914169312
+      ],
+      "power": 2.447,
+      "radius": 4.131,
+      "rgb": [
+        1.0,
+        0.723,
+        0.396
+      ],
+      "night_only": true,
+      "source_radius_cm": 18,
+      "max_draw_distance_cm": 9730
+    },
+    {
+      "name": "湖滨 · 水榭 02",
+      "point": [
+        156.7819366455078,
+        -481.2491455078125,
+        1.2089999914169312
+      ],
+      "power": 2.447,
+      "radius": 4.131,
+      "rgb": [
+        1.0,
+        0.723,
+        0.396
+      ],
+      "night_only": true,
+      "source_radius_cm": 18,
+      "max_draw_distance_cm": 9730
+    },
+    {
+      "name": "湖滨 · 水榭 05",
+      "point": [
+        160.33375549316406,
+        -476.4666748046875,
+        1.2089999914169312
+      ],
+      "power": 2.447,
+      "radius": 4.131,
+      "rgb": [
+        1.0,
+        0.723,
+        0.396
+      ],
+      "night_only": true,
+      "source_radius_cm": 18,
+      "max_draw_distance_cm": 9730
+    },
+    {
+      "name": "湖滨 · 水榭 07",
+      "point": [
+        162.70164489746094,
+        -473.2783508300781,
+        1.2089999914169312
+      ],
+      "power": 2.447,
+      "radius": 4.131,
+      "rgb": [
+        1.0,
+        0.723,
+        0.396
+      ],
+      "night_only": true,
+      "source_radius_cm": 18,
+      "max_draw_distance_cm": 9730
+    },
+    {
+      "name": "湖滨 · 椅下 -1",
+      "point": [
+        158.91156005859375,
+        -485.1742858886719,
+        1.090000033378601
+      ],
+      "power": 2.216,
+      "radius": 3.5,
+      "rgb": [
+        1.0,
+        0.714,
+        0.36
+      ],
+      "night_only": true,
+      "source_radius_cm": 19,
+      "max_draw_distance_cm": 7800
+    },
+    {
+      "name": "湖滨 · 树荫 -1",
+      "point": [
+        158.46681213378906,
+        -484.843994140625,
+        2.5829999446868896
+      ],
+      "power": 4.83,
+      "radius": 6.444,
+      "rgb": [
+        0.985,
+        0.701,
+        0.393
+      ],
+      "night_only": true,
+      "source_radius_cm": 48,
+      "max_draw_distance_cm": 8500
+    },
+    {
+      "name": "湖滨 · 水影 -1",
+      "point": [
+        154.88385009765625,
+        -482.1830139160156,
+        0.5929999947547913
+      ],
+      "power": 0.529,
+      "radius": 3.456,
+      "rgb": [
+        1.0,
+        0.592,
+        0.297
+      ],
+      "night_only": true,
+      "source_radius_cm": 5.0,
+      "max_draw_distance_cm": 11500
+    },
+    {
+      "name": "湖滨 · 椅下 1",
+      "point": [
+        164.7069091796875,
+        -477.3709411621094,
+        1.090000033378601
+      ],
+      "power": 2.216,
+      "radius": 3.5,
+      "rgb": [
+        1.0,
+        0.714,
+        0.36
+      ],
+      "night_only": true,
+      "source_radius_cm": 19,
+      "max_draw_distance_cm": 7800
+    },
+    {
+      "name": "湖滨 · 树荫 1",
+      "point": [
+        164.2621612548828,
+        -477.0406494140625,
+        2.5829999446868896
+      ],
+      "power": 4.83,
+      "radius": 6.444,
+      "rgb": [
+        0.985,
+        0.701,
+        0.393
+      ],
+      "night_only": true,
+      "source_radius_cm": 48,
+      "max_draw_distance_cm": 8500
+    },
+    {
+      "name": "湖滨 · 水影 1",
+      "point": [
+        160.67919921875,
+        -474.3796691894531,
+        0.5929999947547913
+      ],
+      "power": 0.529,
+      "radius": 3.456,
+      "rgb": [
+        1.0,
+        0.592,
+        0.297
+      ],
+      "night_only": true,
+      "source_radius_cm": 5.0,
+      "max_draw_distance_cm": 11500
+    },
+    {
+      "name": "湖滨 · 柳岸 00",
+      "point": [
+        155.40158081054688,
+        -491.1784973144531,
+        2.5490000247955322
+      ],
+      "power": 5.684,
+      "radius": 7.137,
+      "rgb": [
+        1.0,
+        0.858,
+        0.537
+      ],
+      "night_only": true,
+      "source_radius_cm": 28.0,
+      "max_draw_distance_cm": 12000
+    },
+    {
+      "name": "湖滨 · 柳岸 01",
+      "point": [
+        160.9773712158203,
+        -490.015625,
+        2.5490000247955322
+      ],
+      "power": 5.684,
+      "radius": 7.137,
+      "rgb": [
+        1.0,
+        0.858,
+        0.537
+      ],
+      "night_only": true,
+      "source_radius_cm": 28.0,
+      "max_draw_distance_cm": 12000
+    },
+    {
+      "name": "湖滨 · 柳岸 02",
+      "point": [
+        170.35910034179688,
+        -477.5241394042969,
+        2.5490000247955322
+      ],
+      "power": 5.684,
+      "radius": 7.137,
+      "rgb": [
+        1.0,
+        0.858,
+        0.537
+      ],
+      "night_only": true,
+      "source_radius_cm": 28.0,
+      "max_draw_distance_cm": 12000
+    },
+    {
+      "name": "湖滨 · 柳岸 03",
+      "point": [
+        174.98448181152344,
+        -469.3489074707031,
+        2.5490000247955322
+      ],
+      "power": 5.684,
+      "radius": 7.137,
+      "rgb": [
+        1.0,
+        0.858,
+        0.537
+      ],
+      "night_only": true,
+      "source_radius_cm": 28.0,
+      "max_draw_distance_cm": 12000
+    },
+    {
+      "name": "湖滨 · 柳岸 04",
+      "point": [
+        176.76214599609375,
+        -462.80926513671875,
+        2.5490000247955322
+      ],
+      "power": 5.684,
+      "radius": 7.137,
+      "rgb": [
+        1.0,
+        0.858,
+        0.537
+      ],
+      "night_only": true,
+      "source_radius_cm": 28.0,
+      "max_draw_distance_cm": 12000
+    },
+    {
+      "name": "湖滨 · 拱门 00",
+      "point": [
+        232.54087829589844,
+        -485.0340576171875,
+        2.859999895095825
+      ],
+      "power": 25.897,
+      "radius": 10.752,
+      "rgb": [
+        1.0,
+        0.691,
+        0.37
+      ],
+      "night_only": true,
+      "source_radius_cm": 47,
+      "max_draw_distance_cm": 18800
+    },
+    {
+      "name": "湖滨 · 拱门 01",
+      "point": [
+        228.5925750732422,
+        -489.6391906738281,
+        2.859999895095825
+      ],
+      "power": 25.897,
+      "radius": 10.752,
+      "rgb": [
+        1.0,
+        0.691,
+        0.37
+      ],
+      "night_only": true,
+      "source_radius_cm": 47,
+      "max_draw_distance_cm": 18800
+    },
+    {
+      "name": "湖滨 · 拱门 02",
+      "point": [
+        224.644287109375,
+        -494.24432373046875,
+        2.859999895095825
+      ],
+      "power": 25.897,
+      "radius": 10.752,
+      "rgb": [
+        1.0,
+        0.691,
+        0.37
+      ],
+      "night_only": true,
+      "source_radius_cm": 47,
+      "max_draw_distance_cm": 18800
+    },
+    {
+      "name": "湖滨 · 拱门 03",
+      "point": [
+        220.69598388671875,
+        -498.8494567871094,
+        2.859999895095825
+      ],
+      "power": 25.897,
+      "radius": 10.752,
+      "rgb": [
+        1.0,
+        0.691,
+        0.37
+      ],
+      "night_only": true,
+      "source_radius_cm": 47,
+      "max_draw_distance_cm": 18800
+    },
+    {
+      "name": "湖滨 · 拱门 04",
+      "point": [
+        216.7476806640625,
+        -503.45458984375,
+        2.859999895095825
+      ],
+      "power": 25.897,
+      "radius": 10.752,
+      "rgb": [
+        1.0,
+        0.691,
+        0.37
+      ],
+      "night_only": true,
+      "source_radius_cm": 47,
+      "max_draw_distance_cm": 18800
+    },
+    {
+      "name": "湖滨 · 拱门 05",
+      "point": [
+        212.7993927001953,
+        -508.0597229003906,
+        2.859999895095825
+      ],
+      "power": 25.897,
+      "radius": 10.752,
+      "rgb": [
+        1.0,
+        0.691,
+        0.37
+      ],
+      "night_only": true,
+      "source_radius_cm": 47,
+      "max_draw_distance_cm": 18800
+    },
+    {
+      "name": "湖滨 · 拱门 06",
+      "point": [
+        208.85108947753906,
+        -512.6648559570312,
+        2.859999895095825
+      ],
+      "power": 25.897,
+      "radius": 10.752,
+      "rgb": [
+        1.0,
+        0.691,
+        0.37
+      ],
+      "night_only": true,
+      "source_radius_cm": 47,
+      "max_draw_distance_cm": 18800
+    }
+  ],
+  "triangles": 60296,
+  "counts": {
+    "railing_lamps": 8,
+    "shore_grass": 1392,
+    "lake_birds": 6
+  },
+  "source_photos": [
+    9,
+    12
+  ],
+  "metres": true,
+  "collision": false
+}

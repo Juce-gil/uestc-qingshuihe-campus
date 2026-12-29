@@ -1,0 +1,4550 @@
+{
+ "objects": [
+  {
+   "id": "SM_Terrain",
+   "name": "01 · 地形 / 校界",
+   "group": "Site",
+   "tri": 8166,
+   "center": [
+    27.9472,
+    17.8949,
+    -4.025
+   ],
+   "size": [
+    1989.2284,
+    2053.2478,
+    8.15
+   ],
+   "collision": true,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_Water",
+   "name": "02 · 东西湖与岸线",
+   "group": "Site",
+   "tri": 4269,
+   "center": [
+    -151.5638,
+    190.8706,
+    0.092
+   ],
+   "size": [
+    908.8932,
+    1679.8223,
+    0.052
+   ],
+   "collision": true,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_Courts",
+   "name": "03 · 体育场与球场",
+   "group": "Site",
+   "tri": 16139,
+   "center": [
+    482.3592,
+    -311.2906,
+    2.04
+   ],
+   "size": [
+    824.1263,
+    1049.662,
+    3.92
+   ],
+   "collision": false,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_Roads",
+   "name": "04 · 校园路网",
+   "group": "Site",
+   "tri": 67486,
+   "center": [
+    -9.4597,
+    21.2684,
+    0.13
+   ],
+   "size": [
+    1849.4501,
+    2020.1055,
+    0.28
+   ],
+   "collision": true,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_Streetscape",
+   "name": "07 · 林荫道 / 长椅与路牌",
+   "group": "Site",
+   "tri": 13624,
+   "center": [
+    -136.7944,
+    222.8585,
+    1.42
+   ],
+   "size": [
+    877.6121,
+    1457.4628,
+    2.72
+   ],
+   "collision": true,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_LakeWalk",
+   "name": "08 · 湖岸与小桥",
+   "group": "Site",
+   "tri": 8544,
+   "center": [
+    -106.5646,
+    172.842,
+    0.785
+   ],
+   "size": [
+    1443.3467,
+    1379.4727,
+    1.09
+   ],
+   "collision": true,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_Trees",
+   "name": "05 · 林带 / 行道树",
+   "group": "Trees",
+   "tri": 521400,
+   "center": [
+    28.5036,
+    16.7832,
+    6.7348
+   ],
+   "size": [
+    1971.6846,
+    2016.1921,
+    13.4662
+   ],
+   "collision": false,
+   "file": "Trees.fbx"
+  },
+  {
+   "id": "SM_Trees_Ginkgo",
+   "name": "05b · 银杏与湖畔树木",
+   "group": "Trees",
+   "tri": 372190,
+   "center": [
+    -58.9685,
+    -253.5191,
+    6.547
+   ],
+   "size": [
+    582.1101,
+    730.5504,
+    13.1183
+   ],
+   "collision": false,
+   "file": "Trees.fbx"
+  },
+  {
+   "id": "SM_Garden",
+   "name": "09 · 时间广场 / 景观铺装",
+   "group": "Site",
+   "tri": 1924,
+   "center": [
+    -52.1559,
+    -120.1995,
+    0.235
+   ],
+   "size": [
+    51.9997,
+    51.9997,
+    0.092
+   ],
+   "collision": true,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_Courtyard",
+   "name": "12 · 田径场与球场细节",
+   "group": "Site",
+   "tri": 8584,
+   "center": [
+    478.4676,
+    -410.4181,
+    9.86
+   ],
+   "size": [
+    814.8938,
+    809.0657,
+    19.58
+   ],
+   "collision": true,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_Lights",
+   "name": "06 · 路灯",
+   "group": "Site",
+   "tri": 17568,
+   "center": [
+    -13.3687,
+    2.4118,
+    2.965
+   ],
+   "size": [
+    1662.9966,
+    1963.1687,
+    5.73
+   ],
+   "collision": false,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_Trees_GinkgoAutumn",
+   "name": "05c · 银杏大道 / 秋冠与白干",
+   "group": "Trees",
+   "tri": 537500,
+   "center": [
+    50.7223,
+    102.6189,
+    9.7217
+   ],
+   "size": [
+    519.9587,
+    1228.6658,
+    19.4433
+   ],
+   "collision": false,
+   "file": "Trees.fbx"
+  },
+  {
+   "id": "SM_Roads_LeafLitter",
+   "name": "04b · 银杏大道 / 路缘与金叶",
+   "group": "Site",
+   "tri": 43168,
+   "center": [
+    43.8929,
+    90.8887,
+    0.1399
+   ],
+   "size": [
+    520.265,
+    1213.0232,
+    0.1978
+   ],
+   "collision": false,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_AvenuePosts",
+   "name": "06b · 银杏大道 / 双翼弧灯",
+   "group": "Site",
+   "tri": 19118,
+   "center": [
+    46.4766,
+    93.1759,
+    2.9055
+   ],
+   "size": [
+    518.2518,
+    1205.1309,
+    5.601
+   ],
+   "collision": true,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_AvenueLeds",
+   "name": "06c · 银杏大道 / 暖白灯片",
+   "group": "Site",
+   "tri": 1452,
+   "center": [
+    46.4797,
+    93.1763,
+    5.562
+   ],
+   "size": [
+    518.2444,
+    1205.1122,
+    0.1
+   ],
+   "collision": false,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_Cabins",
+   "name": "07b · 银杏大道 / 双语竖牌与林间木屋",
+   "group": "Site",
+   "tri": 17184,
+   "center": [
+    -145.8327,
+    -430.9976,
+    2.435
+   ],
+   "size": [
+    95.0758,
+    92.7358,
+    4.83
+   ],
+   "collision": true,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_Pontoon",
+   "name": "15 · 湖畔灯牌底座 / Pontoon",
+   "group": "Site",
+   "tri": 948,
+   "center": [
+    -304.8143,
+    28.5853,
+    0.278
+   ],
+   "size": [
+    21.8708,
+    19.2353,
+    0.51
+   ],
+   "collision": true,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_LightLetters",
+   "name": "15b · 湖面发光字 / I UESTC",
+   "group": "Site",
+   "tri": 388,
+   "center": [
+    -313.2477,
+    25.0906,
+    1.1774
+   ],
+   "size": [
+    5.3216,
+    12.6588,
+    1.6505
+   ],
+   "collision": false,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_LightHeart",
+   "name": "15c · 发光心形 / Heart",
+   "group": "Site",
+   "tri": 1276,
+   "center": [
+    -311.5955,
+    29.2242,
+    1.2814
+   ],
+   "size": [
+    1.1263,
+    2.1034,
+    1.7985
+   ],
+   "collision": false,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_JetRing",
+   "name": "16a · 彩色喷泉 / Water",
+   "group": "Site",
+   "tri": 3740,
+   "center": [
+    -298.509,
+    33.5729,
+    0.7927
+   ],
+   "size": [
+    8.6345,
+    8.5486,
+    1.1648
+   ],
+   "collision": false,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_JetSpray",
+   "name": "16b · 彩色喷泉 / Water",
+   "group": "Site",
+   "tri": 3528,
+   "center": [
+    -298.5089,
+    33.5729,
+    2.2387
+   ],
+   "size": [
+    6.8569,
+    6.8927,
+    4.0538
+   ],
+   "collision": false,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_JetCrown",
+   "name": "16c · 彩色喷泉 / Water",
+   "group": "Site",
+   "tri": 1960,
+   "center": [
+    -298.5089,
+    33.5729,
+    2.4099
+   ],
+   "size": [
+    3.1594,
+    3.1678,
+    4.3907
+   ],
+   "collision": false,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_JetLamps",
+   "name": "16d · 喷泉灯 / Spectrum",
+   "group": "Site",
+   "tri": 936,
+   "center": [
+    -298.5089,
+    33.5729,
+    0.2915
+   ],
+   "size": [
+    13.7549,
+    13.7318,
+    0.281
+   ],
+   "collision": false,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_Lakeside",
+   "name": "17 · 东湖 / 草坡与观景台",
+   "group": "Site",
+   "tri": 2588,
+   "center": [
+    168.1944,
+    -437.284,
+    0.9625
+   ],
+   "size": [
+    142.4559,
+    126.9066,
+    1.977
+   ],
+   "collision": true,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_Wildfowl",
+   "name": "17b · 水鸟和涟漪",
+   "group": "Site",
+   "tri": 1200,
+   "center": [
+    122.4396,
+    -436.7299,
+    0.265
+   ],
+   "size": [
+    26.3368,
+    35.3712,
+    0.276
+   ],
+   "collision": false,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_Motto",
+   "name": "14c · 校训连廊",
+   "group": "Site",
+   "tri": 12016,
+   "center": [
+    154.8957,
+    76.9942,
+    8.0485
+   ],
+   "size": [
+    80.4045,
+    44.8996,
+    16.065
+   ],
+   "collision": true,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_Cornice",
+   "name": "14 · 岩金灯带 / Amber",
+   "group": "Site",
+   "tri": 2376,
+   "center": [
+    -64.9466,
+    -246.9379,
+    20.808
+   ],
+   "size": [
+    784.1261,
+    683.2539,
+    39.812
+   ],
+   "collision": false,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_Dial",
+   "name": "14b · 钟楼表盘 / Dial",
+   "group": "Site",
+   "tri": 248,
+   "center": [
+    209.7058,
+    -531.7775,
+    36.318
+   ],
+   "size": [
+    13.6621,
+    14.0659,
+    3.94
+   ],
+   "collision": false,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_Bicycles",
+   "name": "11 · 校园自行车与车架",
+   "group": "Site",
+   "tri": 3504,
+   "center": [
+    31.2593,
+    180.798,
+    0.624
+   ],
+   "size": [
+    321.9785,
+    517.776,
+    1.184
+   ],
+   "collision": true,
+   "file": "Site.fbx"
+  },
+  {
+   "id": "SM_B_217855207",
+   "name": "B_217855207_学知苑10栋",
+   "group": "Buildings",
+   "tri": 2767,
+   "center": [
+    310.1707,
+    483.6321,
+    10.8335
+   ],
+   "size": [
+    111.1694,
+    60.5156,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855208",
+   "name": "B_217855208_学知苑11栋",
+   "group": "Buildings",
+   "tri": 1500,
+   "center": [
+    415.3275,
+    472.8725,
+    10.8335
+   ],
+   "size": [
+    64.5412,
+    24.3403,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855209",
+   "name": "B_217855209_学知苑12栋",
+   "group": "Buildings",
+   "tri": 1500,
+   "center": [
+    427.0754,
+    427.368,
+    10.8335
+   ],
+   "size": [
+    64.7325,
+    23.1317,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855210",
+   "name": "B_217855210_学知苑13栋",
+   "group": "Buildings",
+   "tri": 1500,
+   "center": [
+    425.1605,
+    380.9654,
+    10.8335
+   ],
+   "size": [
+    63.8512,
+    26.6236,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855211",
+   "name": "B_217855211_学知苑14栋",
+   "group": "Buildings",
+   "tri": 1500,
+   "center": [
+    417.6158,
+    324.901,
+    10.8335
+   ],
+   "size": [
+    64.7307,
+    37.4427,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855212",
+   "name": "B_217855212_学知苑15栋",
+   "group": "Buildings",
+   "tri": 4327,
+   "center": [
+    344.8021,
+    384.5911,
+    10.8335
+   ],
+   "size": [
+    80.8356,
+    101.1015,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855213",
+   "name": "B_217855213_学知苑16栋",
+   "group": "Buildings",
+   "tri": 1500,
+   "center": [
+    504.3464,
+    432.1518,
+    10.8335
+   ],
+   "size": [
+    63.7083,
+    23.1652,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855214",
+   "name": "B_217855214_学知苑17栋",
+   "group": "Buildings",
+   "tri": 1500,
+   "center": [
+    513.5331,
+    385.1118,
+    10.8335
+   ],
+   "size": [
+    63.8134,
+    19.9056,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855215",
+   "name": "B_217855215_学知苑18栋",
+   "group": "Buildings",
+   "tri": 1500,
+   "center": [
+    509.6315,
+    339.4298,
+    10.8335
+   ],
+   "size": [
+    65.295,
+    32.6193,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855216",
+   "name": "B_217855216_学知苑19栋",
+   "group": "Buildings",
+   "tri": 1500,
+   "center": [
+    493.1107,
+    298.2657,
+    10.8335
+   ],
+   "size": [
+    65.1516,
+    37.7635,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855217",
+   "name": "B_217855217_学知苑21栋",
+   "group": "Buildings",
+   "tri": 2715,
+   "center": [
+    135.1398,
+    652.3464,
+    10.8335
+   ],
+   "size": [
+    73.4832,
+    72.0673,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855219",
+   "name": "B_217855219_学知苑20栋",
+   "group": "Buildings",
+   "tri": 2475,
+   "center": [
+    180.1969,
+    595.7938,
+    10.8335
+   ],
+   "size": [
+    40.6053,
+    86.0364,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855220",
+   "name": "B_217855220_学知苑2栋",
+   "group": "Buildings",
+   "tri": 1524,
+   "center": [
+    219.7539,
+    455.7771,
+    10.8335
+   ],
+   "size": [
+    64.7404,
+    22.9859,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855221",
+   "name": "B_217855221_学知苑3栋",
+   "group": "Buildings",
+   "tri": 1680,
+   "center": [
+    165.5383,
+    453.1108,
+    10.8335
+   ],
+   "size": [
+    40.6996,
+    23.3969,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855222",
+   "name": "B_217855222_学知苑22栋",
+   "group": "Buildings",
+   "tri": 2420,
+   "center": [
+    130.1318,
+    565.6831,
+    10.8335
+   ],
+   "size": [
+    75.7624,
+    68.6087,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855223",
+   "name": "B_217855223_学知苑4栋",
+   "group": "Buildings",
+   "tri": 2765,
+   "center": [
+    157.1841,
+    399.9177,
+    10.8335
+   ],
+   "size": [
+    89.2329,
+    43.0208,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855224",
+   "name": "B_217855224_学知苑5栋",
+   "group": "Buildings",
+   "tri": 1524,
+   "center": [
+    247.3763,
+    415.012,
+    10.8335
+   ],
+   "size": [
+    65.2401,
+    24.1629,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855225",
+   "name": "B_217855225_学知苑6栋",
+   "group": "Buildings",
+   "tri": 2589,
+   "center": [
+    241.277,
+    360.7827,
+    10.8335
+   ],
+   "size": [
+    80.7874,
+    55.6151,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855226",
+   "name": "B_217855226_学知苑7栋",
+   "group": "Buildings",
+   "tri": 1260,
+   "center": [
+    172.3936,
+    364.4243,
+    10.8335
+   ],
+   "size": [
+    41.8282,
+    29.859,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855227",
+   "name": "B_217855227_学知苑8栋",
+   "group": "Buildings",
+   "tri": 1272,
+   "center": [
+    377.4504,
+    506.7639,
+    10.8335
+   ],
+   "size": [
+    40.9299,
+    19.9044,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855228",
+   "name": "B_217855228_学知苑9栋",
+   "group": "Buildings",
+   "tri": 2564,
+   "center": [
+    399.362,
+    540.9768,
+    10.8335
+   ],
+   "size": [
+    78.8733,
+    87.067,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855231",
+   "name": "B_217855231_综合训练馆",
+   "group": "Buildings",
+   "tri": 2616,
+   "center": [
+    572.9762,
+    2.0411,
+    8.7735
+   ],
+   "size": [
+    104.5518,
+    175.4689,
+    17.573
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855232",
+   "name": "B_217855232_博翰苑3栋",
+   "group": "Buildings",
+   "tri": 648,
+   "center": [
+    466.9728,
+    205.4666,
+    10.8335
+   ],
+   "size": [
+    24.5382,
+    24.0736,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855233",
+   "name": "B_217855233_博翰苑3栋",
+   "group": "Buildings",
+   "tri": 1344,
+   "center": [
+    498.3961,
+    193.7368,
+    10.8335
+   ],
+   "size": [
+    41.389,
+    47.5545,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855234",
+   "name": "B_217855234_博翰苑2栋",
+   "group": "Buildings",
+   "tri": 1212,
+   "center": [
+    493.958,
+    127.9216,
+    10.8335
+   ],
+   "size": [
+    30.0255,
+    37.6778,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855239",
+   "name": "B_217855239_博翰苑6栋",
+   "group": "Buildings",
+   "tri": 1344,
+   "center": [
+    577.6055,
+    170.3827,
+    10.8335
+   ],
+   "size": [
+    41.3901,
+    44.7728,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855243",
+   "name": "B_217855243_博翰苑1栋",
+   "group": "Buildings",
+   "tri": 1380,
+   "center": [
+    459.1165,
+    173.1712,
+    10.8335
+   ],
+   "size": [
+    43.449,
+    50.3275,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855245",
+   "name": "B_217855245_博翰苑5栋",
+   "group": "Buildings",
+   "tri": 1416,
+   "center": [
+    524.3716,
+    223.7698,
+    10.8335
+   ],
+   "size": [
+    47.3837,
+    49.5513,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855247",
+   "name": "B_217855247_yes",
+   "group": "Buildings",
+   "tri": 130,
+   "center": [
+    521.4608,
+    116.8462,
+    2.89
+   ],
+   "size": [
+    20.0652,
+    17.2617,
+    5.56
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855248",
+   "name": "B_217855248_博翰苑4栋",
+   "group": "Buildings",
+   "tri": 1380,
+   "center": [
+    541.5007,
+    141.6027,
+    10.8335
+   ],
+   "size": [
+    38.6127,
+    51.5352,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855250",
+   "name": "B_217855250_硕丰苑20栋",
+   "group": "Buildings",
+   "tri": 1976,
+   "center": [
+    567.9067,
+    429.3303,
+    10.8335
+   ],
+   "size": [
+    30.9143,
+    65.725,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855252",
+   "name": "B_217855252_硕丰苑19栋",
+   "group": "Buildings",
+   "tri": 2156,
+   "center": [
+    615.3101,
+    444.6906,
+    10.8335
+   ],
+   "size": [
+    49.7576,
+    43.4529,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855253",
+   "name": "B_217855253_硕丰苑17栋",
+   "group": "Buildings",
+   "tri": 1976,
+   "center": [
+    577.4333,
+    321.6748,
+    10.8335
+   ],
+   "size": [
+    33.6895,
+    67.2202,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855254",
+   "name": "B_217855254_硕丰苑16栋",
+   "group": "Buildings",
+   "tri": 2180,
+   "center": [
+    624.9946,
+    319.0639,
+    10.8335
+   ],
+   "size": [
+    51.6813,
+    46.1682,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855255",
+   "name": "B_217855255_硕丰苑18栋",
+   "group": "Buildings",
+   "tri": 3256,
+   "center": [
+    618.259,
+    380.2115,
+    10.8335
+   ],
+   "size": [
+    53.8157,
+    63.8949,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855263",
+   "name": "B_217855263_成电会堂",
+   "group": "Buildings",
+   "tri": 924,
+   "center": [
+    -74.8965,
+    631.0103,
+    6.7385
+   ],
+   "size": [
+    61.8032,
+    73.9417,
+    13.503
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855271",
+   "name": "B_217855271_校安保中心",
+   "group": "Buildings",
+   "tri": 528,
+   "center": [
+    -97.7889,
+    789.0649,
+    2.8285
+   ],
+   "size": [
+    33.5199,
+    32.3339,
+    5.683
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855275",
+   "name": "B_217855275_体育馆",
+   "group": "Buildings",
+   "tri": 1832,
+   "center": [
+    -198.1298,
+    -742.0854,
+    8.7735
+   ],
+   "size": [
+    122.0648,
+    121.5019,
+    17.573
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855276",
+   "name": "B_217855276_看台",
+   "group": "Buildings",
+   "tri": 2873,
+   "center": [
+    96.6354,
+    -756.7039,
+    4.7835
+   ],
+   "size": [
+    165.4444,
+    211.4246,
+    9.593
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855279",
+   "name": "B_217855279_游泳馆",
+   "group": "Buildings",
+   "tri": 1120,
+   "center": [
+    -67.7727,
+    -727.3353,
+    8.7735
+   ],
+   "size": [
+    104.3707,
+    88.2767,
+    17.573
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855287",
+   "name": "B_217855287_硕丰苑11栋",
+   "group": "Buildings",
+   "tri": 1308,
+   "center": [
+    462.4866,
+    570.6721,
+    10.8335
+   ],
+   "size": [
+    47.4703,
+    18.1212,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855288",
+   "name": "B_217855288_硕丰苑12栋",
+   "group": "Buildings",
+   "tri": 1600,
+   "center": [
+    488.8308,
+    523.6487,
+    10.8335
+   ],
+   "size": [
+    47.5727,
+    29.5928,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855289",
+   "name": "B_217855289_硕丰苑13栋",
+   "group": "Buildings",
+   "tri": 2972,
+   "center": [
+    546.9194,
+    547.2788,
+    10.8335
+   ],
+   "size": [
+    57.2842,
+    51.6899,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855290",
+   "name": "B_217855290_硕丰苑14栋",
+   "group": "Buildings",
+   "tri": 2968,
+   "center": [
+    594.0255,
+    515.0729,
+    10.8335
+   ],
+   "size": [
+    50.8671,
+    55.8132,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855291",
+   "name": "B_217855291_硕丰苑15栋",
+   "group": "Buildings",
+   "tri": 1356,
+   "center": [
+    532.2177,
+    488.5377,
+    10.8335
+   ],
+   "size": [
+    50.474,
+    15.4024,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855292",
+   "name": "B_217855292_硕丰苑1栋",
+   "group": "Buildings",
+   "tri": 1500,
+   "center": [
+    47.2884,
+    718.8376,
+    10.8335
+   ],
+   "size": [
+    37.7606,
+    65.2043,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855293",
+   "name": "B_217855293_硕丰苑2栋",
+   "group": "Buildings",
+   "tri": 1380,
+   "center": [
+    23.0793,
+    654.6245,
+    10.8335
+   ],
+   "size": [
+    32.0061,
+    53.3637,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855294",
+   "name": "B_217855294_硕丰苑3栋",
+   "group": "Buildings",
+   "tri": 2028,
+   "center": [
+    95.5106,
+    713.5325,
+    10.8335
+   ],
+   "size": [
+    60.2329,
+    55.5269,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855295",
+   "name": "B_217855295_硕丰苑4栋",
+   "group": "Buildings",
+   "tri": 2020,
+   "center": [
+    70.2048,
+    659.2696,
+    10.8335
+   ],
+   "size": [
+    62.8159,
+    51.5668,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855296",
+   "name": "B_217855296_硕丰苑5栋",
+   "group": "Buildings",
+   "tri": 1392,
+   "center": [
+    37.4602,
+    598.8373,
+    10.8335
+   ],
+   "size": [
+    54.7926,
+    19.0614,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855297",
+   "name": "B_217855297_硕丰苑6栋",
+   "group": "Buildings",
+   "tri": 2276,
+   "center": [
+    52.0471,
+    548.7372,
+    10.8335
+   ],
+   "size": [
+    67.9206,
+    50.5261,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855298",
+   "name": "B_217855298_硕丰苑7栋",
+   "group": "Buildings",
+   "tri": 2064,
+   "center": [
+    61.6745,
+    512.9999,
+    10.8335
+   ],
+   "size": [
+    70.5342,
+    30.0498,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_217855299",
+   "name": "B_217855299_硕丰苑8栋",
+   "group": "Buildings",
+   "tri": 2512,
+   "center": [
+    -3.6958,
+    554.2418,
+    10.8335
+   ],
+   "size": [
+    54.7849,
+    75.1719,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_449705142",
+   "name": "B_449705142_学知苑27栋男生宿舍",
+   "group": "Buildings",
+   "tri": 2552,
+   "center": [
+    251.6897,
+    571.4703,
+    10.8335
+   ],
+   "size": [
+    88.6885,
+    68.8309,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_544136503",
+   "name": "B_544136503_博翰苑9栋",
+   "group": "Buildings",
+   "tri": 2268,
+   "center": [
+    726.1829,
+    288.2772,
+    10.8335
+   ],
+   "size": [
+    63.5454,
+    52.0228,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_544136504",
+   "name": "B_544136504_博翰苑8栋",
+   "group": "Buildings",
+   "tri": 2536,
+   "center": [
+    600.0674,
+    208.0219,
+    10.8335
+   ],
+   "size": [
+    80.1864,
+    64.4622,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_544136505",
+   "name": "B_544136505_博翰苑7栋",
+   "group": "Buildings",
+   "tri": 2500,
+   "center": [
+    627.0916,
+    251.2032,
+    10.8335
+   ],
+   "size": [
+    52.2549,
+    51.7998,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_544136506",
+   "name": "B_544136506_春晖苑",
+   "group": "Buildings",
+   "tri": 968,
+   "center": [
+    347.0325,
+    634.7853,
+    2.5335
+   ],
+   "size": [
+    80.8175,
+    92.001,
+    5.093
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_544136507",
+   "name": "B_544136507_学知苑28栋",
+   "group": "Buildings",
+   "tri": 1572,
+   "center": [
+    266.9466,
+    628.3329,
+    10.8335
+   ],
+   "size": [
+    70.4291,
+    45.1716,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_544136508",
+   "name": "B_544136508_学知苑24栋",
+   "group": "Buildings",
+   "tri": 1524,
+   "center": [
+    250.2487,
+    666.4871,
+    10.8335
+   ],
+   "size": [
+    68.5533,
+    43.1434,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_544136509",
+   "name": "B_544136509_学知苑25栋",
+   "group": "Buildings",
+   "tri": 1380,
+   "center": [
+    252.8482,
+    718.0282,
+    10.8335
+   ],
+   "size": [
+    35.2244,
+    52.3008,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_544160370",
+   "name": "B_544160370_留学生2栋",
+   "group": "Buildings",
+   "tri": 1212,
+   "center": [
+    582.9866,
+    262.4396,
+    10.8335
+   ],
+   "size": [
+    36.5639,
+    18.5304,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_544160371",
+   "name": "B_544160371_留学生1栋",
+   "group": "Buildings",
+   "tri": 1380,
+   "center": [
+    322.9284,
+    539.979,
+    10.8335
+   ],
+   "size": [
+    53.2526,
+    36.2919,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_544160372",
+   "name": "B_544160372_学知苑26栋",
+   "group": "Buildings",
+   "tri": 1788,
+   "center": [
+    306.1447,
+    596.7308,
+    10.8335
+   ],
+   "size": [
+    41.5706,
+    57.1995,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_544160373",
+   "name": "B_544160373_学知苑23栋",
+   "group": "Buildings",
+   "tri": 2401,
+   "center": [
+    202.4051,
+    695.4221,
+    10.8335
+   ],
+   "size": [
+    49.4039,
+    71.989,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_544269693",
+   "name": "B_544269693_yes",
+   "group": "Buildings",
+   "tri": 134,
+   "center": [
+    554.1338,
+    251.7411,
+    2.89
+   ],
+   "size": [
+    20.7484,
+    20.7227,
+    5.56
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_549782171",
+   "name": "B_549782171_yes",
+   "group": "Buildings",
+   "tri": 546,
+   "center": [
+    654.2687,
+    184.3851,
+    2.8285
+   ],
+   "size": [
+    17.8755,
+    32.6224,
+    5.683
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_549782172",
+   "name": "B_549782172_yes",
+   "group": "Buildings",
+   "tri": 1352,
+   "center": [
+    668.5538,
+    138.8529,
+    8.6935
+   ],
+   "size": [
+    54.2778,
+    36.7022,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_550365561",
+   "name": "B_550365561_yes",
+   "group": "Buildings",
+   "tri": 924,
+   "center": [
+    467.3409,
+    247.3065,
+    8.6935
+   ],
+   "size": [
+    51.1063,
+    36.6667,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_552816777",
+   "name": "B_552816777_学生活动中心",
+   "group": "Buildings",
+   "tri": 1371,
+   "center": [
+    -107.3206,
+    538.3336,
+    4.7835
+   ],
+   "size": [
+    59.8596,
+    123.8625,
+    9.593
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_570145228",
+   "name": "B_570145228_荟文楼",
+   "group": "Buildings",
+   "tri": 2101,
+   "center": [
+    -206.254,
+    626.587,
+    12.6035
+   ],
+   "size": [
+    85.4601,
+    98.2864,
+    25.233
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_570145232",
+   "name": "B_570145232_commercial",
+   "group": "Buildings",
+   "tri": 141,
+   "center": [
+    476.5926,
+    217.1372,
+    2.89
+   ],
+   "size": [
+    19.5511,
+    19.9549,
+    5.56
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_574644712",
+   "name": "B_574644712_器材室",
+   "group": "Buildings",
+   "tri": 262,
+   "center": [
+    653.4331,
+    -290.8599,
+    2.89
+   ],
+   "size": [
+    18.7854,
+    23.6,
+    5.56
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_574644721",
+   "name": "B_574644721_思学苑",
+   "group": "Buildings",
+   "tri": 4607,
+   "center": [
+    352.2798,
+    285.411,
+    10.8335
+   ],
+   "size": [
+    146.9379,
+    95.1363,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_596904656",
+   "name": "B_596904656_硕丰苑9栋",
+   "group": "Buildings",
+   "tri": 3184,
+   "center": [
+    450.6246,
+    625.3729,
+    10.8335
+   ],
+   "size": [
+    60.6241,
+    49.493,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_596904657",
+   "name": "B_596904657_硕丰苑10栋",
+   "group": "Buildings",
+   "tri": 2441,
+   "center": [
+    496.3187,
+    591.2931,
+    10.8335
+   ],
+   "size": [
+    42.7867,
+    51.8017,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_596973492",
+   "name": "B_596973492_西北餐厅",
+   "group": "Buildings",
+   "tri": 826,
+   "center": [
+    -18.3354,
+    476.8965,
+    2.8285
+   ],
+   "size": [
+    52.5636,
+    54.0071,
+    5.683
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_601600526",
+   "name": "B_601600526_yes",
+   "group": "Buildings",
+   "tri": 3084,
+   "center": [
+    -62.8373,
+    -766.172,
+    2.8285
+   ],
+   "size": [
+    199.7619,
+    144.7057,
+    5.683
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_603368212",
+   "name": "B_603368212_商业街",
+   "group": "Buildings",
+   "tri": 1893,
+   "center": [
+    -36.1151,
+    729.9684,
+    8.6935
+   ],
+   "size": [
+    85.0403,
+    112.6777,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_603368216",
+   "name": "B_603368216_核磁共振中心",
+   "group": "Buildings",
+   "tri": 1174,
+   "center": [
+    -171.5033,
+    595.2565,
+    6.7385
+   ],
+   "size": [
+    47.6517,
+    43.5862,
+    13.503
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_604832425",
+   "name": "B_604832425_西门桥头候车点",
+   "group": "Buildings",
+   "tri": 78,
+   "center": [
+    -187.1624,
+    439.8181,
+    2.28
+   ],
+   "size": [
+    8.1706,
+    14.4351,
+    4.34
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_683646735",
+   "name": "B_683646735_yes",
+   "group": "Buildings",
+   "tri": 496,
+   "center": [
+    -181.2405,
+    680.5559,
+    2.8285
+   ],
+   "size": [
+    35.6831,
+    40.526,
+    5.683
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_683651630",
+   "name": "B_683651630_hospital",
+   "group": "Buildings",
+   "tri": 1694,
+   "center": [
+    -146.4943,
+    726.182,
+    8.6935
+   ],
+   "size": [
+    72.3728,
+    98.1636,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_687370085",
+   "name": "B_687370085_B2区",
+   "group": "Buildings",
+   "tri": 24938,
+   "center": [
+    -274.1284,
+    -431.848,
+    16.208
+   ],
+   "size": [
+    138.999,
+    148.1841,
+    32.442
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_687370086",
+   "name": "B_687370086_B1区",
+   "group": "Buildings",
+   "tri": 8777,
+   "center": [
+    -352.7581,
+    -428.8812,
+    14.083
+   ],
+   "size": [
+    64.4623,
+    57.7751,
+    28.192
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_687370087",
+   "name": "B_687370087_B3区",
+   "group": "Buildings",
+   "tri": 9184,
+   "center": [
+    -247.5295,
+    -506.3537,
+    14.083
+   ],
+   "size": [
+    67.5164,
+    60.1917,
+    28.192
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_687370088",
+   "name": "B_687370088_C1区",
+   "group": "Buildings",
+   "tri": 9799,
+   "center": [
+    -182.9832,
+    -553.6319,
+    10.173
+   ],
+   "size": [
+    82.9795,
+    71.9325,
+    20.372
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_687370089",
+   "name": "B_687370089_C3区",
+   "group": "Buildings",
+   "tri": 8213,
+   "center": [
+    -129.0163,
+    -493.8427,
+    10.173
+   ],
+   "size": [
+    70.0631,
+    62.0431,
+    20.372
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_687370090",
+   "name": "B_687370090_C2区",
+   "group": "Buildings",
+   "tri": 2583,
+   "center": [
+    -133.6745,
+    -540.0399,
+    10.173
+   ],
+   "size": [
+    47.5154,
+    55.0591,
+    20.372
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_687370091",
+   "name": "B_687370091_A3区",
+   "group": "Buildings",
+   "tri": 9695,
+   "center": [
+    -416.6152,
+    -381.8246,
+    10.173
+   ],
+   "size": [
+    82.8552,
+    70.9129,
+    20.372
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_687370092",
+   "name": "B_687370092_A1区",
+   "group": "Buildings",
+   "tri": 7800,
+   "center": [
+    -375.7657,
+    -312.1903,
+    10.173
+   ],
+   "size": [
+    69.4216,
+    61.9543,
+    20.372
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_687370093",
+   "name": "B_687370093_A2区",
+   "group": "Buildings",
+   "tri": 2416,
+   "center": [
+    -418.5349,
+    -331.1371,
+    10.173
+   ],
+   "size": [
+    47.5533,
+    55.0584,
+    20.372
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_691679126",
+   "name": "B_691679126_2号楼",
+   "group": "Buildings",
+   "tri": 392,
+   "center": [
+    278.8477,
+    -591.1821,
+    4.7835
+   ],
+   "size": [
+    25.5239,
+    29.1616,
+    9.593
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_691679130",
+   "name": "B_691679130_3号楼",
+   "group": "Buildings",
+   "tri": 174,
+   "center": [
+    306.4606,
+    -605.8717,
+    4.845
+   ],
+   "size": [
+    14.6904,
+    19.7605,
+    9.47
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_691679132",
+   "name": "B_691679132_5号楼",
+   "group": "Buildings",
+   "tri": 818,
+   "center": [
+    275.9706,
+    -662.751,
+    6.7385
+   ],
+   "size": [
+    37.6745,
+    46.4683,
+    13.503
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_691679134",
+   "name": "B_691679134_4号楼",
+   "group": "Buildings",
+   "tri": 900,
+   "center": [
+    264.7828,
+    -629.9571,
+    4.7835
+   ],
+   "size": [
+    51.1845,
+    44.5618,
+    9.593
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_691679136",
+   "name": "B_691679136_school",
+   "group": "Buildings",
+   "tri": 82,
+   "center": [
+    292.8313,
+    -634.0978,
+    2.28
+   ],
+   "size": [
+    12.3262,
+    22.4872,
+    4.34
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_691679140",
+   "name": "B_691679140_1号楼",
+   "group": "Buildings",
+   "tri": 856,
+   "center": [
+    207.6946,
+    -643.6656,
+    2.8285
+   ],
+   "size": [
+    55.2152,
+    55.0167,
+    5.683
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_691679142",
+   "name": "B_691679142_6号楼",
+   "group": "Buildings",
+   "tri": 528,
+   "center": [
+    241.7561,
+    -673.0891,
+    4.7835
+   ],
+   "size": [
+    29.1052,
+    39.0734,
+    9.593
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_691679143",
+   "name": "B_691679143_7号楼",
+   "group": "Buildings",
+   "tri": 1248,
+   "center": [
+    252.5753,
+    -722.3132,
+    4.7835
+   ],
+   "size": [
+    42.6251,
+    69.3625,
+    9.593
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_691679147",
+   "name": "B_691679147_8号楼",
+   "group": "Buildings",
+   "tri": 544,
+   "center": [
+    249.3008,
+    -779.4696,
+    4.7835
+   ],
+   "size": [
+    32.2439,
+    42.0982,
+    9.593
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_741650447",
+   "name": "B_741650447_留学生4栋",
+   "group": "Buildings",
+   "tri": 2372,
+   "center": [
+    5.9458,
+    821.2823,
+    10.8335
+   ],
+   "size": [
+    60.2041,
+    71.2253,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_741650448",
+   "name": "B_741650448_留学生3栋",
+   "group": "Buildings",
+   "tri": 2088,
+   "center": [
+    37.0916,
+    827.4575,
+    7.5135
+   ],
+   "size": [
+    76.8065,
+    96.9018,
+    15.053
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_741650450",
+   "name": "B_741650450_硕丰苑26栋",
+   "group": "Buildings",
+   "tri": 2649,
+   "center": [
+    102.7296,
+    794.442,
+    10.8335
+   ],
+   "size": [
+    42.4818,
+    86.3695,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_741650451",
+   "name": "B_741650451_硕丰苑25栋",
+   "group": "Buildings",
+   "tri": 2628,
+   "center": [
+    167.9799,
+    787.025,
+    10.8335
+   ],
+   "size": [
+    104.9076,
+    87.1456,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_741650452",
+   "name": "B_741650452_硕丰苑23栋",
+   "group": "Buildings",
+   "tri": 2408,
+   "center": [
+    130.5292,
+    882.4133,
+    10.8335
+   ],
+   "size": [
+    54.9952,
+    79.8723,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_741650453",
+   "name": "B_741650453_硕丰苑22栋",
+   "group": "Buildings",
+   "tri": 2416,
+   "center": [
+    163.0105,
+    947.7849,
+    10.8335
+   ],
+   "size": [
+    69.1939,
+    53.6306,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_741650454",
+   "name": "B_741650454_硕丰苑21栋",
+   "group": "Buildings",
+   "tri": 1716,
+   "center": [
+    190.1929,
+    889.7308,
+    10.8335
+   ],
+   "size": [
+    44.3578,
+    89.3846,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_741650455",
+   "name": "B_741650455_硕丰苑28栋",
+   "group": "Buildings",
+   "tri": 2384,
+   "center": [
+    39.7007,
+    917.718,
+    10.8335
+   ],
+   "size": [
+    48.2835,
+    76.6456,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_741650456",
+   "name": "B_741650456_硕丰苑27栋",
+   "group": "Buildings",
+   "tri": 2560,
+   "center": [
+    84.8355,
+    918.1782,
+    10.8335
+   ],
+   "size": [
+    61.572,
+    74.2402,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_779496151",
+   "name": "B_779496151_school",
+   "group": "Buildings",
+   "tri": 2448,
+   "center": [
+    -801.194,
+    -225.2284,
+    6.7385
+   ],
+   "size": [
+    163.6262,
+    110.3377,
+    13.503
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_779496158",
+   "name": "B_779496158_school",
+   "group": "Buildings",
+   "tri": 74,
+   "center": [
+    -634.9946,
+    -352.0843,
+    2.28
+   ],
+   "size": [
+    11.3109,
+    12.8288,
+    4.34
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_779496164",
+   "name": "B_779496164_D栋",
+   "group": "Buildings",
+   "tri": 1820,
+   "center": [
+    -732.6455,
+    -462.1962,
+    16.5135
+   ],
+   "size": [
+    82.9435,
+    89.0413,
+    33.053
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_779496165",
+   "name": "B_779496165_C栋",
+   "group": "Buildings",
+   "tri": 1488,
+   "center": [
+    -651.899,
+    -536.8693,
+    16.5135
+   ],
+   "size": [
+    81.3828,
+    74.7951,
+    33.053
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_779496166",
+   "name": "B_779496166_C区",
+   "group": "Buildings",
+   "tri": 3238,
+   "center": [
+    -607.9857,
+    -212.9549,
+    14.5585
+   ],
+   "size": [
+    112.6221,
+    152.8866,
+    29.143
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_779496168",
+   "name": "B_779496168_A区",
+   "group": "Buildings",
+   "tri": 2438,
+   "center": [
+    -769.019,
+    -115.2885,
+    18.4685
+   ],
+   "size": [
+    87.0005,
+    126.4668,
+    36.963
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_779496169",
+   "name": "B_779496169_B区",
+   "group": "Buildings",
+   "tri": 2838,
+   "center": [
+    -700.0874,
+    -149.6179,
+    14.5585
+   ],
+   "size": [
+    84.8652,
+    155.9456,
+    29.143
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_779496173",
+   "name": "B_779496173_kindergarten",
+   "group": "Buildings",
+   "tri": 2976,
+   "center": [
+    -599.5747,
+    122.4449,
+    8.6935
+   ],
+   "size": [
+    100.7803,
+    104.572,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_779499803",
+   "name": "B_779499803_dormitory",
+   "group": "Buildings",
+   "tri": 964,
+   "center": [
+    73.0567,
+    878.7659,
+    10.895
+   ],
+   "size": [
+    30.7185,
+    16.976,
+    21.57
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_779499804",
+   "name": "B_779499804_dormitory",
+   "group": "Buildings",
+   "tri": 1232,
+   "center": [
+    166.6873,
+    842.3635,
+    10.8335
+   ],
+   "size": [
+    32.4472,
+    18.6858,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_779499805",
+   "name": "B_779499805_硕丰苑24栋",
+   "group": "Buildings",
+   "tri": 2452,
+   "center": [
+    166.4192,
+    731.8531,
+    10.8335
+   ],
+   "size": [
+    74.4608,
+    46.4029,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_795677482",
+   "name": "B_795677482_yes",
+   "group": "Buildings",
+   "tri": 528,
+   "center": [
+    -525.4868,
+    44.468,
+    2.8285
+   ],
+   "size": [
+    28.2427,
+    26.8443,
+    5.683
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_795677483",
+   "name": "B_795677483_三号科研实验楼",
+   "group": "Buildings",
+   "tri": 3473,
+   "center": [
+    -537.2965,
+    42.2669,
+    6.7385
+   ],
+   "size": [
+    121.7001,
+    146.3241,
+    13.503
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_795677485",
+   "name": "B_795677485_yes",
+   "group": "Buildings",
+   "tri": 1276,
+   "center": [
+    -581.2582,
+    -86.0147,
+    8.6935
+   ],
+   "size": [
+    42.9681,
+    53.8839,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_795677486",
+   "name": "B_795677486_yes",
+   "group": "Buildings",
+   "tri": 1240,
+   "center": [
+    -540.7965,
+    -115.6211,
+    8.6935
+   ],
+   "size": [
+    43.7341,
+    54.0283,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_806848385",
+   "name": "B_806848385_一号科研实验楼 · 科研楼C区",
+   "group": "Buildings",
+   "tri": 1659,
+   "center": [
+    31.4288,
+    226.7523,
+    2.8285
+   ],
+   "size": [
+    92.6513,
+    64.2714,
+    5.683
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_806848399",
+   "name": "B_806848399_yes",
+   "group": "Buildings",
+   "tri": 340,
+   "center": [
+    -100.714,
+    -25.4049,
+    2.8285
+   ],
+   "size": [
+    24.6623,
+    21.6902,
+    5.683
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_806848401",
+   "name": "B_806848401_yes",
+   "group": "Buildings",
+   "tri": 704,
+   "center": [
+    -259.6314,
+    -59.9995,
+    4.7835
+   ],
+   "size": [
+    57.2729,
+    45.8916,
+    9.593
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_806848402",
+   "name": "B_806848402_电子科技博物馆",
+   "group": "Buildings",
+   "tri": 1611,
+   "center": [
+    -258.9512,
+    -60.8427,
+    3.983
+   ],
+   "size": [
+    68.5709,
+    57.776,
+    7.992
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_806848403",
+   "name": "B_806848403_yes",
+   "group": "Buildings",
+   "tri": 1808,
+   "center": [
+    -144.2685,
+    29.1186,
+    8.6935
+   ],
+   "size": [
+    120.6361,
+    71.0677,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_806848404",
+   "name": "B_806848404_yes",
+   "group": "Buildings",
+   "tri": 516,
+   "center": [
+    -128.7579,
+    12.3999,
+    2.8285
+   ],
+   "size": [
+    29.7757,
+    28.7847,
+    5.683
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_806848405",
+   "name": "B_806848405_yes",
+   "group": "Buildings",
+   "tri": 164,
+   "center": [
+    -113.6302,
+    12.1516,
+    6.19
+   ],
+   "size": [
+    15.1955,
+    16.5385,
+    12.16
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_806848406",
+   "name": "B_806848406_yes",
+   "group": "Buildings",
+   "tri": 830,
+   "center": [
+    -157.2614,
+    31.5969,
+    6.7385
+   ],
+   "size": [
+    68.1308,
+    24.2718,
+    13.503
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_806848407",
+   "name": "B_806848407_yes",
+   "group": "Buildings",
+   "tri": 189,
+   "center": [
+    -114.0819,
+    2.5165,
+    4.235
+   ],
+   "size": [
+    17.7869,
+    17.4902,
+    8.25
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_806848408",
+   "name": "B_806848408_yes",
+   "group": "Buildings",
+   "tri": 632,
+   "center": [
+    -169.6695,
+    26.3862,
+    4.7835
+   ],
+   "size": [
+    41.6868,
+    20.1925,
+    9.593
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_806848409",
+   "name": "B_806848409_yes",
+   "group": "Buildings",
+   "tri": 214,
+   "center": [
+    -190.2645,
+    26.8959,
+    8.145
+   ],
+   "size": [
+    5.6806,
+    19.5522,
+    16.07
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_806848410",
+   "name": "B_806848410_yes",
+   "group": "Buildings",
+   "tri": 142,
+   "center": [
+    -188.6703,
+    14.2295,
+    7.94
+   ],
+   "size": [
+    3.9109,
+    6.9467,
+    15.66
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_828726368",
+   "name": "B_828726368_yes",
+   "group": "Buildings",
+   "tri": 126,
+   "center": [
+    -340.6525,
+    406.9457,
+    4.235
+   ],
+   "size": [
+    21.0995,
+    15.24,
+    8.25
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_828726369",
+   "name": "B_828726369_yes",
+   "group": "Buildings",
+   "tri": 230,
+   "center": [
+    -418.459,
+    357.9366,
+    4.235
+   ],
+   "size": [
+    17.8058,
+    22.4266,
+    8.25
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_828726392",
+   "name": "B_828726392_yes",
+   "group": "Buildings",
+   "tri": 456,
+   "center": [
+    -709.1641,
+    -337.1017,
+    6.7385
+   ],
+   "size": [
+    34.2186,
+    34.041,
+    13.503
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_828726394",
+   "name": "B_828726394_yes",
+   "group": "Buildings",
+   "tri": 600,
+   "center": [
+    -613.3523,
+    -519.8188,
+    10.8735
+   ],
+   "size": [
+    23.4744,
+    33.641,
+    21.773
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_836647781",
+   "name": "B_836647781_yes",
+   "group": "Buildings",
+   "tri": 436,
+   "center": [
+    203.0416,
+    650.9604,
+    2.8285
+   ],
+   "size": [
+    23.2756,
+    31.0482,
+    5.683
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_844548980",
+   "name": "B_844548980_宣邦楼",
+   "group": "Buildings",
+   "tri": 53784,
+   "center": [
+    266.2564,
+    -463.8149,
+    31.4535
+   ],
+   "size": [
+    136.8767,
+    159.6607,
+    62.933
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_848026375",
+   "name": "B_848026375_yes",
+   "group": "Buildings",
+   "tri": 108,
+   "center": [
+    126.2443,
+    749.7146,
+    2.28
+   ],
+   "size": [
+    17.8043,
+    16.8361,
+    4.34
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_852606258",
+   "name": "B_852606258_yes",
+   "group": "Buildings",
+   "tri": 78,
+   "center": [
+    -89.3297,
+    599.375,
+    4.03
+   ],
+   "size": [
+    8.8151,
+    10.0432,
+    7.84
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_868013621",
+   "name": "B_868013621_yes",
+   "group": "Buildings",
+   "tri": 344,
+   "center": [
+    -615.8701,
+    63.8638,
+    2.8285
+   ],
+   "size": [
+    33.241,
+    32.8868,
+    5.683
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_949704499",
+   "name": "B_949704499_university",
+   "group": "Buildings",
+   "tri": 130,
+   "center": [
+    506.392,
+    110.0769,
+    2.89
+   ],
+   "size": [
+    20.9625,
+    18.1222,
+    5.56
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_950008591",
+   "name": "B_950008591_yes",
+   "group": "Buildings",
+   "tri": 50,
+   "center": [
+    630.8303,
+    -57.6276,
+    2.075
+   ],
+   "size": [
+    6.5341,
+    9.7076,
+    3.93
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_950008597",
+   "name": "B_950008597_yes",
+   "group": "Buildings",
+   "tri": 132,
+   "center": [
+    281.3307,
+    322.8073,
+    2.89
+   ],
+   "size": [
+    20.7129,
+    20.9797,
+    5.56
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_950008613",
+   "name": "B_950008613_yes",
+   "group": "Buildings",
+   "tri": 692,
+   "center": [
+    -711.0839,
+    -149.2183,
+    8.6935
+   ],
+   "size": [
+    34.7818,
+    34.7491,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_1061419153",
+   "name": "B_1061419153_yes",
+   "group": "Buildings",
+   "tri": 776,
+   "center": [
+    -663.2687,
+    -183.6479,
+    8.6935
+   ],
+   "size": [
+    41.5413,
+    40.3251,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_1431090636",
+   "name": "B_1431090636_university",
+   "group": "Buildings",
+   "tri": 3073,
+   "center": [
+    430.3503,
+    -58.1813,
+    30.1985
+   ],
+   "size": [
+    60.5195,
+    64.0513,
+    60.423
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_1431090637",
+   "name": "B_1431090637_university",
+   "group": "Buildings",
+   "tri": 1428,
+   "center": [
+    409.1091,
+    -149.6403,
+    8.6935
+   ],
+   "size": [
+    55.5112,
+    95.6375,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_1431090638",
+   "name": "B_1431090638_university",
+   "group": "Buildings",
+   "tri": 3110,
+   "center": [
+    390.0696,
+    -63.193,
+    8.6935
+   ],
+   "size": [
+    101.6507,
+    155.5799,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_1431090639",
+   "name": "B_1431090639_university",
+   "group": "Buildings",
+   "tri": 1262,
+   "center": [
+    369.4893,
+    -27.7659,
+    8.6935
+   ],
+   "size": [
+    74.355,
+    76.0359,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_1431090640",
+   "name": "B_1431090640_university",
+   "group": "Buildings",
+   "tri": 1816,
+   "center": [
+    339.2812,
+    -114.8121,
+    8.6935
+   ],
+   "size": [
+    74.9669,
+    128.9745,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_1466169448",
+   "name": "B_1466169448_硕丰苑33栋",
+   "group": "Buildings",
+   "tri": 1620,
+   "center": [
+    708.3213,
+    341.9406,
+    10.8335
+   ],
+   "size": [
+    26.1178,
+    47.9316,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_1466169449",
+   "name": "B_1466169449_硕丰苑30栋",
+   "group": "Buildings",
+   "tri": 3357,
+   "center": [
+    727.7389,
+    418.4373,
+    10.8335
+   ],
+   "size": [
+    75.0624,
+    74.0071,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_1466169450",
+   "name": "B_1466169450_硕丰苑32栋",
+   "group": "Buildings",
+   "tri": 2283,
+   "center": [
+    768.6887,
+    328.3379,
+    10.8335
+   ],
+   "size": [
+    39.7532,
+    64.5177,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_1466169451",
+   "name": "B_1466169451_硕丰苑31栋",
+   "group": "Buildings",
+   "tri": 2244,
+   "center": [
+    791.863,
+    379.8732,
+    10.8335
+   ],
+   "size": [
+    45.027,
+    57.499,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_1584849462",
+   "name": "B_1584849462_roof",
+   "group": "Buildings",
+   "tri": 10063,
+   "center": [
+    250.1836,
+    -434.4134,
+    5.0669
+   ],
+   "size": [
+    35.7846,
+    35.9148,
+    10.1599
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_1584849464",
+   "name": "B_1584849464_dormitory",
+   "group": "Buildings",
+   "tri": 2976,
+   "center": [
+    226.7007,
+    815.5449,
+    10.8335
+   ],
+   "size": [
+    67.7568,
+    67.71,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_1584849465",
+   "name": "B_1584849465_dormitory",
+   "group": "Buildings",
+   "tri": 2560,
+   "center": [
+    242.7327,
+    876.665,
+    10.8335
+   ],
+   "size": [
+    68.3601,
+    54.3612,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_1584849466",
+   "name": "B_1584849466_dormitory",
+   "group": "Buildings",
+   "tri": 3244,
+   "center": [
+    288.4079,
+    822.1305,
+    10.8335
+   ],
+   "size": [
+    68.7158,
+    91.0146,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_1584849467",
+   "name": "B_1584849467_dormitory",
+   "group": "Buildings",
+   "tri": 2348,
+   "center": [
+    331.3393,
+    792.6624,
+    10.8335
+   ],
+   "size": [
+    44.0314,
+    72.6549,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_1584849468",
+   "name": "B_1584849468_dormitory",
+   "group": "Buildings",
+   "tri": 2112,
+   "center": [
+    280.8156,
+    759.314,
+    10.8335
+   ],
+   "size": [
+    67.796,
+    41.2359,
+    21.693
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_1584849469",
+   "name": "B_1584849469_university",
+   "group": "Buildings",
+   "tri": 433,
+   "center": [
+    241.9331,
+    779.8469,
+    2.8285
+   ],
+   "size": [
+    28.6178,
+    25.9585,
+    5.683
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_8407525",
+   "name": "B_8407525_南门",
+   "group": "Buildings",
+   "tri": 152,
+   "center": [
+    -486.8873,
+    -714.8796,
+    2.075
+   ],
+   "size": [
+    30.3683,
+    23.9175,
+    3.93
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_8426842",
+   "name": "B_8426842_五号科研楼",
+   "group": "Buildings",
+   "tri": 2636,
+   "center": [
+    -252.2739,
+    527.54,
+    8.6935
+   ],
+   "size": [
+    126.2767,
+    122.1896,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_10807928",
+   "name": "B_10807928_A栋",
+   "group": "Buildings",
+   "tri": 2616,
+   "center": [
+    -608.9478,
+    -383.9255,
+    10.8735
+   ],
+   "size": [
+    109.6061,
+    108.0191,
+    21.773
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_10807929",
+   "name": "B_10807929_B栋",
+   "group": "Buildings",
+   "tri": 2616,
+   "center": [
+    -636.6803,
+    -461.5975,
+    10.8735
+   ],
+   "size": [
+    109.9604,
+    108.2188,
+    21.773
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_11031411",
+   "name": "B_11031411_电子科学技术研究院大楼",
+   "group": "Buildings",
+   "tri": 4743,
+   "center": [
+    -450.5233,
+    213.3597,
+    6.7385
+   ],
+   "size": [
+    185.7534,
+    176.7122,
+    13.503
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_11032065",
+   "name": "B_11032065_创新中心",
+   "group": "Buildings",
+   "tri": 4988,
+   "center": [
+    -561.1373,
+    -103.5977,
+    12.6035
+   ],
+   "size": [
+    126.3134,
+    136.2562,
+    25.233
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_11127417",
+   "name": "B_11127417_一号科研实验楼 · 科研楼B区",
+   "group": "Buildings",
+   "tri": 4826,
+   "center": [
+    11.944,
+    160.3496,
+    8.6935
+   ],
+   "size": [
+    144.6584,
+    92.309,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_11127418",
+   "name": "B_11127418_基础实验大楼",
+   "group": "Buildings",
+   "tri": 2210,
+   "center": [
+    13.2896,
+    52.7717,
+    2.8285
+   ],
+   "size": [
+    105.2784,
+    87.2209,
+    5.683
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_11334253",
+   "name": "B_11334253_C区",
+   "group": "Buildings",
+   "tri": 2561,
+   "center": [
+    -406.605,
+    287.6613,
+    4.7835
+   ],
+   "size": [
+    155.4986,
+    155.3158,
+    9.593
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_11334255",
+   "name": "B_11334255_A区",
+   "group": "Buildings",
+   "tri": 2724,
+   "center": [
+    -298.4413,
+    427.4234,
+    8.6935
+   ],
+   "size": [
+    116.0124,
+    113.5743,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_B_11665641",
+   "name": "B_11665641_B区",
+   "group": "Buildings",
+   "tri": 2834,
+   "center": [
+    -376.9724,
+    381.6584,
+    8.6935
+   ],
+   "size": [
+    115.112,
+    127.4774,
+    17.413
+   ],
+   "collision": true,
+   "file": "Shells.fbx"
+  },
+  {
+   "id": "SM_LIB_TERRACE",
+   "name": "LIB_TERRACE_图书馆台基",
+   "group": "Interiors/LIB",
+   "tri": 1968,
+   "center": [
+    -160.9438,
+    -35.0611,
+    2.095
+   ],
+   "size": [
+    120.2627,
+    116.6854,
+    4.11
+   ],
+   "collision": true,
+   "file": "LIB.fbx"
+  },
+  {
+   "id": "SM_LIB_BASE",
+   "name": "LIB_BASE_图书馆",
+   "group": "Interiors/LIB",
+   "tri": 1790,
+   "center": [
+    -165.0689,
+    -34.6731,
+    4.937
+   ],
+   "size": [
+    105.4657,
+    105.8698,
+    5.014
+   ],
+   "collision": true,
+   "file": "LIB.fbx"
+  },
+  {
+   "id": "SM_LIB_F01",
+   "name": "LIB_F01_图书馆",
+   "group": "Interiors/LIB",
+   "tri": 93875,
+   "center": [
+    -165.0689,
+    -34.6735,
+    5.3367
+   ],
+   "size": [
+    102.6857,
+    103.0894,
+    6.4207
+   ],
+   "collision": true,
+   "file": "LIB.fbx"
+  },
+  {
+   "id": "SM_LIB_F02",
+   "name": "LIB_F02_图书馆",
+   "group": "Interiors/LIB",
+   "tri": 56171,
+   "center": [
+    -165.0689,
+    -34.6735,
+    10.0435
+   ],
+   "size": [
+    102.6857,
+    103.0894,
+    6.607
+   ],
+   "collision": true,
+   "file": "LIB.fbx"
+  },
+  {
+   "id": "SM_LIB_F03",
+   "name": "LIB_F03_图书馆",
+   "group": "Interiors/LIB",
+   "tri": 56262,
+   "center": [
+    -165.0689,
+    -34.6735,
+    14.8435
+   ],
+   "size": [
+    102.6857,
+    103.0894,
+    6.607
+   ],
+   "collision": true,
+   "file": "LIB.fbx"
+  },
+  {
+   "id": "SM_LIB_F04",
+   "name": "LIB_F04_图书馆",
+   "group": "Interiors/LIB",
+   "tri": 53068,
+   "center": [
+    -165.0689,
+    -34.6735,
+    19.155
+   ],
+   "size": [
+    102.6857,
+    103.0894,
+    5.63
+   ],
+   "collision": true,
+   "file": "LIB.fbx"
+  },
+  {
+   "id": "SM_LIB_ROOF",
+   "name": "LIB_ROOF_图书馆",
+   "group": "Interiors/LIB",
+   "tri": 19620,
+   "center": [
+    -165.0691,
+    -34.6731,
+    25.4955
+   ],
+   "size": [
+    101.5963,
+    102.0009,
+    8.711
+   ],
+   "collision": true,
+   "file": "LIB.fbx"
+  },
+  {
+   "id": "SM_PIN_BASE",
+   "name": "PIN_BASE_品学楼",
+   "group": "Interiors/PIN",
+   "tri": 3590,
+   "center": [
+    263.2896,
+    83.7399,
+    2.165
+   ],
+   "size": [
+    214.7598,
+    213.1689,
+    4.31
+   ],
+   "collision": true,
+   "file": "PIN.fbx"
+  },
+  {
+   "id": "SM_PIN_F01",
+   "name": "PIN_F01_品学楼",
+   "group": "Interiors/PIN",
+   "tri": 98001,
+   "center": [
+    263.2902,
+    84.2628,
+    2.6725
+   ],
+   "size": [
+    211.4752,
+    208.8376,
+    5.195
+   ],
+   "collision": true,
+   "file": "PIN.fbx"
+  },
+  {
+   "id": "SM_PIN_F02",
+   "name": "PIN_F02_品学楼",
+   "group": "Interiors/PIN",
+   "tri": 99075,
+   "center": [
+    263.2902,
+    84.2628,
+    6.6725
+   ],
+   "size": [
+    211.4752,
+    208.8376,
+    5.195
+   ],
+   "collision": true,
+   "file": "PIN.fbx"
+  },
+  {
+   "id": "SM_PIN_F03",
+   "name": "PIN_F03_品学楼",
+   "group": "Interiors/PIN",
+   "tri": 99348,
+   "center": [
+    263.2902,
+    84.2628,
+    10.6725
+   ],
+   "size": [
+    211.4752,
+    208.8376,
+    5.195
+   ],
+   "collision": true,
+   "file": "PIN.fbx"
+  },
+  {
+   "id": "SM_PIN_F04",
+   "name": "PIN_F04_品学楼",
+   "group": "Interiors/PIN",
+   "tri": 97398,
+   "center": [
+    263.2902,
+    84.2628,
+    14.1675
+   ],
+   "size": [
+    211.4752,
+    208.8376,
+    4.185
+   ],
+   "collision": true,
+   "file": "PIN.fbx"
+  },
+  {
+   "id": "SM_PIN_ROOF",
+   "name": "PIN_ROOF_品学楼",
+   "group": "Interiors/PIN",
+   "tri": 3948,
+   "center": [
+    263.3038,
+    84.263,
+    17.1375
+   ],
+   "size": [
+    210.9177,
+    208.2536,
+    2.085
+   ],
+   "collision": true,
+   "file": "PIN.fbx"
+  },
+  {
+   "id": "SM_LIR_BASE",
+   "name": "LIR_BASE_立人楼",
+   "group": "Interiors/LIR",
+   "tri": 1933,
+   "center": [
+    201.1315,
+    -161.5396,
+    2.165
+   ],
+   "size": [
+    185.7283,
+    169.3212,
+    4.31
+   ],
+   "collision": true,
+   "file": "LIR.fbx"
+  },
+  {
+   "id": "SM_LIR_F01",
+   "name": "LIR_F01_立人楼",
+   "group": "Interiors/LIR",
+   "tri": 75826,
+   "center": [
+    201.1505,
+    -161.7626,
+    2.6725
+   ],
+   "size": [
+    182.4063,
+    165.2731,
+    5.195
+   ],
+   "collision": true,
+   "file": "LIR.fbx"
+  },
+  {
+   "id": "SM_LIR_F02",
+   "name": "LIR_F02_立人楼",
+   "group": "Interiors/LIR",
+   "tri": 76764,
+   "center": [
+    201.1505,
+    -161.7626,
+    6.6725
+   ],
+   "size": [
+    182.4063,
+    165.2731,
+    5.195
+   ],
+   "collision": true,
+   "file": "LIR.fbx"
+  },
+  {
+   "id": "SM_LIR_F03",
+   "name": "LIR_F03_立人楼",
+   "group": "Interiors/LIR",
+   "tri": 76995,
+   "center": [
+    201.1505,
+    -161.7626,
+    10.6725
+   ],
+   "size": [
+    182.4063,
+    165.2731,
+    5.195
+   ],
+   "collision": true,
+   "file": "LIR.fbx"
+  },
+  {
+   "id": "SM_LIR_F04",
+   "name": "LIR_F04_立人楼",
+   "group": "Interiors/LIR",
+   "tri": 75153,
+   "center": [
+    201.1505,
+    -161.7626,
+    14.1675
+   ],
+   "size": [
+    182.4063,
+    165.2731,
+    4.185
+   ],
+   "collision": true,
+   "file": "LIR.fbx"
+  },
+  {
+   "id": "SM_LIR_ROOF",
+   "name": "LIR_ROOF_立人楼",
+   "group": "Interiors/LIR",
+   "tri": 1356,
+   "center": [
+    201.147,
+    -161.8405,
+    17.0325
+   ],
+   "size": [
+    181.8275,
+    164.8503,
+    1.875
+   ],
+   "collision": true,
+   "file": "LIR.fbx"
+  },
+  {
+   "id": "SM_DOR_BASE",
+   "name": "DOR_BASE_学知苑1栋",
+   "group": "Interiors/DOR",
+   "tri": 1273,
+   "center": [
+    176.9269,
+    510.4446,
+    1.857
+   ],
+   "size": [
+    86.1187,
+    54.9083,
+    3.694
+   ],
+   "collision": true,
+   "file": "DOR.fbx"
+  },
+  {
+   "id": "SM_DOR_F01",
+   "name": "DOR_F01_学知苑1栋",
+   "group": "Interiors/DOR",
+   "tri": 42392,
+   "center": [
+    176.9113,
+    510.4587,
+    2.3225
+   ],
+   "size": [
+    82.4406,
+    51.2302,
+    4.495
+   ],
+   "collision": true,
+   "file": "DOR.fbx"
+  },
+  {
+   "id": "SM_DOR_F02",
+   "name": "DOR_F02_学知苑1栋",
+   "group": "Interiors/DOR",
+   "tri": 43192,
+   "center": [
+    176.9113,
+    510.4587,
+    5.6225
+   ],
+   "size": [
+    82.4406,
+    51.2302,
+    4.495
+   ],
+   "collision": true,
+   "file": "DOR.fbx"
+  },
+  {
+   "id": "SM_DOR_F03",
+   "name": "DOR_F03_学知苑1栋",
+   "group": "Interiors/DOR",
+   "tri": 43402,
+   "center": [
+    176.9113,
+    510.4587,
+    8.9225
+   ],
+   "size": [
+    82.4406,
+    51.2302,
+    4.495
+   ],
+   "collision": true,
+   "file": "DOR.fbx"
+  },
+  {
+   "id": "SM_DOR_F04",
+   "name": "DOR_F04_学知苑1栋",
+   "group": "Interiors/DOR",
+   "tri": 42862,
+   "center": [
+    176.9113,
+    510.4587,
+    12.2225
+   ],
+   "size": [
+    82.4406,
+    51.2302,
+    4.495
+   ],
+   "collision": true,
+   "file": "DOR.fbx"
+  },
+  {
+   "id": "SM_DOR_F05",
+   "name": "DOR_F05_学知苑1栋",
+   "group": "Interiors/DOR",
+   "tri": 43042,
+   "center": [
+    176.9113,
+    510.4587,
+    15.5225
+   ],
+   "size": [
+    82.4406,
+    51.2302,
+    4.495
+   ],
+   "collision": true,
+   "file": "DOR.fbx"
+  },
+  {
+   "id": "SM_DOR_F06",
+   "name": "DOR_F06_学知苑1栋",
+   "group": "Interiors/DOR",
+   "tri": 42472,
+   "center": [
+    176.9113,
+    510.4587,
+    18.3175
+   ],
+   "size": [
+    82.4406,
+    51.2302,
+    3.485
+   ],
+   "collision": true,
+   "file": "DOR.fbx"
+  },
+  {
+   "id": "SM_DOR_ROOF",
+   "name": "DOR_ROOF_学知苑1栋",
+   "group": "Interiors/DOR",
+   "tri": 116,
+   "center": [
+    176.9184,
+    510.4524,
+    20.8325
+   ],
+   "size": [
+    82.2061,
+    50.9959,
+    1.875
+   ],
+   "collision": true,
+   "file": "DOR.fbx"
+  },
+  {
+   "id": "SM_DIN_BASE",
+   "name": "DIN_BASE_银杏苑 · 银桦餐厅",
+   "group": "Interiors/DIN",
+   "tri": 1445,
+   "center": [
+    52.8127,
+    451.7635,
+    2.605
+   ],
+   "size": [
+    120.0115,
+    98.2794,
+    5.19
+   ],
+   "collision": true,
+   "file": "DIN.fbx"
+  },
+  {
+   "id": "SM_DIN_F01",
+   "name": "DIN_F01_银杏苑 · 银桦餐厅",
+   "group": "Interiors/DIN",
+   "tri": 50567,
+   "center": [
+    52.8132,
+    451.7805,
+    3.1725
+   ],
+   "size": [
+    116.3733,
+    94.6065,
+    6.195
+   ],
+   "collision": true,
+   "file": "DIN.fbx"
+  },
+  {
+   "id": "SM_DIN_F02",
+   "name": "DIN_F02_银杏苑 · 银桦餐厅",
+   "group": "Interiors/DIN",
+   "tri": 49645,
+   "center": [
+    52.8132,
+    451.7805,
+    7.6675
+   ],
+   "size": [
+    116.3733,
+    94.6065,
+    5.185
+   ],
+   "collision": true,
+   "file": "DIN.fbx"
+  },
+  {
+   "id": "SM_DIN_ROOF",
+   "name": "DIN_ROOF_银杏苑 · 银桦餐厅",
+   "group": "Interiors/DIN",
+   "tri": 340,
+   "center": [
+    52.8131,
+    451.773,
+    11.0325
+   ],
+   "size": [
+    116.1212,
+    94.3696,
+    1.875
+   ],
+   "collision": true,
+   "file": "DIN.fbx"
+  }
+ ],
+ "players": [
+  {
+   "name": "图书馆",
+   "code": "LIB",
+   "start": [
+    -127.81,
+    -62.17,
+    3.7
+   ],
+   "look": [
+    -0.8,
+    0.6
+   ],
+   "height": 4.8,
+   "count": 4
+  },
+  {
+   "name": "品学楼",
+   "code": "PIN",
+   "start": [
+    193.23,
+    -13.2,
+    1.28
+   ],
+   "look": [
+    0.59,
+    0.81
+   ],
+   "height": 4.0,
+   "count": 4
+  },
+  {
+   "name": "立人楼",
+   "code": "LIR",
+   "start": [
+    180.56,
+    -85.75,
+    1.28
+   ],
+   "look": [
+    0.13,
+    -0.99
+   ],
+   "height": 4.0,
+   "count": 4
+  },
+  {
+   "name": "学知苑1栋",
+   "code": "DOR",
+   "start": [
+    163.77,
+    521.77,
+    1.28
+   ],
+   "look": [
+    0.4,
+    -0.91
+   ],
+   "height": 3.3,
+   "count": 6
+  },
+  {
+   "name": "银杏苑 · 银桦餐厅",
+   "code": "DIN",
+   "start": [
+    26.06,
+    441.75,
+    1.28
+   ],
+   "look": [
+    0.36,
+    0.93
+   ],
+   "height": 5.0,
+   "count": 2
+  }
+ ],
+ "photoViews": {
+  "avenue": {
+   "eye": [
+    -133.8973,
+    -404.445,
+    1.78
+   ],
+   "aim": [
+    -107.1493,
+    -368.133,
+    9.89
+   ],
+   "lens": 28,
+   "label": "银杏大道"
+  },
+  "cabins": {
+   "eye": [
+    -102.8374,
+    -377.1589,
+    1.73
+   ],
+   "aim": [
+    -105.0968,
+    -395.8764,
+    2.62
+   ],
+   "lens": 33,
+   "label": "林间三角木屋"
+  },
+  "ginkgo_sign": {
+   "eye": [
+    -128.6574,
+    -403.3416,
+    1.56
+   ],
+   "aim": [
+    -112.6276,
+    -380.6205,
+    5.25
+   ],
+   "lens": 35,
+   "label": "银杏大道 · 路牌"
+  },
+  "waterlight": {
+   "eye": [
+    -342.979251854398,
+    43.725153487573195,
+    2.82
+   ],
+   "aim": [
+    -310.9816255381282,
+    28.010013967850337,
+    2.97
+   ],
+   "lens": 43.5,
+   "label": "湖上灯影",
+   "night": true
+  },
+  "lawn": {
+   "eye": [
+    -138.281,
+    -385.297,
+    1.52
+   ],
+   "aim": [
+    -149.307,
+    -403.261,
+    5.79
+   ],
+   "lens": 26,
+   "label": "银杏林 · 草坪"
+  },
+  "atrium": {
+   "eye": [
+    -168.479,
+    -48.746,
+    9.02
+   ],
+   "aim": [
+    -164.084,
+    -28.915,
+    14.54
+   ],
+   "lens": 15.8,
+   "label": "图书馆 · 挑空中庭",
+   "indoors": true
+  },
+  "skylight": {
+   "eye": [
+    -171.05,
+    -40.314,
+    4.36
+   ],
+   "aim": [
+    -163.458,
+    -30.089,
+    15.13
+   ],
+   "lens": 16.8,
+   "label": "图书馆 · 八角天窗",
+   "indoors": true
+  },
+  "main_side": {
+   "eye": [
+    -209.146,
+    -453.975,
+    3.1
+   ],
+   "aim": [
+    -281.099,
+    -456.251,
+    12.93
+   ],
+   "lens": 23.5,
+   "label": "主楼 · 暮色侧廊"
+  },
+  "clock_dusk": {
+   "eye": [
+    73.398,
+    -399.435,
+    3.17
+   ],
+   "aim": [
+    172.28,
+    -543.377,
+    10.84
+   ],
+   "lens": 33,
+   "label": "宣邦楼 · 夕照湖面"
+  },
+  "main": {
+   "eye": [
+    -242.321,
+    -391.231,
+    2.31
+   ],
+   "aim": [
+    -287.753,
+    -449.075,
+    14.012
+   ],
+   "lens": 22,
+   "label": "主楼 · 石柱长廊"
+  },
+  "clock": {
+   "eye": [
+    69.919,
+    -440.091,
+    4.35
+   ],
+   "aim": [
+    245.739,
+    -480.006,
+    19.45
+   ],
+   "lens": 31,
+   "label": "宣邦楼 · 湖畔钟塔"
+  },
+  "motto": {
+   "eye": [
+    107.177,
+    67.749,
+    3.18
+   ],
+   "aim": [
+    189.836,
+    79.664,
+    5.95
+   ],
+   "lens": 37,
+   "label": "品学楼 · 校训连廊"
+  }
+ },
+ "stats": {
+  "buildings": 183,
+  "roads": 540,
+  "trees": 11228,
+  "sports": 113,
+  "triangles": 3474090,
+  "rooms": 506,
+  "ginkgo": 369,
+  "wingLamps": 121,
+  "cabins": 3
+ },
+ "source": "Map data © OpenStreetMap contributors, ODbL 1.0. Interior layouts and heights are illustrative."
+}

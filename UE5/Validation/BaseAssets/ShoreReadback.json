@@ -1,0 +1,27 @@
+{
+  "version": "4.5.3 LTS",
+  "objects": [
+    {
+      "id": "SM_ShoresSlabs",
+      "triangles": 3692,
+      "bounds_error_m": 6.103515625e-05,
+      "mean_rgba_error": 0.0014050602912902832,
+      "uv": true
+    },
+    {
+      "id": "SM_ShoresBronze",
+      "triangles": 2016,
+      "bounds_error_m": 6.103515625e-05,
+      "mean_rgba_error": 0.0004170238971710205,
+      "uv": true
+    },
+    {
+      "id": "SM_ShoresAmber",
+      "triangles": 1008,
+      "bounds_error_m": 4.57763671875e-05,
+      "mean_rgba_error": 0.00018745660781860352,
+      "uv": true
+    }
+  ],
+  "sha256": "9ee330e41fbfbdeb6c94e79b59f976cc1e8001114464f3cb09aeea5bc75547c0"
+}

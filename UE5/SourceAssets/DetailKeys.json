@@ -1,0 +1,218 @@
+[
+  {
+    "id": 23,
+    "category": "湖畔楼宇",
+    "name": "钟楼穹顶",
+    "hotkey": "Shift + 1",
+    "shot": "east_crown",
+    "ue_key": "One",
+    "fov": 57.221
+  },
+  {
+    "id": 24,
+    "category": "湖畔楼宇",
+    "name": "钟面与指针",
+    "hotkey": "Shift + 2",
+    "shot": "east_dial",
+    "ue_key": "Two",
+    "fov": 48.456
+  },
+  {
+    "id": 25,
+    "category": "湖畔楼宇",
+    "name": "湖畔拱廊",
+    "hotkey": "Shift + 3",
+    "shot": "east_bays",
+    "ue_key": "Three",
+    "fov": 67.38
+  },
+  {
+    "id": 26,
+    "category": "湖畔楼宇",
+    "name": "水边平台",
+    "hotkey": "Shift + 4",
+    "shot": "east_quay",
+    "ue_key": "Four",
+    "fov": 51.885
+  },
+  {
+    "id": 27,
+    "category": "湖畔楼宇",
+    "name": "湖岸柳影",
+    "hotkey": "Shift + 5",
+    "shot": "willow",
+    "ue_key": "Five",
+    "fov": 77
+  },
+  {
+    "id": 28,
+    "category": "湖畔楼宇",
+    "name": "木椅与栈道",
+    "hotkey": "Shift + 6",
+    "shot": "boardwalk",
+    "ue_key": "Six",
+    "fov": 73
+  },
+  {
+    "id": 29,
+    "category": "湖畔楼宇",
+    "name": "东湖水鸟",
+    "hotkey": "Shift + 7",
+    "shot": "waterbirds",
+    "ue_key": "Seven",
+    "fov": 55.0
+  },
+  {
+    "id": 30,
+    "category": "湖畔楼宇",
+    "name": "主楼灯径",
+    "hotkey": "Shift + 8",
+    "shot": "promenade",
+    "ue_key": "Eight",
+    "fov": 78
+  },
+  {
+    "id": 31,
+    "category": "湖畔楼宇",
+    "name": "主楼石阶",
+    "hotkey": "Shift + 9",
+    "shot": "steps",
+    "ue_key": "Nine",
+    "fov": 71
+  },
+  {
+    "id": 32,
+    "category": "湖畔楼宇",
+    "name": "柱廊拱门",
+    "hotkey": "Shift + 0",
+    "shot": "main_door",
+    "ue_key": "Zero",
+    "fov": 79.1
+  },
+  {
+    "id": 33,
+    "category": "湖畔楼宇",
+    "name": "品学楼连廊",
+    "hotkey": "Shift + T",
+    "shot": "arcade",
+    "ue_key": "T",
+    "fov": 74
+  },
+  {
+    "id": 34,
+    "category": "湖畔楼宇",
+    "name": "叠水喷泉",
+    "hotkey": "Shift + Y",
+    "shot": "basin",
+    "ue_key": "Y",
+    "fov": 65.4
+  },
+  {
+    "id": 35,
+    "category": "秋景生活",
+    "name": "银杏路缘",
+    "hotkey": "Shift + U",
+    "shot": "autumnpath",
+    "ue_key": "U",
+    "fov": 58
+  },
+  {
+    "id": 36,
+    "category": "秋景生活",
+    "name": "仰望秋枝",
+    "hotkey": "Shift + I",
+    "shot": "bough",
+    "ue_key": "I",
+    "fov": 70
+  },
+  {
+    "id": 37,
+    "category": "秋景生活",
+    "name": "木屋门前",
+    "hotkey": "Shift + O",
+    "shot": "hut",
+    "ue_key": "O",
+    "fov": 69
+  },
+  {
+    "id": 38,
+    "category": "秋景生活",
+    "name": "成电迎新牌",
+    "hotkey": "Shift + P",
+    "shot": "welcome",
+    "ue_key": "P",
+    "fov": 43.4
+  },
+  {
+    "id": 39,
+    "category": "秋景生活",
+    "name": "借阅服务台",
+    "hotkey": "Shift + G",
+    "shot": "counter",
+    "ue_key": "G",
+    "fov": 67
+  },
+  {
+    "id": 40,
+    "category": "秋景生活",
+    "name": "静读角",
+    "hotkey": "Shift + H",
+    "shot": "quiet",
+    "ue_key": "H",
+    "fov": 67
+  },
+  {
+    "id": 41,
+    "category": "秋景生活",
+    "name": "书架之间",
+    "hotkey": "Shift + J",
+    "shot": "books",
+    "ue_key": "J",
+    "fov": 73
+  },
+  {
+    "id": 42,
+    "category": "秋景生活",
+    "name": "信号演示",
+    "hotkey": "Shift + F1",
+    "shot": "display",
+    "ue_key": "F1",
+    "fov": 68
+  },
+  {
+    "id": 43,
+    "category": "秋景生活",
+    "name": "协同设计",
+    "hotkey": "Shift + F2",
+    "shot": "worktable",
+    "ue_key": "F2",
+    "fov": 68
+  },
+  {
+    "id": 44,
+    "category": "秋景生活",
+    "name": "学知苑公告栏",
+    "hotkey": "Shift + F3",
+    "shot": "clubs",
+    "ue_key": "F3",
+    "fov": 66
+  },
+  {
+    "id": 45,
+    "category": "秋景生活",
+    "name": "面点窗口",
+    "hotkey": "Shift + F4",
+    "shot": "window",
+    "ue_key": "F4",
+    "fov": 74
+  },
+  {
+    "id": 46,
+    "category": "秋景生活",
+    "name": "午餐桌",
+    "hotkey": "Shift + F5",
+    "shot": "meal",
+    "ue_key": "F5",
+    "fov": 56
+  }
+]

@@ -1,0 +1,211 @@
+{
+  "objects": [
+    {
+      "id": "SM_AmberBranches",
+      "name": "银杏大道 · 秋枝与叶柄",
+      "tri": 24704,
+      "role": "Cedar",
+      "collision": false,
+      "max_distance": 145
+    },
+    {
+      "id": "SM_GinkgoFans",
+      "name": "银杏大道 · 透光银杏扇叶",
+      "tri": 58140,
+      "role": "Fans",
+      "collision": false,
+      "max_distance": 145
+    },
+    {
+      "id": "SM_BotanicVerge",
+      "name": "银杏大道 · 麦冬与秋草",
+      "tri": 28114,
+      "role": "Herbarium",
+      "collision": false,
+      "max_distance": 93
+    },
+    {
+      "id": "SM_AutumnRill",
+      "name": "银杏大道 · 卷边落叶和金黄叶堆",
+      "tri": 25838,
+      "role": "Herbarium",
+      "collision": false,
+      "max_distance": 93
+    },
+    {
+      "id": "SM_SplitCurb",
+      "name": "银杏大道 · 石缘分缝和雨水篦",
+      "tri": 13584,
+      "role": "Stone",
+      "collision": false,
+      "max_distance": 93
+    },
+    {
+      "id": "SM_WoodlandHut",
+      "name": "木屋 · 木作与鳞片屋瓦",
+      "tri": 6420,
+      "role": "Cedar",
+      "collision": false,
+      "max_distance": 145
+    },
+    {
+      "id": "SM_CopperHut",
+      "name": "木屋 · 檐沟和铜配件",
+      "tri": 3312,
+      "role": "Bronze",
+      "collision": false,
+      "max_distance": 93
+    },
+    {
+      "id": "SM_LanternHut",
+      "name": "木屋 · 褶帘与暖灯",
+      "tri": 936,
+      "role": "Lantern",
+      "collision": false,
+      "max_distance": 145
+    }
+  ],
+  "cameras": [],
+  "lights": [
+    {
+      "name": "三角木屋 · 檐下灯 01",
+      "point": [
+        -115.2369155883789,
+        -404.6341247558594,
+        1.7899999618530273
+      ],
+      "power": 6.8,
+      "radius": 5.0,
+      "rgb": [
+        1.0,
+        0.57,
+        0.25
+      ],
+      "night_only": true,
+      "source_radius_cm": 37.0,
+      "max_draw_distance_cm": 5550.0
+    },
+    {
+      "name": "三角木屋 · 檐下灯 02",
+      "point": [
+        -109.44567108154297,
+        -396.7904052734375,
+        1.7899999618530273
+      ],
+      "power": 6.8,
+      "radius": 5.0,
+      "rgb": [
+        1.0,
+        0.57,
+        0.25
+      ],
+      "night_only": true,
+      "source_radius_cm": 37.0,
+      "max_draw_distance_cm": 5550.0
+    },
+    {
+      "name": "三角木屋 · 檐下灯 03",
+      "point": [
+        -103.65442657470703,
+        -388.9466552734375,
+        1.7899999618530273
+      ],
+      "power": 6.8,
+      "radius": 5.0,
+      "rgb": [
+        1.0,
+        0.57,
+        0.25
+      ],
+      "night_only": true,
+      "source_radius_cm": 37.0,
+      "max_draw_distance_cm": 5550.0
+    },
+    {
+      "name": "三角木屋 · 桌面暖光 01",
+      "point": [
+        -113.99403549923395,
+        -405.86609435126627,
+        1.694
+      ],
+      "power": 2.38,
+      "radius": 2.6,
+      "rgb": [
+        1.0,
+        0.76,
+        0.46
+      ],
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 21.0,
+      "max_draw_distance_cm": 3920.0
+    },
+    {
+      "name": "三角木屋 · 桌面暖光 02",
+      "point": [
+        -108.20279099239801,
+        -398.0223748688444,
+        1.694
+      ],
+      "power": 2.38,
+      "radius": 2.6,
+      "rgb": [
+        1.0,
+        0.76,
+        0.46
+      ],
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 21.0,
+      "max_draw_distance_cm": 3920.0
+    },
+    {
+      "name": "三角木屋 · 桌面暖光 03",
+      "point": [
+        -102.41154648556207,
+        -390.1786248688444,
+        1.694
+      ],
+      "power": 2.38,
+      "radius": 2.6,
+      "rgb": [
+        1.0,
+        0.76,
+        0.46
+      ],
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 21.0,
+      "max_draw_distance_cm": 3920.0
+    }
+  ],
+  "triangles": 161048,
+  "counts": {
+    "boughs": 148,
+    "canopy_fans": 13310,
+    "featured_ginkgo": 32,
+    "kerbstones": 200,
+    "rain_grilles": 10,
+    "ground_fans": 5722,
+    "grass_tufts": 832,
+    "shingle_tabs": 1086,
+    "porch_lanterns": 6
+  },
+  "source_photos": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "metres": true,
+  "collision": false
+}

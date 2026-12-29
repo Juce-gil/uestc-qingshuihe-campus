@@ -1,0 +1,101 @@
+{
+  "objects": [
+    {
+      "id": "SM_FieldPosts",
+      "name": "运动场 · 看台照明与球门",
+      "tri": 8584,
+      "role": "SportsLight",
+      "collision": true
+    },
+    {
+      "id": "SM_OvalTrack",
+      "name": "运动场 · 陶红弯道与缓冲区",
+      "tri": 9068,
+      "role": "Track",
+      "collision": true,
+      "shadow": false
+    },
+    {
+      "id": "SM_RollingField",
+      "name": "运动场 · 修剪草坪",
+      "tri": 72,
+      "role": "Pitch",
+      "collision": false,
+      "shadow": false
+    },
+    {
+      "id": "SM_LaneMark",
+      "name": "运动场 · 分道线和球场界线",
+      "tri": 8508,
+      "role": "Chalk",
+      "collision": false,
+      "shadow": false
+    },
+    {
+      "id": "SM_GoalWeb",
+      "name": "运动场 · 球门网与斜撑",
+      "tri": 6816,
+      "role": "Chalk",
+      "collision": false,
+      "max_distance": 180,
+      "shadow": false
+    },
+    {
+      "id": "SM_PitchFlag",
+      "name": "运动场 · 角旗与起点标牌",
+      "tri": 240,
+      "role": "Print",
+      "collision": false,
+      "shadow": false
+    }
+  ],
+  "cameras": [
+    {
+      "key": "southtrack",
+      "title": "体育场 · 弧形跑道与草坪",
+      "eye": [
+        183.11517333984375,
+        -821.1939697265625,
+        36.0
+      ],
+      "look": [
+        99.6465835571289,
+        -765.2208251953125,
+        3.0
+      ],
+      "fov": 72.0
+    },
+    {
+      "key": "northtrack",
+      "title": "教学区 · 田径场与训练馆",
+      "eye": [
+        687.6566162109375,
+        -331.71728515625,
+        99.0
+      ],
+      "look": [
+        594.6607666015625,
+        -173.8762969970703,
+        0.0
+      ],
+      "fov": 64.0
+    }
+  ],
+  "lights": [],
+  "triangles": 33288,
+  "replaces": [
+    "SM_Courtyard"
+  ],
+  "features": {
+    "sites": 2,
+    "goals": 4,
+    "lanes_per_field": 6,
+    "corner_flags": 8,
+    "lights_moved": 4
+  },
+  "observations": [
+    15,
+    16
+  ],
+  "note": "草场沿原有球门定向。跑道线、尺寸、分道数与灯杆间距按游戏画面和场地净空估算。"
+}

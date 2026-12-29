@@ -1,0 +1,27 @@
+{
+  "errors": [],
+  "checks": [
+    {
+      "width": 1366,
+      "height": 870,
+      "sourceCards": 20,
+      "all": 68,
+      "new": 20,
+      "split": true,
+      "zoom": true,
+      "deepLinks": true,
+      "offline": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "sourceCards": 20,
+      "all": 68,
+      "new": 20,
+      "split": true,
+      "zoom": true,
+      "deepLinks": true,
+      "offline": true
+    }
+  ]
+}

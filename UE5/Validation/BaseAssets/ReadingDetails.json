@@ -1,0 +1,59 @@
+{
+  "step": "Complete",
+  "screens": true,
+  "levels": {
+    "Day": [
+      {
+        "mesh": "ReadingDetails_SM_ReadingCornice",
+        "label": "图书馆 · 白石梯裙与高窗格栅",
+        "visible": true,
+        "collision": "NoCollision",
+        "material": "M_Q_Atrium"
+      },
+      {
+        "mesh": "ReadingDetails_SM_ReadingScreens",
+        "label": "图书馆 · 银杏木框屏风",
+        "visible": true,
+        "collision": "NoCollision",
+        "material": "M_Q_Atrium"
+      }
+    ],
+    "Dusk": [
+      {
+        "mesh": "ReadingDetails_SM_ReadingCornice",
+        "label": "图书馆 · 白石梯裙与高窗格栅",
+        "visible": true,
+        "collision": "NoCollision",
+        "material": "M_Q_Atrium"
+      },
+      {
+        "mesh": "ReadingDetails_SM_ReadingScreens",
+        "label": "图书馆 · 银杏木框屏风",
+        "visible": true,
+        "collision": "NoCollision",
+        "material": "M_Q_Atrium"
+      }
+    ],
+    "Night": [
+      {
+        "mesh": "ReadingDetails_SM_ReadingCornice",
+        "label": "图书馆 · 白石梯裙与高窗格栅",
+        "visible": true,
+        "collision": "NoCollision",
+        "material": "M_Q_Atrium_Night"
+      },
+      {
+        "mesh": "ReadingDetails_SM_ReadingScreens",
+        "label": "图书馆 · 银杏木框屏风",
+        "visible": true,
+        "collision": "NoCollision",
+        "material": "M_Q_Atrium_Night"
+      }
+    ]
+  },
+  "meshes": {
+    "ReadingDetails_SM_ReadingCornice": 13560,
+    "ReadingDetails_SM_ReadingScreens": 1908
+  },
+  "errors": []
+}

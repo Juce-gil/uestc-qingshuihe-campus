@@ -1,0 +1,142 @@
+{
+  "n": 8,
+  "forward": "+X",
+  "up": "+Z",
+  "unit": "metre",
+  "FBX_unit": "cm",
+  "FBX_standard": "metres before pose * 100, object scale 1.0, apply listed scale in level",
+  "bones": [
+    "Root",
+    "Pelvis",
+    "Spine",
+    "Neck",
+    "Head",
+    "Hair",
+    "UpperArmL",
+    "ForearmL",
+    "HandL",
+    "ThighL",
+    "ShinL",
+    "FootL",
+    "ToeL",
+    "UpperArmR",
+    "ForearmR",
+    "HandR",
+    "ThighR",
+    "ShinR",
+    "FootR",
+    "ToeR"
+  ],
+  "material": "M_Walker",
+  "color": "Color",
+  "color_encoding": "sRGB uint8",
+  "fps": 30,
+  "duration": 1.0666666666666667,
+  "reference_speed_m_s": 1.1812500000000001,
+  "clips": [
+    {
+      "name": "AS_Walk",
+      "frames": 33,
+      "duration": 1.0666666666666667
+    },
+    {
+      "name": "AS_Idle",
+      "frames": 121,
+      "duration": 4.0
+    }
+  ],
+  "joint_error": {
+    "AS_Walk": 8.8e-07,
+    "AS_Idle": 4.5e-07
+  },
+  "people": [
+    {
+      "name": "Cypress",
+      "title": "青松",
+      "fbx": "SK_Walker01.fbx",
+      "vertex_count": 5618,
+      "triangle_count": 9228,
+      "height": 1.81,
+      "scale": 1.02373965,
+      "speed": 1.20929246,
+      "duration": 1.0666666666666667
+    },
+    {
+      "name": "Apricot",
+      "title": "杏叶",
+      "fbx": "SK_Walker02.fbx",
+      "vertex_count": 5375,
+      "triangle_count": 8528,
+      "height": 1.66,
+      "scale": 0.93946938,
+      "speed": 1.10974821,
+      "duration": 1.0666666666666667
+    },
+    {
+      "name": "Marine",
+      "title": "晴海",
+      "fbx": "SK_Walker03.fbx",
+      "vertex_count": 5397,
+      "triangle_count": 8740,
+      "height": 1.78,
+      "scale": 0.99496926,
+      "speed": 1.17530743,
+      "duration": 1.0666666666666667
+    },
+    {
+      "name": "Cloud",
+      "title": "白露",
+      "fbx": "SK_Walker04.fbx",
+      "vertex_count": 5348,
+      "triangle_count": 8694,
+      "height": 1.695,
+      "scale": 0.95928118,
+      "speed": 1.1331509,
+      "duration": 1.0666666666666667
+    },
+    {
+      "name": "Denim",
+      "title": "远山",
+      "fbx": "SK_Walker05.fbx",
+      "vertex_count": 5424,
+      "triangle_count": 8880,
+      "height": 1.76,
+      "scale": 0.99550774,
+      "speed": 1.17594352,
+      "duration": 1.0666666666666667
+    },
+    {
+      "name": "Maple",
+      "title": "枫红",
+      "fbx": "SK_Walker06.fbx",
+      "vertex_count": 4727,
+      "triangle_count": 7844,
+      "height": 1.64,
+      "scale": 0.92815464,
+      "speed": 1.09638267,
+      "duration": 1.0666666666666667
+    },
+    {
+      "name": "Graphite",
+      "title": "稜线",
+      "fbx": "SK_Walker07.fbx",
+      "vertex_count": 5852,
+      "triangle_count": 9656,
+      "height": 1.845,
+      "scale": 1.02216066,
+      "speed": 1.20742729,
+      "duration": 1.0666666666666667
+    },
+    {
+      "name": "Sage",
+      "title": "秋禾",
+      "fbx": "SK_Walker08.fbx",
+      "vertex_count": 5400,
+      "triangle_count": 8768,
+      "height": 1.7,
+      "scale": 0.96211092,
+      "speed": 1.13649352,
+      "duration": 1.0666666666666667
+    }
+  ]
+}

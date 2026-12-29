@@ -1,0 +1,72 @@
+{
+  "objects": [
+    {
+      "id": "SM_PlazaStone",
+      "name": "时间广场与主楼 · 花岗岩基台与树池",
+      "tri": 1816,
+      "role": "Stone",
+      "collision": true
+    },
+    {
+      "id": "SM_PlazaBronze",
+      "name": "时间广场 · 铜饰与灯柱",
+      "tri": 620,
+      "role": "Bronze",
+      "collision": false
+    },
+    {
+      "id": "SM_PlazaLights",
+      "name": "时间广场 · 庭院暖灯",
+      "tri": 96,
+      "role": "Amber",
+      "collision": false
+    },
+    {
+      "id": "SM_PlazaFoliage",
+      "name": "主楼前庭与广场 · 精细灌木叶冠",
+      "tri": 5136,
+      "role": "Meadow",
+      "collision": false
+    }
+  ],
+  "cameras": [],
+  "lights": [
+    {
+      "name": "时间广场 · 日晷洗墙左",
+      "point": [
+        -55.825809478759766,
+        -117.07992553710938,
+        1.0399999618530273
+      ],
+      "rgb": [
+        1.0,
+        0.79,
+        0.49
+      ],
+      "power": 14.0,
+      "radius": 7.5,
+      "night_only": true,
+      "source_radius_cm": 22.0,
+      "max_draw_distance_cm": 11000.0
+    },
+    {
+      "name": "时间广场 · 日晷洗墙右",
+      "point": [
+        -48.20127868652344,
+        -122.47126770019531,
+        1.0399999618530273
+      ],
+      "rgb": [
+        1.0,
+        0.79,
+        0.49
+      ],
+      "power": 14.0,
+      "radius": 7.5,
+      "night_only": true,
+      "source_radius_cm": 22.0,
+      "max_draw_distance_cm": 11000.0
+    }
+  ],
+  "triangles": 7668
+}

@@ -1,0 +1,131 @@
+{
+  "objects": [
+    {
+      "id": "SM_SportTerrace",
+      "name": "体育中心 · 共享台地与踏步",
+      "tri": 15073,
+      "role": "Stone",
+      "collision": true
+    },
+    {
+      "id": "SM_SportShell",
+      "name": "体育中心 · 银色壳体与敞口看台",
+      "tri": 29704,
+      "role": "Cladding",
+      "collision": true
+    },
+    {
+      "id": "SM_SportGlazing",
+      "name": "体育中心 · 弧幕与入口玻璃",
+      "tri": 3188,
+      "role": "Trim",
+      "collision": true
+    },
+    {
+      "id": "SM_SportRib",
+      "name": "体育中心 · 屋脊铝肋与外露桁架",
+      "tri": 54964,
+      "role": "Bronze",
+      "collision": false
+    },
+    {
+      "id": "SM_SportLantern",
+      "name": "体育中心 · 暖色檐灯与门灯",
+      "tri": 1888,
+      "role": "Amber",
+      "collision": false
+    }
+  ],
+  "cameras": [
+    {
+      "key": "sports",
+      "title": "体育运动中心 · 一场两馆",
+      "eye": [
+        -268.0,
+        -446.0,
+        231.0
+      ],
+      "look": [
+        -43.0,
+        -749.0,
+        4.6
+      ],
+      "fov": 72
+    },
+    {
+      "key": "arena",
+      "title": "体育馆 · 弧形窗廊",
+      "eye": [
+        -119.75,
+        -651.8,
+        28.1
+      ],
+      "look": [
+        -196.8,
+        -739.8,
+        11.6
+      ],
+      "fov": 68.0
+    },
+    {
+      "key": "stand",
+      "title": "体育场 · 曲面看台",
+      "eye": [
+        180.2,
+        -799.4,
+        22.6
+      ],
+      "look": [
+        52.0,
+        -749.2,
+        6.4
+      ],
+      "fov": 72.0
+    },
+    {
+      "key": "training",
+      "title": "综合训练馆 · 拱顶与桁架",
+      "eye": [
+        631.5,
+        -162.0,
+        34.4
+      ],
+      "look": [
+        575.3,
+        -41.3,
+        10.2
+      ],
+      "fov": 57.0
+    }
+  ],
+  "lights": [],
+  "triangles": 104817,
+  "replaces": [
+    "SM_B_217855231",
+    "SM_B_217855275",
+    "SM_B_217855276",
+    "SM_B_217855279",
+    "SM_B_601600526"
+  ],
+  "features": {
+    "rolled_edge_ribs": 108,
+    "radial_spokes": 30,
+    "roof_vents": 30,
+    "angled_columns": 108,
+    "door_bays": 72,
+    "terrace_rows": 16,
+    "visor_seams": 55,
+    "stand_ribs": 28,
+    "training_skylights": 6,
+    "truss_webs": 80
+  },
+  "observations": [
+    5,
+    6,
+    15,
+    16
+  ],
+  "shared_plaza_road_clearance_m2": 1232.37,
+  "source": "Map data © OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+  "note": "原址外观建模，曲率、高度与构件数量为美术估算，未按竣工图测量。"
+}

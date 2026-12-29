@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "title": "主楼正面与旗台",
+    "url": "https://commons.wikimedia.org/wiki/File:电子科技大学清水河校区主楼_2024-05-02.jpg",
+    "source": "维基共享资源",
+    "locator": "文件页首幅照片",
+    "file": "电子科技大学清水河校区主楼_2024-05-02.jpg",
+    "date": "2024-05-02",
+    "observed": "主楼门廊上方有连续方孔檐层。中轴前方有一面红旗，深绿矮篱间的红黄花带左右对称。",
+    "suggestion": "main 机位主要看到开阔铺地。先核对机位与旗台的距离，轴线上补旗杆与低矮花篱，留出台阶前的通行面。"
+  },
+  {
+    "id": 2,
+    "title": "图书馆入口",
+    "url": "https://commons.wikimedia.org/wiki/File:Uestc_library.jpg",
+    "source": "维基共享资源",
+    "locator": "文件页首幅照片",
+    "file": "Uestc_library.jpg",
+    "date": "2011-08-25",
+    "observed": "门厅是高挑的矩形框，深色玻璃面缩入框内，两侧细横窗带与外翼竖窗形成对比。基座周边可见层叠草坡和暗红绿篱。",
+    "suggestion": "八边形轮廓与模型方向一致。可加强入口凹凸和边坡，旧照仅用于稳定构件，不用旧绿化覆盖近年摆设。"
+  },
+  {
+    "id": 3,
+    "title": "清水河日晷正面",
+    "url": "https://commons.wikimedia.org/wiki/File:电子科技大学清水河校区日晷.jpg",
+    "source": "维基共享资源",
+    "locator": "文件页首幅照片",
+    "file": "电子科技大学清水河校区日晷.jpg",
+    "date": "2022-03",
+    "observed": "倾斜盘面有外圈和内圈的空隙、四条较宽径向暗槽、中央凸起与长指针。",
+    "suggestion": "time_ring 当前以连续盘面和细刻度为主。可借用开槽细节，不依据此图决定时间广场中心是否应摆放日晷。"
+  },
+  {
+    "id": 4,
+    "title": "日晷侧面与树间铺地",
+    "url": "https://commons.wikimedia.org/wiki/File:电子科技大学清水河校区日晷_2.jpg",
+    "source": "维基共享资源",
+    "locator": "文件页首幅照片",
+    "file": "电子科技大学清水河校区日晷_2.jpg",
+    "date": "2022-03",
+    "observed": "侧角可辨低圆台与浅色斜面说明牌。周边树干刷白，树间有直行小径。",
+    "suggestion": "time_square 采用多级方台和开阔广场，与此处地面不同。应单独保留位置待核标记，勿照搬到大广场。"
+  },
+  {
+    "id": 5,
+    "title": "体育馆入口侧",
+    "url": "https://commons.wikimedia.org/wiki/File:电子科技大学清水河校区体育馆_2024-05-02.jpg",
+    "source": "维基共享资源",
+    "locator": "文件页首幅照片",
+    "file": "电子科技大学清水河校区体育馆_2024-05-02.jpg",
+    "date": "2024-05-02",
+    "observed": "银灰鼓起的屋盖有放射状凸肋，弧形深窗带下可见百叶、倾斜外柱、架空层和阶梯。",
+    "suggestion": "原体育馆沿轮廓直挤出后统一开窗，平屋面上有通用机房。应改为银灰卷边壳体、内收玻璃幕墙和带退进的基座。"
+  },
+  {
+    "id": 6,
+    "title": "从东湖望向体育场",
+    "url": "https://commons.wikimedia.org/wiki/File:Stadium_of_UESTC,_lake_view.jpg",
+    "source": "维基共享资源",
+    "locator": "文件页首幅照片",
+    "file": "Stadium_of_UESTC,_lake_view.jpg",
+    "date": "2018-03-11",
+    "observed": "壳体一端隆起，金属面围出细长的深色开口。湖岸有低草坡、成片黄花和疏落垂柳。",
+    "suggestion": "现有看台为齐平矮楼。应沿既有看台范围起伏，开口朝跑道，保持草坡上方可看见屋盖。"
+  },
+  {
+    "id": 7,
+    "title": "东湖水岸",
+    "url": "https://commons.wikimedia.org/wiki/File:East_lake,_UESTC.jpg",
+    "source": "维基共享资源",
+    "locator": "文件页首幅照片",
+    "file": "East_lake,_UESTC.jpg",
+    "date": "2018-03-11",
+    "observed": "长条浅色楼体前隔着低草坪，岸边高低不一，局部可见亮色栏杆。",
+    "suggestion": "东湖现有沿岸围栏和平台较醒目。可让一部分岸线只接缓坡与草地。照片早于宣邦楼完工，不据此删楼。"
+  },
+  {
+    "id": 8,
+    "title": "品学楼门廊与水钵",
+    "url": "https://commons.wikimedia.org/wiki/File:UESTC_-_Building_1.jpg",
+    "source": "维基共享资源",
+    "locator": "文件页首幅照片",
+    "file": "UESTC_-_Building_1.jpg",
+    "date": "2018-10-24",
+    "observed": "校训下有四根方柱，前景为阶梯状三层深色水钵，池边分布短石墩，远处台阶夹有斜坡绿化。",
+    "suggestion": "motto 已含水钵与校训。显著差别是用户图 10 有迎新牌，旧照前景为空。保留活动牌，同时可补石墩和两侧斜绿带。"
+  },
+  {
+    "id": 9,
+    "title": "红光右支渠",
+    "url": "https://commons.wikimedia.org/wiki/File:电子科技大学红光右支渠.jpg",
+    "source": "维基共享资源",
+    "locator": "文件页首幅照片",
+    "file": "电子科技大学红光右支渠.jpg",
+    "date": "2019-11-25",
+    "observed": "笔直水面两岸不同。一岸成排高瘦乔木有白刷树脚，另一岸有灰色架空窄走道、深红横栏和短柱。",
+    "suggestion": "模型简化水岸使用同一种浅边。可在地图已确认的沟渠区段分侧植树和铺步道，不沿整个湖岸复制。"
+  },
+  {
+    "id": 10,
+    "title": "雨中银杏大道",
+    "url": "https://commons.wikimedia.org/wiki/File:Gingko_Avenue,_University_of_Electronic_Science_and_Technology_of_China.jpg",
+    "source": "维基共享资源",
+    "locator": "文件页首幅照片",
+    "file": "Gingko_Avenue,_University_of_Electronic_Science_and_Technology_of_China.jpg",
+    "date": "2019-11-24",
+    "observed": "林下步道与车行道并行，中间有树带。落叶在树根附近厚，中央通行带还能看到深色湿地反光。",
+    "suggestion": "avenue 已有刷白树干与落叶。可加密树根散叶，行人从车道移到平行的林下支路。湿反光仅供雨天参考。"
+  },
+  {
+    "id": 11,
+    "title": "研究院庭前绿地",
+    "url": "https://commons.wikimedia.org/wiki/File:电子科技大学清水河校区-先进毫米波技术集成攻关研究院_大功率毫米波技术与工程应用研究院_2024-05-02.jpg",
+    "source": "维基共享资源",
+    "locator": "文件页首幅照片",
+    "file": "电子科技大学清水河校区-先进毫米波技术集成攻关研究院_大功率毫米波技术与工程应用研究院_2024-05-02.jpg",
+    "date": "2024-05-02",
+    "observed": "带深灰竖窗的低翼与较高浅石楼并列，前景为不规则立石、球形灌木、刷白行道树与连续草坪。",
+    "suggestion": "通用配楼模型立面重复度较高。可借鉴浅墙、深色窗和景石的组合，楼号未对照前不另命名。"
+  },
+  {
+    "id": 12,
+    "title": "品学楼全貌",
+    "url": "https://news.sohu.com/a/497976544_121124035",
+    "source": "《清水河！清水河！》",
+    "locator": "配图 3，品学楼 · 第一幅横屏航拍",
+    "file": "0a7c8741fca1447b8f0d7b225d5efbfb.jpeg",
+    "date": "2021-10-29 发稿",
+    "observed": "多个方形庭院由连廊串接，正门前树带以外有直渠和桥。",
+    "suggestion": "原有品学楼轮廓保留多个内院。可强化入口连廊的透空感与桥头树列，桥位仍按地形资料核对。"
+  },
+  {
+    "id": 13,
+    "title": "立人楼俯视",
+    "url": "https://news.sohu.com/a/497976544_121124035",
+    "source": "《清水河！清水河！》",
+    "locator": "配图 5，立人楼 · 上半幅白天航拍",
+    "file": "6da5044dc83144b1844e0ecb44a67abf.png",
+    "date": "2021-10-29 发稿",
+    "observed": "小多边形庭院与大折线内院并置，内侧有圆角窗面，湖旁布置方形亲水平台和浅色曲径。",
+    "suggestion": "模型已有两个内院。保留原洞口，在临湖路面增加曲线与方平台，内角用连续玻璃弱化折角。"
+  },
+  {
+    "id": 14,
+    "title": "图书馆正面",
+    "url": "https://news.sohu.com/a/497976544_121124035",
+    "source": "《清水河！清水河！》",
+    "locator": "配图 6，图书馆 · 横屏拼图的室外正面照",
+    "file": "969d168975af430db697948711ae878b.png",
+    "date": "2021-10-29 发稿",
+    "observed": "入口前同排立有三根旗杆，正门双侧横窗与外侧竖向窄窗有明显转折，前方可见对称矮篱。",
+    "suggestion": "旧图只确定入口轮廓。新角度能区分三旗与主楼单旗，建议分别处理，并留出中轴视野。"
+  },
+  {
+    "id": 15,
+    "title": "体育运动中心",
+    "url": "https://news.sohu.com/a/497976544_121124035",
+    "source": "《清水河！清水河！》",
+    "locator": "配图 21，体育运动中心 · 第一幅三馆合影",
+    "file": "12af2ae8965d43d8beac3fe3b5488fbc.jpeg",
+    "date": "2021-10-29 发稿",
+    "observed": "三体依次是红跑道旁的敞口弧顶看台、小椭圆盖和大圆盖。大屋盖有深色内环与多处通风构件，场馆之间共享浅色台地。",
+    "suggestion": "原有三馆体量为平顶，一层连接基座误用普通楼窗。应分别做银顶、保留敞口和共享台地，严格避开跑道。"
+  },
+  {
+    "id": 16,
+    "title": "教学区运动场",
+    "url": "https://news.sohu.com/a/497976544_121124035",
+    "source": "《清水河！清水河！》",
+    "locator": "配图 24，教学区运动场 · 横屏航拍",
+    "file": "67c22e5894344a53afd89c8f000e0438.jpeg",
+    "date": "2021-10-29 发稿",
+    "observed": "另一处红跑道旁有白色扇形训练馆。顶面有沿长向延伸的多道灰色带，入口上方外露三角桁架，邻侧可见篮球场。",
+    "suggestion": "教学区综合训练馆是独立体量，宜替换平屋面，按边界拟合上拱曲面和入口桁架，避免和三馆混为一处。"
+  },
+  {
+    "id": 17,
+    "title": "西湖与图书馆",
+    "url": "https://news.sohu.com/a/497976544_121124035",
+    "source": "《清水河！清水河！》",
+    "locator": "配图 27，西湖 · 第一幅横屏航拍",
+    "file": "37ed350d04e64878ba3d76e654cad2b9.jpeg",
+    "date": "2021-10-29 发稿",
+    "observed": "图书馆侧湖岸有多次折转。细长栈桥经过树木茂密的小岛，远岸还有拱形桥。",
+    "suggestion": "central 中途已有树岛与细桥。桥面可加深，树岛两头保留清晰接岸，避免桥身被完整树冠遮挡。"
+  },
+  {
+    "id": 18,
+    "title": "西湖木栈桥",
+    "url": "https://news.sohu.com/a/497976544_121124035",
+    "source": "《清水河！清水河！》",
+    "locator": "配图 28，西湖 · 第二组照片的木桥纵向视角",
+    "file": "8695148903b14e08bc1055bcb4992daa.png",
+    "date": "2021-10-29 发稿",
+    "observed": "深褐木板桥，两侧连续扶手和成组交叉斜撑，桥身在靠近树林处折转。同一拼图还可见另外一座浅色石拱桥。",
+    "suggestion": "现有细桥远看是一条亮线。近景可加深褐横板、交叉栏与折角桩，不能用东湖平台的栏杆代替。"
+  },
+  {
+    "id": 19,
+    "title": "湿地公园",
+    "url": "https://news.sohu.com/a/497976544_121124035",
+    "source": "《清水河！清水河！》",
+    "locator": "配图 31，湿地公园 · 第一幅荷叶与白鸟",
+    "file": "ad91a326ca774f9b9b90ae48fec445df.png",
+    "date": "2021-10-29 发稿",
+    "observed": "浅水有贴水浮叶和高低错落的直立荷叶，白色长脚水鸟位于植丛间。",
+    "suggestion": "waterbirds 的开敞水面可以保留，另在湿地浅水点缀错层叶片和高脚鸟，留出反射水面。"
+  },
+  {
+    "id": 20,
+    "title": "时间广场",
+    "url": "https://news.sohu.com/a/497976544_121124035",
+    "source": "《清水河！清水河！》",
+    "locator": "配图 34，时间广场 · 图书馆前暮色航拍",
+    "file": "00fc61f25c24498fa7016bf3bc799752.png",
+    "date": "2021-10-29 发稿",
+    "observed": "大块草地中有圆形广场，三圈深色铺装线、浅色中心圆与边缘成组暖灯清晰可见，直道连向图书馆。",
+    "suggestion": "模型中心已有高日晷，照片中看不清该物件。先加强同心圆嵌线和边缘暖灯，未核实前不移除或断言其现址。"
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "objects": [
+    {
+      "id": "SM_PageInk",
+      "name": "校园生活 · 印刷插画",
+      "tri": 4682,
+      "role": "Print",
+      "collision": false,
+      "max_distance": 150
+    },
+    {
+      "id": "SM_DeskTrim",
+      "name": "校园生活 · 五金与灯座",
+      "tri": 571,
+      "role": "Bronze",
+      "collision": false,
+      "max_distance": 150
+    },
+    {
+      "id": "SM_Periodicals",
+      "name": "校园生活 · 书刊与窗口细部",
+      "tri": 14352,
+      "role": "Atrium",
+      "collision": false,
+      "max_distance": 150
+    },
+    {
+      "id": "SM_StallLights",
+      "name": "校园生活 · 橱窗灯具",
+      "tri": 48,
+      "role": "Lantern",
+      "collision": false,
+      "max_distance": 150
+    }
+  ],
+  "cameras": [
+    {
+      "key": "counter",
+      "title": "图书馆 · 借阅服务台",
+      "eye": [
+        -132.87759399414062,
+        -61.91179656982422,
+        4.273000240325928
+      ],
+      "look": [
+        -133.3842010498047,
+        -58.260597229003906,
+        3.749000072479248
+      ],
+      "fov": 67
+    },
+    {
+      "key": "meal",
+      "title": "银桦 · 午餐桌",
+      "eye": [
+        27.880125045776367,
+        452.3320617675781,
+        1.6119999885559082
+      ],
+      "look": [
+        28.448898315429688,
+        453.49853515625,
+        1.2239999771118164
+      ],
+      "fov": 56
+    },
+    {
+      "key": "clubs",
+      "title": "学知苑 · 公告栏",
+      "eye": [
+        164.5342559814453,
+        516.001220703125,
+        1.781000018119812
+      ],
+      "look": [
+        163.08299255371094,
+        514.4818115234375,
+        1.652999997138977
+      ],
+      "fov": 66
+    }
+  ],
+  "lights": [],
+  "triangles": 19653,
+  "counts": {
+    "journals": 4,
+    "window_bays": 4,
+    "tray_garnishes": 7
+  },
+  "source_photos": [],
+  "metres": true,
+  "collision": false
+}
