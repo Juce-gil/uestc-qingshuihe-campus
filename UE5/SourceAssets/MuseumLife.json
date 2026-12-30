@@ -1,0 +1,590 @@
+{
+  "objects": [
+    {
+      "id": "SM_MuShell",
+      "name": "电子博物馆 · 八角基座与报告厅",
+      "tri": 236,
+      "role": "Cladding",
+      "collision": true,
+      "max_distance": 0
+    },
+    {
+      "id": "SM_MuAshlar",
+      "name": "电子博物馆 · 浅石分缝和檐带",
+      "tri": 7080,
+      "role": "Cladding",
+      "collision": false,
+      "max_distance": 0
+    },
+    {
+      "id": "SM_MuFenestration",
+      "name": "电子博物馆 · 墨蓝纵窗与玻璃门",
+      "tri": 1860,
+      "role": "Stone",
+      "collision": false,
+      "max_distance": 0
+    },
+    {
+      "id": "SM_MuFinials",
+      "name": "电子博物馆 · 拉丝立梃和檐沟",
+      "tri": 18688,
+      "role": "Bronze",
+      "collision": false,
+      "max_distance": 330
+    },
+    {
+      "id": "SM_MuName",
+      "name": "电子博物馆 · 中英文馆名",
+      "tri": 9712,
+      "role": "Bronze",
+      "collision": false,
+      "max_distance": 165
+    },
+    {
+      "id": "SM_MuTimber",
+      "name": "电子博物馆 · 滨湖木平台与吊顶",
+      "tri": 5856,
+      "role": "Cedar",
+      "collision": false,
+      "max_distance": 198
+    },
+    {
+      "id": "SM_MuVerge",
+      "name": "电子博物馆 · 林下花境",
+      "tri": 7544,
+      "role": "Herbarium",
+      "collision": false,
+      "max_distance": 145
+    },
+    {
+      "id": "SM_MuLake",
+      "name": "电子博物馆 · 长凳与水岸基石",
+      "tri": 528,
+      "role": "Stone",
+      "collision": false,
+      "max_distance": 240
+    },
+    {
+      "id": "SM_MuSconces",
+      "name": "电子博物馆 · 铜灯透片与廊下引导",
+      "tri": 3620,
+      "role": "Lantern",
+      "collision": false,
+      "max_distance": 205,
+      "shadow": false
+    },
+    {
+      "id": "SM_MuHall",
+      "name": "电子博物馆 · 展厅内衬与展台",
+      "tri": 2400,
+      "role": "Plumage",
+      "collision": true,
+      "max_distance": 115
+    },
+    {
+      "id": "SM_MuInstrument",
+      "name": "电子博物馆 · 胡桃木箱与音响网布",
+      "tri": 2496,
+      "role": "Cedar",
+      "collision": false,
+      "max_distance": 89
+    },
+    {
+      "id": "SM_MuReceiver",
+      "name": "电子博物馆 · 收音机与示波器",
+      "tri": 18080,
+      "role": "Bronze",
+      "collision": false,
+      "max_distance": 77
+    },
+    {
+      "id": "SM_MuPanel",
+      "name": "电子博物馆 · 调频刻度与表盘文字",
+      "tri": 9252,
+      "role": "Plumage",
+      "collision": false,
+      "max_distance": 77
+    },
+    {
+      "id": "SM_MuTrace",
+      "name": "电子博物馆 · 信号波形与走线",
+      "tri": 8364,
+      "role": "Amber",
+      "collision": false,
+      "max_distance": 88,
+      "shadow": false
+    },
+    {
+      "id": "SM_MuCove",
+      "name": "电子博物馆 · 顶灯与侧柜照明",
+      "tri": 1436,
+      "role": "Letter",
+      "collision": false,
+      "max_distance": 95,
+      "shadow": false
+    },
+    {
+      "id": "SM_MuGraphics",
+      "name": "电子博物馆 · 电波图文与展品名牌",
+      "tri": 1999,
+      "role": "Lantern",
+      "collision": false,
+      "max_distance": 79,
+      "shadow": false
+    }
+  ],
+  "cameras": [
+    {
+      "key": "museum",
+      "title": "电子科技博物馆",
+      "eye": [
+        -247.86500549316406,
+        -97.32099151611328,
+        1.656000018119812
+      ],
+      "look": [
+        -253.3076629638672,
+        -84.98556518554688,
+        3.1470000743865967
+      ],
+      "fov": 88.0
+    },
+    {
+      "key": "radios",
+      "title": "无线电小展厅",
+      "eye": [
+        -248.84605407714844,
+        -81.20396423339844,
+        1.8270000219345093
+      ],
+      "look": [
+        -250.7082061767578,
+        -78.01327514648438,
+        1.930999994277954
+      ],
+      "fov": 71.0
+    },
+    {
+      "key": "lakegallery",
+      "title": "西湖展廊",
+      "eye": [
+        -319.62518310546875,
+        -62.1700553894043,
+        2.135999917984009
+      ],
+      "look": [
+        -290.91802978515625,
+        -65.7466049194336,
+        4.861999988555908
+      ],
+      "fov": 72.0
+    }
+  ],
+  "lights": [
+    {
+      "name": "博物馆 · 馆前照明 1",
+      "point": [
+        -260.4502258300781,
+        -87.22228240966797,
+        3.6710000038146973
+      ],
+      "power": 8.5,
+      "radius": 4.3,
+      "rgb": [
+        1.0,
+        0.879,
+        0.663
+      ],
+      "night_only": true,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 32.0,
+      "max_draw_distance_cm": 11600.0,
+      "specular": 0.48
+    },
+    {
+      "name": "博物馆 · 馆前照明 2",
+      "point": [
+        -254.544921875,
+        -86.2674789428711,
+        3.6710000038146973
+      ],
+      "power": 8.5,
+      "radius": 4.3,
+      "rgb": [
+        1.0,
+        0.879,
+        0.663
+      ],
+      "night_only": true,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 32.0,
+      "max_draw_distance_cm": 11600.0,
+      "specular": 0.48
+    },
+    {
+      "name": "博物馆 · 馆前照明 3",
+      "point": [
+        -246.8231964111328,
+        -85.01899719238281,
+        3.6710000038146973
+      ],
+      "power": 8.5,
+      "radius": 4.3,
+      "rgb": [
+        1.0,
+        0.879,
+        0.663
+      ],
+      "night_only": true,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 32.0,
+      "max_draw_distance_cm": 11600.0,
+      "specular": 0.48
+    },
+    {
+      "name": "博物馆 · 电波展柜 1",
+      "point": [
+        -251.95021057128906,
+        -79.52894592285156,
+        2.6029999256134033
+      ],
+      "power": 10.0,
+      "radius": 3.51,
+      "rgb": [
+        1.0,
+        0.866,
+        0.67
+      ],
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 27.0,
+      "max_draw_distance_cm": 4600.0,
+      "specular": 0.48
+    },
+    {
+      "name": "博物馆 · 电波展柜 2",
+      "point": [
+        -249.3452606201172,
+        -79.21919250488281,
+        2.5739998817443848
+      ],
+      "power": 9.0,
+      "radius": 3.39,
+      "rgb": [
+        0.79,
+        0.9,
+        1.0
+      ],
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 27.0,
+      "max_draw_distance_cm": 4600.0,
+      "specular": 0.48
+    },
+    {
+      "name": "博物馆 · 电波展柜 3",
+      "point": [
+        -250.36647033691406,
+        -77.38264465332031,
+        3.2070000171661377
+      ],
+      "power": 5.75,
+      "radius": 3.49,
+      "rgb": [
+        0.47,
+        0.836,
+        1.0
+      ],
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 27.0,
+      "max_draw_distance_cm": 4600.0,
+      "specular": 0.48
+    },
+    {
+      "name": "博物馆 · 电波展柜 4",
+      "point": [
+        -257.7475891113281,
+        -79.11498260498047,
+        2.7980000972747803
+      ],
+      "power": 10.0,
+      "radius": 4.0,
+      "rgb": [
+        1.0,
+        0.832,
+        0.574
+      ],
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 27.0,
+      "max_draw_distance_cm": 4600.0,
+      "specular": 0.48
+    },
+    {
+      "name": "博物馆 · 电波展柜 5",
+      "point": [
+        -243.65231323242188,
+        -76.90081024169922,
+        2.7160000801086426
+      ],
+      "power": 10.0,
+      "radius": 4.0,
+      "rgb": [
+        0.63,
+        0.85,
+        1.0
+      ],
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 27.0,
+      "max_draw_distance_cm": 4600.0,
+      "specular": 0.48
+    },
+    {
+      "name": "博物馆 · 电波展柜 6",
+      "point": [
+        -249.2360076904297,
+        -82.62643432617188,
+        3.2239999771118164
+      ],
+      "power": 4.0,
+      "radius": 3.56,
+      "rgb": [
+        0.73,
+        0.88,
+        1.0
+      ],
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 27.0,
+      "max_draw_distance_cm": 4600.0,
+      "specular": 0.48
+    },
+    {
+      "name": "博物馆 · 西廊 1",
+      "point": [
+        -289.6556701660156,
+        -75.32513427734375,
+        3.1679999828338623
+      ],
+      "power": 3.37,
+      "radius": 4.992,
+      "rgb": [
+        1.0,
+        0.767,
+        0.494
+      ],
+      "night_only": true,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 25,
+      "max_draw_distance_cm": 8400.0,
+      "specular": 0.48
+    },
+    {
+      "name": "博物馆 · 西廊 2",
+      "point": [
+        -291.0473937988281,
+        -65.42245483398438,
+        3.1679999828338623
+      ],
+      "power": 3.37,
+      "radius": 4.992,
+      "rgb": [
+        1.0,
+        0.767,
+        0.494
+      ],
+      "night_only": true,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 25,
+      "max_draw_distance_cm": 8400.0,
+      "specular": 0.48
+    },
+    {
+      "name": "博物馆 · 西廊 3",
+      "point": [
+        -292.4391174316406,
+        -55.519775390625,
+        3.1679999828338623
+      ],
+      "power": 3.37,
+      "radius": 4.992,
+      "rgb": [
+        1.0,
+        0.767,
+        0.494
+      ],
+      "night_only": true,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 25,
+      "max_draw_distance_cm": 8400.0,
+      "specular": 0.48
+    },
+    {
+      "name": "展廊 · 上层泛光",
+      "point": [
+        -299.05,
+        -65.71,
+        8.9
+      ],
+      "power": 164.0,
+      "radius": 17.5,
+      "rgb": [
+        1.0,
+        0.853,
+        0.662
+      ],
+      "night_only": true,
+      "source_radius_cm": 185,
+      "max_draw_distance_cm": 11600,
+      "specular": 0.07
+    },
+    {
+      "name": "展廊 · 北沿冷光",
+      "point": [
+        -296.14,
+        -54.0,
+        4.18
+      ],
+      "power": 43.0,
+      "radius": 9.4,
+      "rgb": [
+        0.54,
+        0.733,
+        1.0
+      ],
+      "night_only": true,
+      "source_radius_cm": 99,
+      "max_draw_distance_cm": 9700,
+      "specular": 0.07
+    },
+    {
+      "name": "展廊 · 南沿冷光",
+      "point": [
+        -292.34,
+        -77.0,
+        5.9
+      ],
+      "power": 50.0,
+      "radius": 11.3,
+      "rgb": [
+        0.54,
+        0.733,
+        1.0
+      ],
+      "night_only": true,
+      "source_radius_cm": 99,
+      "max_draw_distance_cm": 9700,
+      "specular": 0.07
+    },
+    {
+      "name": "展馆 · 檐上暖光",
+      "point": [
+        -252.9,
+        -92.44,
+        7.9
+      ],
+      "power": 122.0,
+      "radius": 15.0,
+      "rgb": [
+        1.0,
+        0.87,
+        0.698
+      ],
+      "night_only": true,
+      "source_radius_cm": 141,
+      "max_draw_distance_cm": 10100,
+      "specular": 0.12
+    }
+  ],
+  "triangles": 99151,
+  "features": {
+    "upper_bays": 46,
+    "loggia_columns": 31,
+    "labels": 12,
+    "ceiling_spots": 28,
+    "knobs": 30,
+    "table_radios": 2,
+    "oscilloscopes": 2,
+    "portable_sets": 4,
+    "display_tubes": 3,
+    "planters": 6,
+    "benches": 4,
+    "bicycles": 2
+  },
+  "replaces": [
+    "SM_B_806848401",
+    "SM_B_806848402"
+  ],
+  "references": [
+    {
+      "source": "OpenStreetMap contributors · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/way/806848402",
+      "detail": "馆址与外轮廓，馆前入口沿用原地图的主入口标记。"
+    },
+    {
+      "source": "OpenStreetMap contributors · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/way/806848401",
+      "detail": "内侧多边形与两层体量，顶高按比例估算。"
+    },
+    {
+      "source": "电子科技大学 · 成电新闻网开馆报道",
+      "url": "https://www.news.uestc.edu.cn/?Id=55786&n=UestcNews.Front.DocumentV2.ArticlePage",
+      "detail": "清水河校区场馆身份。"
+    },
+    {
+      "source": "成都热线 · 开馆报道",
+      "url": "https://www.cdrx.net/cdrx/news/2016/9/29/60041_1.shtml",
+      "detail": "图书馆报告厅附楼，广播电视、测量仪器和元器件等展陈主题。"
+    },
+    {
+      "source": "校园博物馆外景图文 · 华西",
+      "url": "https://www.sohu.com/a/355618921_99932915",
+      "detail": "入口外景图的检索说明提及灰石材、中英文标识、林荫木道和停放单车，据此创作。"
+    },
+    {
+      "source": "电子科技博物馆 · 展览报道",
+      "url": "https://www.museum.uestc.edu.cn/info/1019/1404.htm",
+      "detail": "借鉴通信展的分组陈列方式。"
+    }
+  ],
+  "metres": true,
+  "summary": "依据校园底图内外轮廓创作，书面资料和外景照片索引仅用于识别特征。楼高、上部窗格、屋面、展廊、栈道、绿化、灯光及内部陈设均为观光创作。无线电展品是原创模型，不对应真实馆藏或实地平面。"
+}

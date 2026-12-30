@@ -1,0 +1,28 @@
+{
+  "scene": "电子科技大学 | 清水河校区",
+  "removed": [
+    [
+      "SM_B_806848401",
+      "B_806848401_yes"
+    ],
+    [
+      "SM_B_806848402",
+      "B_806848402_电子科技博物馆"
+    ],
+    [
+      "SM_Roads_LeafLitter",
+      "04b · 银杏大道 / 路缘与金叶"
+    ]
+  ],
+  "new": 68,
+  "triangles": {
+    "SwanLake": 89798,
+    "AvenueLife": 120718,
+    "StudyLife": 139929,
+    "MuseumLife": 99151,
+    "GoldLeaves": 165554
+  },
+  "lights": 38,
+  "cameras": 15,
+  "objects": 3210
+}

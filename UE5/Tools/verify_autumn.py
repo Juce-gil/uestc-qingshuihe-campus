@@ -6,6 +6,10 @@ out=Path(sys.argv[sys.argv.index('--')+1]) if '--' in sys.argv else src.with_suf
 s=bpy.context.scene
 current=bool(s.get('detail14_views'))
 stats_base={'elements':11004,'crowns':10383,'cameras':100,'details':44} if current else {'elements':11046,'crowns':10425,'cameras':80,'details':24}
+revision=bool(s.get('detail15_views'))
+if revision:
+    stats_base['details']+=s['detail15_views']
+    stats_base['cameras']+=s['detail15_views']
 moving=[o for o in s.objects if o.type=='MESH' and o.animation_data and o.animation_data.action and o.data.users>=43]
 cameras=[o for o in s.objects if o.type=='CAMERA']
 shots=[o.name for o in cameras if any(z in o.name for z in ('林间','林下','运动区'))]
@@ -17,7 +21,7 @@ a,b,c=sample(1),sample(112),sample(289)
 stats['seam_error_m']=max([(u-v).length for u,v in zip(a,c)]+[0.0])
 stats['active']=sum(1 for u,v in zip(a,b) if (u-v).length>.001)
 stats['cycles_count']=sum(1 for o in moving if all(len(fc.keyframe_points)==73 and any(m.type=='CYCLES' for m in fc.modifiers) for fc in o.animation_data.action.fcurves))
-stats['passed']=stats['active']==43==stats['cycles_count']==len(moving) and stats['drift_meshes']==1 and stats['animation_length']==288 and stats['fps']==24 and stats['seam_error_m']<.0001 and len(shots)>=5 and bool(s.camera) and not stats['missing']
+stats['passed']=stats['active']==43==stats['cycles_count']==len(moving) and stats['drift_meshes']==1 and stats['animation_length']==(1152 if revision else 288) and stats['fps']==24 and stats['seam_error_m']<.0001 and len(shots)>=5 and bool(s.camera) and not stats['missing']
 if s.get('grove_detail'):
     sets=[o for o in s.objects if o.get('instances') and o.name.endswith(' · 实例')]
     grove=[o for o in sets if '林带' in o.name]
@@ -37,7 +41,7 @@ if s.get('lobby_sets'):
     stats['added_interiors']={'lenses':lenses,'fill_lights':fills,'triangles':faces}
     stats['passed']=bool(stats['passed'] and set(lenses)=={'LIB','PIN','LIR','DOR','DIN'} and len(faces)==7 and fills==10 and sum(faces.values())==59740)
 if s.get('living_detail'):
-    faces={o['refinement_id']:len(o.data.polygons) for o in s.objects if o.type=='MESH' and o.get('refinement_id') and not o.get('detail14_id')}
+    faces={o['refinement_id']:len(o.data.polygons) for o in s.objects if o.type=='MESH' and o.get('refinement_id') and not o.get('detail14_id') and not o.get('detail15_id')}
     lamps=sum(1 for o in s.objects if o.type=='LIGHT' and o.get('garden_lamp'))
     stats['living_detail']={'triangles':faces,'garden_lamps':lamps}
     stats['passed']=bool(stats['passed'] and not stats['external_libraries'] and len(faces)==5 and sum(faces.values())==46954 and lamps==14)
@@ -70,7 +74,7 @@ if s.get('detail_groups'):
             assert abs(math.degrees(o.data.angle)-row['fov'])<.001
             assert (V(row['look'])-o.location).normalized().dot(o.matrix_world.to_quaternion() @ V((0,0,-1)))>.99999
         assert one=={r['id']:r['tri']for k in rows for r in read(k)['objects']}
-        target={l['name']:l['point'] for group in (*rows,'PlazaPolish',*list(json.loads(s.get('detail14_groups','{}'))))for l in read(group)['lights']}
+        target={l['name']:l['point'] for group in (*rows,'PlazaPolish',*list(json.loads(s.get('detail14_groups','{}'))),*list(json.loads(s.get('detail15_groups','{}'))))for l in read(group)['lights']}
         for o in lamps:
             assert (o.location-V(target[o.name])).length<.0002
         assert len(lamps)==len(target)
@@ -121,6 +125,40 @@ if current:
     assert np.all(anim[track<-1]>.00001) and np.all(anim[track>=0]>.001)
     stats['extras14']=dict(groups=details,meshes=len(models),new_lights=s['detail14_lights'],visitors=len(people),
         actors=json.loads(s['detail14_crowd']),animated_hands=int((anim[track<-1]>.00001).sum()),animated_feet=int((anim[track>=0]>.001).sum()))
+    s.frame_set(1)
+if revision:
+    from collections import Counter
+    groups=json.loads(s['detail15_groups'])
+    group_counts={k:{} for k in groups}
+    models=[o for o in s.objects if o.get('detail15_id')]
+    motion=[o for o in models if o.get('lake_track')]
+    for o in models:
+        assert o.type=='MESH' and o.data.uv_layers.active and o.data.materials and o.data.color_attributes
+        assert len(o.data.loops)==3*len(o.data.polygons)
+        xyz=np.empty((len(o.data.vertices),3),'f4');o.data.vertices.foreach_get('co',xyz.ravel())
+        assert np.isfinite(xyz).all()
+        group_counts[o['detail_set']][o['detail15_id']]=len(o.data.polygons)
+    assert {k:sum(t.values())for k,t in group_counts.items()}==groups
+    assert len(motion)==11 and sum(groups.values())==s['detail15_triangles']
+    assert len([o for o in lamps if o['detail_light']in groups])==s['detail15_lights']
+    if source:
+        manifest=read('Campus15')
+        assert set(manifest['sets'])==set(groups)
+        expected={k:{item['id']:item['tri'] for item in read(k)['objects']} for k in groups}
+        assert expected==group_counts
+        before={r['id']:r for r in read('manifest')['objects']+read('Accents')['objects']}
+        assert not any(s.objects.get(before[k]['name']) for k in manifest['retired'])
+        assert Counter(t['id'] for t in read('SwanLake')['tracks'])==Counter(o['detail15_id'] for o in motion)
+        assert len(manifest['views'])==len(bpy.data.collections['导览 · 1.5 新机位'].objects)==s['detail15_views']
+    def where(frame):
+        s.frame_set(frame)
+        return np.array([np.asarray(o.matrix_world)for o in motion])
+    f1,f2,f3,f4=where(1),where(258),where(679),where(1153)
+    moved=np.max(abs(f1-f2)+abs(f1-f3),axis=(1,2))
+    cycle_error=float(np.max(abs(f1-f4)))
+    assert (moved>.001).all() and cycle_error<.0001,(moved,cycle_error)
+    stats['extras15']=dict(additions=groups,views=s['detail15_views'],unique_meshes=sum(len(g)for g in group_counts.values()),
+        mesh_actors=len(models),motion_tracks=len(motion),lights=s['detail15_lights'],seam=cycle_error)
     s.frame_set(1)
 out.write_text(json.dumps(stats,indent=2,ensure_ascii=False),'utf-8')
 print('QING',repr(stats),flush=True)

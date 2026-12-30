@@ -1,0 +1,29 @@
+{
+  "tiles": 256,
+  "side": 1024,
+  "extent_m": 2150,
+  "resolution_px": 16384,
+  "road_faces": 24308,
+  "water_faces": 1170,
+  "woodland": 10383,
+  "avenue_stems": 353,
+  "landmarks": [
+    "806848396",
+    "11043355",
+    "11185938",
+    "217855218",
+    "596973487",
+    "687370083",
+    "844548980",
+    "217855275",
+    "217855276",
+    "217855279",
+    "217855231",
+    "806848402"
+  ],
+  "version": "1.5",
+  "museum_corner_count": 8,
+  "landings_m2": 211.47,
+  "retired_footprints": 2,
+  "attribution": "© OpenStreetMap contributors"
+}

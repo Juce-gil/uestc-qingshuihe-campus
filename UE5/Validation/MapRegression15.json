@@ -1,0 +1,652 @@
+{
+  "version": "1.5.0",
+  "baseline_1600_horizontal_vertical": [
+    226,
+    346
+  ],
+  "runs": [
+    {
+      "resolution": [
+        1600,
+        900
+      ],
+      "scene": "Day",
+      "images_checked": 17,
+      "focus_events": 9,
+      "center_marks_verified": 12,
+      "edges_32x": 18,
+      "uniform_samples": 33802,
+      "isolated_pixels": 0,
+      "longest_streak": 0,
+      "matching_map_pairs": 6,
+      "tiles_loaded": 31,
+      "checks_32x": [
+        {
+          "frame": 133,
+          "edges": 1,
+          "samples": 2163,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 151,
+          "edges": 2,
+          "samples": 3472,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 167,
+          "edges": 2,
+          "samples": 3470,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 185,
+          "edges": 2,
+          "samples": 3505,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 202,
+          "edges": 1,
+          "samples": 1991,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 218,
+          "edges": 2,
+          "samples": 3599,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 234,
+          "edges": 1,
+          "samples": 2163,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 249,
+          "edges": 1,
+          "samples": 2169,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 265,
+          "edges": 2,
+          "samples": 3472,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 281,
+          "edges": 1,
+          "samples": 2163,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 302,
+          "edges": 2,
+          "samples": 3472,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 323,
+          "edges": 1,
+          "samples": 2163,
+          "spikes": 0,
+          "longest": 0
+        }
+      ]
+    },
+    {
+      "resolution": [
+        1366,
+        768
+      ],
+      "scene": "Dusk",
+      "images_checked": 17,
+      "focus_events": 9,
+      "center_marks_verified": 12,
+      "edges_32x": 18,
+      "uniform_samples": 28723,
+      "isolated_pixels": 0,
+      "longest_streak": 0,
+      "matching_map_pairs": 6,
+      "tiles_loaded": 31,
+      "checks_32x": [
+        {
+          "frame": 133,
+          "edges": 1,
+          "samples": 1839,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 151,
+          "edges": 2,
+          "samples": 2957,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 167,
+          "edges": 2,
+          "samples": 2936,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 185,
+          "edges": 2,
+          "samples": 2976,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 202,
+          "edges": 1,
+          "samples": 1691,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 218,
+          "edges": 2,
+          "samples": 3054,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 234,
+          "edges": 1,
+          "samples": 1839,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 249,
+          "edges": 1,
+          "samples": 1839,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 265,
+          "edges": 2,
+          "samples": 2957,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 281,
+          "edges": 1,
+          "samples": 1839,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 302,
+          "edges": 2,
+          "samples": 2957,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 323,
+          "edges": 1,
+          "samples": 1839,
+          "spikes": 0,
+          "longest": 0
+        }
+      ]
+    },
+    {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "scene": "Night",
+      "images_checked": 17,
+      "focus_events": 9,
+      "center_marks_verified": 12,
+      "edges_32x": 18,
+      "uniform_samples": 41739,
+      "isolated_pixels": 0,
+      "longest_streak": 0,
+      "matching_map_pairs": 6,
+      "tiles_loaded": 31,
+      "checks_32x": [
+        {
+          "frame": 133,
+          "edges": 1,
+          "samples": 2619,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 151,
+          "edges": 2,
+          "samples": 4359,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 167,
+          "edges": 2,
+          "samples": 4294,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 185,
+          "edges": 2,
+          "samples": 4366,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 202,
+          "edges": 1,
+          "samples": 2449,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 218,
+          "edges": 2,
+          "samples": 4458,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 234,
+          "edges": 1,
+          "samples": 2619,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 249,
+          "edges": 1,
+          "samples": 2619,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 265,
+          "edges": 2,
+          "samples": 4359,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 281,
+          "edges": 1,
+          "samples": 2619,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 302,
+          "edges": 2,
+          "samples": 4359,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 323,
+          "edges": 1,
+          "samples": 2619,
+          "spikes": 0,
+          "longest": 0
+        }
+      ]
+    },
+    {
+      "resolution": [
+        1024,
+        768
+      ],
+      "scene": "Day",
+      "images_checked": 17,
+      "focus_events": 9,
+      "center_marks_verified": 12,
+      "edges_32x": 18,
+      "uniform_samples": 20652,
+      "isolated_pixels": 0,
+      "longest_streak": 0,
+      "matching_map_pairs": 6,
+      "tiles_loaded": 31,
+      "checks_32x": [
+        {
+          "frame": 133,
+          "edges": 1,
+          "samples": 1372,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 151,
+          "edges": 2,
+          "samples": 2072,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 167,
+          "edges": 2,
+          "samples": 2083,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 185,
+          "edges": 2,
+          "samples": 2092,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 202,
+          "edges": 1,
+          "samples": 1225,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 218,
+          "edges": 2,
+          "samples": 2176,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 234,
+          "edges": 1,
+          "samples": 1372,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 249,
+          "edges": 1,
+          "samples": 1372,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 265,
+          "edges": 2,
+          "samples": 2072,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 281,
+          "edges": 1,
+          "samples": 1372,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 302,
+          "edges": 2,
+          "samples": 2072,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 323,
+          "edges": 1,
+          "samples": 1372,
+          "spikes": 0,
+          "longest": 0
+        }
+      ]
+    },
+    {
+      "resolution": [
+        2560,
+        1440
+      ],
+      "scene": "Dusk",
+      "images_checked": 17,
+      "focus_events": 9,
+      "center_marks_verified": 12,
+      "edges_32x": 18,
+      "uniform_samples": 56693,
+      "isolated_pixels": 0,
+      "longest_streak": 0,
+      "matching_map_pairs": 6,
+      "tiles_loaded": 31,
+      "checks_32x": [
+        {
+          "frame": 133,
+          "edges": 1,
+          "samples": 3495,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 151,
+          "edges": 2,
+          "samples": 5983,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 167,
+          "edges": 2,
+          "samples": 5892,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 185,
+          "edges": 2,
+          "samples": 5976,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 202,
+          "edges": 1,
+          "samples": 3312,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 218,
+          "edges": 2,
+          "samples": 6089,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 234,
+          "edges": 1,
+          "samples": 3495,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 249,
+          "edges": 1,
+          "samples": 3495,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 265,
+          "edges": 2,
+          "samples": 5983,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 281,
+          "edges": 1,
+          "samples": 3495,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 302,
+          "edges": 2,
+          "samples": 5983,
+          "spikes": 0,
+          "longest": 0
+        },
+        {
+          "frame": 323,
+          "edges": 1,
+          "samples": 3495,
+          "spikes": 0,
+          "longest": 0
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "32x zoom after fractional pans",
+    "C and X versus right-side buttons",
+    "C and X interrupting a drag",
+    "empty favorites keep current position available",
+    "8x minimum focus, 16x and 32x retained",
+    "R resets to overview",
+    "C and X restore speed controls outside the map"
+  ],
+  "release_1600_horizontal_vertical": [
+    0,
+    0
+  ],
+  "method": "At each projected 32x edge, inspect four adjacent scans. Count single-pixel RGB deviations >2 on otherwise uniform six-neighbour spans. Compare the center marker and six return-to-position pairs per resolution.",
+  "extracted_repeat": {
+    "resolution": [
+      1600,
+      900
+    ],
+    "scene": "Day",
+    "images_checked": 17,
+    "focus_events": 9,
+    "center_marks_verified": 12,
+    "edges_32x": 18,
+    "uniform_samples": 33802,
+    "isolated_pixels": 0,
+    "longest_streak": 0,
+    "matching_map_pairs": 6,
+    "tiles_loaded": 31,
+    "checks_32x": [
+      {
+        "frame": 133,
+        "edges": 1,
+        "samples": 2163,
+        "spikes": 0,
+        "longest": 0
+      },
+      {
+        "frame": 151,
+        "edges": 2,
+        "samples": 3472,
+        "spikes": 0,
+        "longest": 0
+      },
+      {
+        "frame": 167,
+        "edges": 2,
+        "samples": 3470,
+        "spikes": 0,
+        "longest": 0
+      },
+      {
+        "frame": 185,
+        "edges": 2,
+        "samples": 3505,
+        "spikes": 0,
+        "longest": 0
+      },
+      {
+        "frame": 202,
+        "edges": 1,
+        "samples": 1991,
+        "spikes": 0,
+        "longest": 0
+      },
+      {
+        "frame": 218,
+        "edges": 2,
+        "samples": 3599,
+        "spikes": 0,
+        "longest": 0
+      },
+      {
+        "frame": 234,
+        "edges": 1,
+        "samples": 2163,
+        "spikes": 0,
+        "longest": 0
+      },
+      {
+        "frame": 249,
+        "edges": 1,
+        "samples": 2169,
+        "spikes": 0,
+        "longest": 0
+      },
+      {
+        "frame": 265,
+        "edges": 2,
+        "samples": 3472,
+        "spikes": 0,
+        "longest": 0
+      },
+      {
+        "frame": 281,
+        "edges": 1,
+        "samples": 2163,
+        "spikes": 0,
+        "longest": 0
+      },
+      {
+        "frame": 302,
+        "edges": 2,
+        "samples": 3472,
+        "spikes": 0,
+        "longest": 0
+      },
+      {
+        "frame": 323,
+        "edges": 1,
+        "samples": 2163,
+        "spikes": 0,
+        "longest": 0
+      }
+    ]
+  },
+  "focus_at_16x": [
+    "selected",
+    "current",
+    "selected",
+    "enter",
+    "backspace"
+  ],
+  "full_map_sweep": {
+    "zoom": 8,
+    "views": 64,
+    "tiles": 256,
+    "tile_resolution": [
+      1024,
+      1024
+    ],
+    "missing": 0
+  }
+}

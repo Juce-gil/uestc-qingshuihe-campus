@@ -95,7 +95,7 @@ void UQingViewport::PostRender(UCanvas* Canvas)
 {
     Super::PostRender(Canvas);
     if(!Canvas || !bStarted || !BoundPawn.IsValid() || Canvas->SizeX<100 || Canvas->SizeY<100)return;
-    if(Page==EQingPage::Live && (bDevHide || !Hints || bWaiting))return;
+    if(Page==EQingPage::Live && (bDevHide || (!Hints && !bPhoto) || bWaiting || bPhotoShot))return;
     if(!Face)
     {
         const FString Root=FPaths::EngineContentDir()/TEXT("Slate/Fonts");
@@ -115,6 +115,31 @@ void UQingViewport::PostRender(UCanvas* Canvas)
     const bool Live=Page==EQingPage::Live;
     const bool ShowTip=WorldAge<11.0f || Hints==2;
     const bool Toast=!Notice.IsEmpty() && TipAge<2.5f;
+    if(Live && bPhoto)
+    {
+        if(bGrid)
+        {
+            const double X0=-Padding.X/MapScale,Y0=-Padding.Y/MapScale;
+            const double W=Canvas->SizeX/MapScale,H=Canvas->SizeY/MapScale;
+            for(int32 n=1;n<3;++n)
+            {
+                V.Box(X0+n*W/3,Y0,1.0f/MapScale,H,Tint(0xffffff,.38f));
+                V.Box(X0,Y0+n*H/3,W,1.0f/MapScale,Tint(0xffffff,.38f));
+            }
+        }
+        V.Round(34,32,270,54,Tint(0x091d21,.9f),13);
+        V.Icon(51,47,.6f,Gold);
+        V.Text(TEXT("取景"),93,59,18,Paper);
+        V.Text(FString::Printf(TEXT("%.0f°    %.0f mm"),PhotoFov,18.f/FMath::Tan(FMath::DegreesToRadians(PhotoFov*.5f))),162,59,18,Sage,false,true);
+        V.Round(168,627,944,58,Tint(0x091d21,.9f),14);
+        V.Key(TEXT("滚轮"),189,656,57);V.Text(TEXT("变焦"),259,656,16,Paper);
+        V.Key(TEXT("G"),328,656);V.Text(TEXT("构图线"),375,656,16,Paper);
+        V.Key(TEXT("R"),455,656);V.Text(TEXT("还原镜头"),502,656,16,Paper);
+        V.Key(TEXT("F9"),612,656,46);V.Text(TEXT("保存无界面照片"),672,656,16,Gold);
+        V.Key(TEXT("P / Esc"),859,656,80);V.Text(TEXT("退出取景"),953,656,16,Paper);
+        if(Toast){V.Round(502,45,276,42,Night,19);V.Text(Notice,640,66,17,Gold,true);}
+        return;
+    }
     if(Live)
     {
         if(ShowTip)
@@ -134,7 +159,8 @@ void UQingViewport::PostRender(UCanvas* Canvas)
             V.Key(TEXT("H"),388,660,52);V.Text(TEXT("帮助"),452,660,16,Paper);
             V.Alpha=1.f;
         }
-        V.Round(1029,642,221,47,Tint(0x091e22,.84f),11);
+        V.Round(922,642,328,47,Tint(0x091e22,.84f),11);
+        V.Key(TEXT("P"),938,665,30,25);V.Text(TEXT("取景"),977,665,15.5f,Paper);V.Box(1026,656,1,18,Rule);
         V.Key(TEXT("M"),1044,665,30,25);V.Text(TEXT("导览"),1081,665,15.5f,Paper);
         V.Box(1127,656,1,18,Rule);
         V.Key(TEXT("Esc"),1142,665,42,25);V.Text(TEXT("菜单"),1193,665,15.5f,Gold);
@@ -188,7 +214,7 @@ void UQingViewport::PostRender(UCanvas* Canvas)
         }
         V.Box(94,568,323,1,Rule);
         V.Text(TEXT("方向键选择     Enter 确认     Esc 返回"),95,606,15,Muted);
-        V.Text(TEXT("CAMPUS WALK    /    1.4"),95,636,12,Sage,false,true);
+        V.Text(TEXT("CAMPUS WALK    /    1.5"),95,636,12,Sage,false,true);
         V.Round(790,492,430,176,Night,18);
         V.Text(Nearest,816,525,21,Paper);
         V.Text(TEXT("附近视点"),1115,525,15,Sage);
@@ -266,97 +292,280 @@ void UQingViewport::PostRender(UCanvas* Canvas)
             V.Key(Keys[i][0],X,Y,130,34);V.Text(Keys[i][1],X+148,Y,17,Paper);
         }
         V.Box(170,582,938,1,Rule);
-        V.Text(TEXT("在导览里点击地点预览，按 Enter 前往。室内和特写使用慢速自由视角。"),170,616,16,Sage);
+        V.Text(TEXT("导览中按 C 看当前位置，X 看所选视点，F 收藏。P 取景，滚轮变焦，F9 拍照。Backspace 返回上一视点。"),170,616,16,Sage);
         return;
     }
 
 
     if(Page==EQingPage::Guide)
     {
-        V.Round(65,32,1150,656,Night,22);
-        V.Text(TEXT("校园导览"),106,83,30,Paper);
-        V.Text(FString::Printf(TEXT("%02d  /  %02d"),Index+1,Places.Num()),282,88,16,Gold,false,true);
-        Back(1049,61);
-        V.Text(TEXT("点击地点预览     Enter 前往     左右键翻页"),541,85,16,Muted);
-        V.Box(104,120,1073,1,Rule);
-        if(Places.Num()==0){V.Text(TEXT("导览数据暂不可用"),112,188,19,Muted);return;}
-        for(int32 i=Offset;i<FMath::Min(Offset+7,Places.Num());++i)
+        V.Round(49,30,1182,660,Night,20);
+        V.Icon(84,62,.87f,Gold);
+        V.Text(TEXT("校园导览"),139,79,26,Paper);
+        V.Text(FString::Printf(TEXT("%02d 处"),Results.Num()),270,82,15,Sage);
+        V.Text(TEXT("Tab 切换分类     ↑ ↓ 选景     ← → 翻页     Enter 前往"),550,81,16,Muted);
+        Back(1067,59);
+        V.Box(81,117,1115,1,Rule);
+
+        const TCHAR* Filters[]={TEXT("全部"),TEXT("新景"),TEXT("室内"),TEXT("水岸"),TEXT("附近"),TEXT("收藏")};
+        for(int32 i=0;i<FilterCount;++i)
         {
+            const bool On=Category==i;
+            const int32 A=C::Filter+i;
+            const float X=80+i*65;
+            V.Round(X,141,60,39,On?Sage:(Hover==A?Soft:Tile),8);
+            V.Text(Filters[i],X+30,161,16,On?Ink:Paper,true);
+            PushHit(X,141,60,39,A,false);
+        }
+        const FVector Here=BoundPawn->GetActorLocation();
+        const bool Valid=Places.IsValidIndex(Index) && Results.Contains(Index);
+        for(int32 Rank=Offset;Rank<FMath::Min(Offset+RowsPerPage,Results.Num());++Rank)
+        {
+            const int32 i=Results[Rank];
             const auto& P=Places[i];
-            const float Y=145+(i-Offset)*53;
+            const float Y=198+(Rank-Offset)*52;
             const int32 Action=C::Place+i;
             const bool On=Index==i;
-            V.Round(105,Y,374,46,On?Gold:Focus==Action?Soft:Tile,8);
-            V.Text(FString::Printf(TEXT("%02d"),i+1),120,Y+23,15,On?Olive:Muted,false,true);
-            V.Text(P.Title,160,Y+23,18,On?Ink:Paper);
-            V.Text(P.Group,326,Y+23,14.4f,On?Olive:Sage);
-            V.Text(P.Key,420,Y+23,14.4f,On?Ink:Muted,true,true);
-            PushHit(105,Y,374,46,Action);
+            V.Round(80,Y,385,45,On?Gold:Hover==Action?Soft:Tile,7);
+            V.Text(FString::Printf(TEXT("%02d"),Rank+1),94,Y+22,14,On?Olive:Muted,false,true);
+            V.Text(P.Title,131,Y+22,17,On?Ink:Paper);
+            if(Stars.Contains(P.Code))V.Dot(314,Y+22,3.5,On?Olive:Gold);
+            if(Category==4)
+                V.Text(FString::Printf(TEXT("%.0f m"),FVector::Dist(Here,P.Position)*.01),405,Y+22,15,On?Ink:Sage,true,true);
+            else
+                V.Text(P.Key==TEXT("M · 导览")?(P.bNew?TEXT("1.5"):P.Group==TEXT("新景")?TEXT("地标"):P.Group):P.Key,405,Y+22,14,On?Olive:Muted,true,true);
+            PushHit(80,Y,385,45,Action);
         }
-        Button(105,526,127,41,C::Prev,TEXT("上一页"));
-        Button(352,526,127,41,C::Next,TEXT("下一页"));
-        V.Text(FString::Printf(TEXT("%d   /   %d"),Offset/7+1,(Places.Num()+6)/7),292,546,17,Muted,true,true);
-        const auto& Selected=Places[Index];
-        Button(105,593,374,54,C::Jump,FString(TEXT("前往    "))+Selected.Title,true);
-        const float Left=503,Top=148,Edge=458;
-        V.Round(498,136,679,515,Tint(0x10272a),10);
-        if(Plan)V.Canvas->K2_DrawTexture(Plan,V.Pt(Left,Top),FVector2D(Edge,Edge)*MapScale,
-            FVector2D::ZeroVector,FVector2D::UnitVector,FLinearColor::White,BLEND_Opaque);
-        auto OnPlan=[&](const FVector& Point)
+        if(Results.IsEmpty())
         {
-            return FVector2D(Left+Edge*(Point.X*.01+1045.)/2150.,Top+Edge*(1095.+Point.Y*.01)/2150.);
-        };
-        V.Box(964,158,1,446,Rule);
-        V.Text(Tones[Tone],982,178,15,Sage);
-        V.Text(TEXT("游戏预览"),1089,178,15,Muted);
-        V.Round(980,203,180,103,Soft,5);
-        if(Card)
-        {
-            V.Canvas->K2_DrawTexture(Card,V.Pt(982,205),FVector2D(176,99)*MapScale,
-                FVector2D::ZeroVector,FVector2D::UnitVector,FLinearColor::White,BLEND_Opaque);
-            PushHit(982,205,176,99,C::Jump,false);
+            V.Round(80,201,385,303,Tile,12);
+            V.Icon(252,274,1.05f,Gold);
+            V.Text(Category==5?TEXT("还没有收藏的地点"):TEXT("这个分类暂无地点"),273,351,20,Paper,true);
+            V.Text(TEXT("选中一个地点，按 F 加入收藏"),273,392,16,Muted,true);
+            Button(80,593,385,55,C::Filter,TEXT("查看全部地点"),true);
         }
-        else V.Text(TEXT("校园漫游"),1070,254,16,Sage,true);
-        V.Text(Selected.Title,982,332,18,Paper);
-        V.Text(Selected.bQuiet?TEXT("慢速自由视角"):TEXT("户外漫游"),982,362,15,Muted);
-        V.Box(982,392,175,1,Rule);
-        V.Dot(987,425,4,Sage);V.Text(TEXT("当前位置"),1002,425,15,Muted);
-        V.Dot(987,456,4,Gold);V.Text(TEXT("已选择"),1002,456,15,Muted);
-        V.Dot(987,487,3,Paper);V.Text(TEXT("其他视点"),1002,487,15,Muted);
-        V.Text(TEXT("N"),1132,420,17,Paper,true,true);
-        V.Line(1132,449,1132,482,Gold,2);V.Line(1132,444,1124,459,Gold,2);V.Line(1132,444,1140,459,Gold,2);
-        V.Box(982,526,175,1,Rule);
-        V.Line(984,566,1026.6,566,Paper);V.Line(984,561,984,571,Paper);V.Line(1026.6,561,1026.6,571,Paper);
-        V.Text(TEXT("200 m"),1039,566,15,Muted);
-        V.Text(TEXT("示意图    /    位置与尺寸为近似值    ·    © OpenStreetMap contributors"),516,629,13,Muted);
-        TArray<FVector2D> Marks;
-        for(int pass=0;pass<2;++pass)
+        else
         {
-            for(int32 i=0;i<Places.Num();++i)
+            Button(80,519,122,41,C::Prev,TEXT("上一页"));
+            Button(343,519,122,41,C::Next,TEXT("下一页"));
+            V.Text(FString::Printf(TEXT("%d   /   %d"),Offset/RowsPerPage+1,(Results.Num()+RowsPerPage-1)/RowsPerPage),273,540,17,Muted,true,true);
+            if(Valid)Button(80,590,385,58,C::Jump,FString(TEXT("前往    "))+Places[Index].Title,true);
+        }
+
+        constexpr float Left=491,Top=141,Edge=462;
+        V.Round(483,133,478,478,Tint(0x193338),10);
+        const double Span=1./(1<<Zoom);
+        const FVector2D ViewMin=MapCenter-FVector2D(0.5*Span,0.5*Span);
+        const FVector2D ChartMin=V.Pt(Left,Top).RoundToVector();
+        const FVector2D ChartMax=V.Pt(Left+Edge,Top+Edge).RoundToVector();
+        const FVector2D ChartSize=ChartMax-ChartMin;
+        if(Plan)V.Canvas->K2_DrawTexture(Plan,ChartMin,ChartSize,ViewMin,
+            FVector2D(Span,Span),FLinearColor::White,BLEND_Opaque);
+        if(Zoom>=DetailZoom)
+        {
+            // Each grid corner maps to one shared device pixel. Clip only after
+            // snapping the whole tile so a thin visible strip keeps its UV scale.
+            const auto GridCorner=[&](int32 X,int32 Y)
             {
-                if(i==Index || ((i>=Offset && i<Offset+7)?1:0)!=pass)continue;
-                const FVector2D P=OnPlan(Places[i].Position);
-                if(Marks.ContainsByPredicate([&](const FVector2D& D){return (D-P).SizeSquared()<49.;}))continue;
-                Marks.Add(P);
-                V.Dot(P.X,P.Y,5,Ink);
-                V.Dot(P.X,P.Y,Hover==C::Pin+i?5:3.2f,Hover==C::Pin+i?Gold:Paper);
-                PushHit(P.X-6,P.Y-6,12,12,C::Pin+i,false);
+                const FVector2D UV=FVector2D(X,Y)/PlanGridSize;
+                return (ChartMin+(UV-ViewMin)*ChartSize/Span).RoundToVector();
+            };
+            for(const auto& Pair:TileMap)
+            {
+                if(!Pair.Value)continue;
+                const int32 X=Pair.Key%PlanGridSize;
+                const int32 Y=Pair.Key/PlanGridSize;
+                const FVector2D TileMin=GridCorner(X,Y);
+                const FVector2D TileMax=GridCorner(X+1,Y+1);
+                const FVector2D DrawMin=FVector2D::Max(ChartMin,TileMin);
+                const FVector2D DrawMax=FVector2D::Min(ChartMax,TileMax);
+                const FVector2D DrawSize=DrawMax-DrawMin;
+                if(DrawSize.GetMin()<=0.)continue;
+                const FVector2D TileSize=TileMax-TileMin;
+                V.Canvas->K2_DrawTexture(Pair.Value,DrawMin,DrawSize,
+                    (DrawMin-TileMin)/TileSize,DrawSize/TileSize,FLinearColor::White,BLEND_Opaque);
             }
         }
-        const FVector2D PP=OnPlan(BoundPawn->GetActorLocation());
-        const auto At=OnPlan(Selected.Position);
-        if(PP.X>Left && PP.X<Left+Edge && PP.Y>Top && PP.Y<Top+Edge)
+
+        const auto OnChart=[&](const FVector2D& P){
+            return P.X>=Left+11 && P.X<Left+Edge-11 && P.Y>=Top+11 && P.Y<Top+Edge-11;
+        };
+        Clusters.Reset();
+        TArray<FVector2D> Centers;
+        auto AddPin=[&](int32 i)
+        {
+            const FVector2D P=ToPlan(Places[i].Position);
+            if(!OnChart(P))return;
+            int32 Merge=Centers.IndexOfByPredicate([&](const auto& Q){return (Q-P).SizeSquared()<24.*24.;});
+            if(Merge<0)
+            {
+                Merge=Centers.Add(P);
+                Clusters.AddDefaulted();
+            }
+            Clusters[Merge].Add(i);
+        };
+        if(Valid)AddPin(Index);
+        for(int32 i:Results)if(i!=Index)AddPin(i);
+        FString Popup;
+        FVector2D LabelPt=FVector2D::ZeroVector;
+        for(int32 n=Centers.Num()-1;n>=0;--n)
+        {
+            const auto& Cluster=Clusters[n];
+            const auto P=Centers[n];
+            const int32 N=Cluster.Num();
+            const int32 A=C::Pin+n;
+            const bool On=Cluster[0]==Index;
+            const bool Hot=Hover==A;
+            const float R=N>1?10.f:On?7.f:Hot?6.f:4.1f;
+            if(On)V.Dot(P.X,P.Y,R+6,Tint(0xffc664,.36f));
+            V.Dot(P.X,P.Y,R+1.8f,Ink);
+            V.Dot(P.X,P.Y,R,On?Gold:Hot?Sage:Paper);
+            if(N>1)V.Text(FString::FromInt(N),P.X,P.Y,12.5f,Ink,true,true);
+            PushHit(P.X-10,P.Y-10,20,20,A,false);
+            if(Hot)
+            {
+                Popup=N>1?FString::Printf(TEXT("%d 处  ·  %s"),N,Zoom<5?TEXT("点击展开"):TEXT("选择视点")):Places[Cluster[0]].Title;
+                LabelPt=P;
+            }
+        }
+        const FVector2D PP=ToPlan(Here);
+        if(OnChart(PP))
         {
             const auto D=GetWorld()->GetFirstPlayerController()->GetControlRotation().Yaw*PI/180.;
-            const FVector2D Ahead=PP+FVector2D(FMath::Cos(D),FMath::Sin(D))*16.;
-            V.Dot(PP.X,PP.Y,10,Ink);
-            V.Line(PP.X,PP.Y,Ahead.X,Ahead.Y,Sage,3.5);
-            V.Dot(PP.X,PP.Y,7,Sage);
+            const FVector2D Delta(FMath::Cos(D),FMath::Sin(D));
+            const bool NearPin=Centers.ContainsByPredicate([&](const auto& Pt){return (PP-Pt).SizeSquared()<132.;});
+            if(!NearPin){V.Dot(PP.X,PP.Y,8,Ink);V.Dot(PP.X,PP.Y,5.5,Sage);}
+            auto Nose=PP+Delta*(NearPin?22.:16.);
+            // Keep the observer's arrow within the chart when panning along an edge.
+            if(!InPlan(Nose))Nose=PP+Delta*6.;
+            const auto Tail=Nose-Delta*8.;
+            const FVector2D Wing(-Delta.Y*5.,Delta.X*5.);
+            V.Line(Nose.X,Nose.Y,Tail.X+Wing.X,Tail.Y+Wing.Y,Ink,5);
+            V.Line(Nose.X,Nose.Y,Tail.X-Wing.X,Tail.Y-Wing.Y,Ink,5);
+            V.Line(Nose.X,Nose.Y,Tail.X+Wing.X,Tail.Y+Wing.Y,Sage,3);
+            V.Line(Nose.X,Nose.Y,Tail.X-Wing.X,Tail.Y-Wing.Y,Sage,3);
         }
-        V.Dot(At.X,At.Y,13,Tint(0xf4bd5d,.34f));V.Dot(At.X,At.Y,8,Ink);V.Dot(At.X,At.Y,5,Gold);
-        const float Width=FMath::Max(102.f,Selected.Title.Len()*17.f+30);
-        const float X=FMath::Clamp(float(At.X)-Width*.5f,503.f,956-Width);
-        const float Y=At.Y<204?At.Y+17:At.Y-50;
-        V.Round(X,Y,Width,32,Gold,7);V.Text(Selected.Title,X+Width*.5f,Y+16,16,Ink,true);
+        if(bShowNames)
+        {
+            struct FLabel { double X,Y;int32 Min;const TCHAR* Title;bool Water=false; };
+            static const FLabel Labels[]={
+                {-164,-35,0,TEXT("图书馆")},{-303,-471,0,TEXT("主楼")},{252,65,0,TEXT("品学楼")},{208,-164,0,TEXT("立人楼")},
+                {-358,53,0,TEXT("西湖"),true},{129,-346,0,TEXT("东湖"),true},{139,502,0,TEXT("学知苑")},
+                {119,-755,0,TEXT("体育场")},{-195,-743,1,TEXT("体育馆")},{-259,-64,1,TEXT("电子科技博物馆")},
+                {271,-458,1,TEXT("宣邦楼")},{199,-529,1,TEXT("钟楼")},{-52,-120,1,TEXT("时间广场")},
+                {44,466,1,TEXT("银桦餐厅")},{569,-5,1,TEXT("综合训练馆")},{-97,-354,1,TEXT("银杏大道")},
+                {-112,539,2,TEXT("学生活动中心")},{-311,28,2,TEXT("湖心喷泉"),true},{-375,-28,2,TEXT("木栈桥")},
+                {-105,-385,2,TEXT("林间木屋")},{-413,-115,2,TEXT("荷塘"),true},{-380,-40,3,TEXT("天鹅浮舍")},
+                {110,26,2,TEXT("银杏大道桥")},{-226,373,2,TEXT("红光右支渠"),true},
+                {-127,-398,4,TEXT("银杏大道")},{-161,-445,3,TEXT("银杏大道")},{-70,-318,3,TEXT("银杏大道")}
+            };
+            TArray<FBox2D> Blocked;
+            for(const auto& P:Centers)Blocked.Add(FBox2D(P-FVector2D(13,13),P+FVector2D(13,13)));
+            if(OnChart(PP))Blocked.Add(FBox2D(PP-FVector2D(18,18),PP+FVector2D(18,18)));
+            TSet<FString> Shown;
+            for(const auto& L:Labels)
+            {
+                if(Zoom<L.Min || Shown.Contains(FString(L.Title)))continue;
+                const FVector2D K=ToPlan(FVector(L.X*100.,-L.Y*100.,0.));
+                if(!OnChart(K))continue;
+                const float W=FCString::Strlen(L.Title)*13.5f+12;
+                const FVector2D Half(W*.5,11.);
+                for(const int32 OffsetY:{0,-26,26,-40,40})
+                {
+                    const FVector2D Where=K+FVector2D(0,OffsetY);
+                    const FBox2D Candidate(Where-Half,Where+Half);
+                    if(!InPlan(Candidate.Min)||!InPlan(Candidate.Max))continue;
+                    if(Blocked.ContainsByPredicate([&](const FBox2D& D){return D.Intersect(Candidate);}))continue;
+                    Blocked.Add(Candidate);Shown.Add(FString(L.Title));
+                    if(OffsetY!=0)
+                    {
+                        // Lead to a free area on the roof without obscuring a pin.
+                        const float Side=OffsetY>0?1.f:-1.f;
+                        V.Line(K.X,K.Y+12*Side,K.X,Where.Y-9*Side,Tint(0x123438,.9),1.1);
+                    }
+                    V.Round(Where.X-W*.5,Where.Y-10,W,20,Tint(0x132c2b,.87f),5);
+                    V.Text(L.Title,Where.X,Where.Y,13,L.Water?Sage:Paper,true);
+                    break;
+                }
+            }
+        }
+
+        const int32 ActivePin=ExpandedPin==INDEX_NONE?INDEX_NONE:Clusters.IndexOfByPredicate(
+            [&](const TArray<int32>& G){return G.Num()>1 && G.Contains(ExpandedPin);});
+        if(Clusters.IsValidIndex(ActivePin))
+        {
+            Popup.Reset();
+            const auto& Entries=Clusters[ActivePin];
+            const FVector2D P=Centers[ActivePin];
+            const float W=205.f,H=34.f*Entries.Num()+40.f;
+            const float X=P.X+W+22.f<Left+Edge?P.X+17.f:P.X-W-17.f;
+            const float Y=FMath::Clamp(float(P.Y)-H*.5f,Top+3.f,Top+Edge-H-3.f);
+            V.Round(X-1,Y-1,W+2,H+2,Rule,10);
+            V.Round(X,Y,W,H,Ink,9);
+            PushHit(X,Y,W,H,C::ClosePin,false);
+            V.Text(TEXT("选择附近视点"),X+12,Y+17,14,Muted);
+            V.Text(TEXT("×"),X+W-17,Y+17,20,Paper,true);
+            for(int32 n=0;n<Entries.Num();++n)
+            {
+                const int32 Id=Entries[n],Action=C::Spot+Id;
+                const float Y0=Y+33+n*34;
+                const bool On=Id==Index;
+                V.Round(X+6,Y0,W-12,31,On?Gold:Hover==Action?Soft:Tile,6);
+                V.Text(Places[Id].Title,X+16,Y0+15,15,On?Ink:Paper);
+                PushHit(X+6,Y0,W-12,31,Action,false);
+            }
+        }
+
+        if(!Popup.IsEmpty())
+        {
+            const float W=FMath::Max(108.f,Popup.Len()*16.f+20);
+            const float X=FMath::Clamp(float(LabelPt.X)-W*.5f,Left,Left+Edge-W);
+            const float Y=LabelPt.Y<Top+47?LabelPt.Y+16:LabelPt.Y-44;
+            V.Round(X,Y,W,29,Ink,7);V.Text(Popup,X+W/2,Y+14,15,Gold,true);
+        }
+        V.Text(Zoom==5?TEXT("滚轮缩放    拖动平移    点击数字选景"):TEXT("滚轮缩放    拖动平移    点击数字展开"),489,635,14,Muted);
+        V.Text(TEXT("© OpenStreetMap contributors"),755,635,12.7f,Muted);
+        V.Box(973,141,1,506,Rule);
+        V.Text(Tones[Tone],990,160,16,Sage);
+        V.Text(TEXT("视点预览"),1125,160,15,Muted);
+        V.Round(989,190,205,117,Soft,6);
+        if(Valid && Card && CardCode.EndsWith(TEXT("/")+Places[Index].Code))
+        {
+            V.Canvas->K2_DrawTexture(Card,V.Pt(991,192),FVector2D(201,113)*MapScale,
+                FVector2D::ZeroVector,FVector2D::UnitVector,FLinearColor::White,BLEND_Opaque);
+            PushHit(991,192,201,113,C::Jump,false);
+        }
+        else V.Icon(1072,231,.88f,Sage);
+        if(Valid)
+        {
+            const auto& Sel=Places[Index];
+            const bool Pinned=Stars.Contains(Sel.Code);
+            V.Text(Sel.Title,990,337,19,Paper);
+            V.Text(FString::Printf(TEXT("%s   ·   %.0f m"),Sel.bQuiet?TEXT("自由视角"):TEXT("户外漫游"),FVector::Dist(Here,Sel.Position)*.01),990,368,15,Muted);
+            Button(990,392,203,40,C::Star,Pinned?TEXT("F    取消收藏"):TEXT("F    加入收藏"),false,Pinned);
+        }
+        V.Box(990,455,202,1,Rule);
+        V.Round(990,462,99,32,Hover==C::Here?Soft:Tile,7);
+        V.Dot(1000,478,3.5f,Sage);V.Text(TEXT("C  当前位置"),1010,478,13.5f,Paper);
+        PushHit(990,462,99,32,C::Here,false);
+        if(Valid)
+        {
+            V.Round(1094,462,99,32,Hover==C::Chosen?Soft:Tile,7);
+            V.Dot(1104,478,3.5f,Gold);V.Text(TEXT("X  所选视点"),1114,478,13.5f,Paper);
+            PushHit(1094,462,99,32,C::Chosen,false);
+        }
+        V.Text(TEXT("N"),1172,509,15,Paper,true,true);
+        V.Line(1172,520,1165,532,Gold,2);V.Line(1172,520,1179,532,Gold,2);V.Line(1172,520,1172,541,Gold,2);
+        const int32 Units[]={200,100,50,25,10,5};
+        const float End=993+Units[Zoom]*Edge*(1<<Zoom)/2150.;
+        V.Line(993,527,End,527,Paper);V.Line(993,522,993,532,Paper);V.Line(End,522,End,532,Paper);
+        V.Text(FString::Printf(TEXT("%d m"),Units[Zoom]),End+12,526,15,Muted);
+        V.Text(FString::Printf(TEXT("%dx  示意"),1<<Zoom),990,564,14,Muted);
+        V.Round(1083,549,110,31,bShowNames?Soft:Tile,7);
+        V.Text(bShowNames?TEXT("L  隐藏地名"):TEXT("L  显示地名"),1138,564,14,bShowNames?Sage:Muted,true);
+        PushHit(1083,549,110,31,C::Names,false);
+        Button(990,601,49,43,C::ZoomOut,TEXT("−"));
+        Button(1045,601,49,43,C::ZoomIn,TEXT("+"));
+        Button(1100,601,93,43,C::Recenter,TEXT("R  全图"));
     }
 }

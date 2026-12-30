@@ -18,7 +18,7 @@ using ColorW=System.Windows.Media.Color;
 using WButton=System.Windows.Controls.Button;
 [assembly: AssemblyTitle("清水河 · 校园漫游")]
 [assembly: AssemblyDescription("UE5 校园场景与飞行模式启动器")]
-[assembly: AssemblyVersion("1.4.0.0")]
+[assembly: AssemblyVersion("1.5.0.0")]
 namespace QingCampus {
 public sealed class Welcome : Window {
     const int W=1140,H=704;
@@ -40,8 +40,8 @@ public sealed class Welcome : Window {
     int choice=0,mode=0,qualityID=1,stopping=-1;
     bool places=false;
     int category=0;
-    static readonly int[][] zones={new[]{21,22,0,1,2,3,4,5,6,7,8,9},new[]{10,11,12,13,14,15},new[]{16,17,18,19,20},Enumerable.Range(23,12).ToArray(),Enumerable.Range(35,12).ToArray(),Enumerable.Range(47,8).ToArray(),Enumerable.Range(55,12).ToArray()};
-    static readonly string[] categories={"户外景点","室内空间","五处门厅","湖畔楼宇","秋景生活","桥岸湿地","场馆庭园"};
+    static readonly int[][] zones={new[]{21,22,0,1,2,3,4,5,6,7,8,9},new[]{10,11,12,13,14,15},new[]{16,17,18,19,20},Enumerable.Range(23,12).ToArray(),Enumerable.Range(35,12).ToArray(),Enumerable.Range(47,8).ToArray(),Enumerable.Range(55,12).ToArray(),Enumerable.Range(67,8).ToArray(),Enumerable.Range(75,7).ToArray()};
+    static readonly string[] categories={"户外景点","室内空间","五处门厅","湖畔楼宇","秋景生活","桥岸湿地","场馆庭园","西湖银杏","校园日常"};
     static bool Inside(int n){return (n>=10 && n<=20) || n>=23;}
     void OpenPlaces(int tab){places=true;category=tab;Draw();}
     readonly string[][] land={
@@ -111,7 +111,22 @@ public sealed class Welcome : Window {
         new[]{"libfront","图书馆前庭","M · 导览","BugItGo -7899.51 10034.57 520.00 4.91 -141.93 0","68"},
         new[]{"libgarden","门前坡园","M · 导览","BugItGo -9660.72 6908.76 436.00 8.39 -153.94 0","76"},
         new[]{"plazalights","广场地灯","M · 导览","BugItGo -387.10 14976.73 4529.00 -35.94 -149.67 0","58"},
-        new[]{"dialdetail","日晷刻度","M · 导览","BugItGo -4997.99 11542.02 411.00 -8.56 114.48 0","49"}
+        new[]{"dialdetail","日晷刻度","M · 导览","BugItGo -4997.99 11542.02 411.00 -8.56 114.48 0","49"},
+        new[]{"museum","电子科技博物馆","M · 导览","BugItGo -24786.501 9732.099 165.600 6.3104 -113.8081 0","88"},
+        new[]{"lakegallery","西湖展廊","M · 导览","BugItGo -31962.518 6217.006 213.600 5.3831 7.1017 0","72"},
+        new[]{"raft","西湖天鹅浮舍","M · 导览","BugItGo -37604.022 4675.399 137.800 -4.8618 -127.4715 0","42"},
+        new[]{"swans","黑天鹅与雏鸟","M · 导览","BugItGo -38000.040 4659.175 54.600 -1.0890 -95.0232 0","67"},
+        new[]{"fledglings","白羽掠波","M · 导览","BugItGo -37926.000 6121.000 235.000 -10.2468 -95.1858 0","67"},
+        new[]{"ebikes","银杏树下停车处","M · 导览","BugItGo -12693.183 41228.265 129.900 -5.2184 -78.2806 0","57"},
+        new[]{"leafcarpet","银杏扇叶近景","M · 导览","BugItGo -12443.599 39768.630 65.600 -49.0738 -40.8628 0","61"},
+        new[]{"picnic","林间野餐","M · 导览","BugItGo -10021.076 38207.648 110.400 -15.7851 77.8707 0","65"},
+        new[]{"radios","无线电小展厅","M · 导览","BugItGo -24884.605 8120.396 182.700 1.6125 -120.2687 0","71"},
+        new[]{"bookhut","木屋书桌","M · 导览","BugItGo -10308.161 39056.201 211.100 -17.5128 21.7118 0","91"},
+        new[]{"wavebench","品学楼实验课","M · 导览","BugItGo 28897.583 -5679.422 558.700 3.6662 80.2145 0","85"},
+        new[]{"modeldesk","立人楼工作室","M · 导览","BugItGo 13244.542 18243.515 572.500 -5.1788 92.8948 0","62"},
+        new[]{"roomtone","学知苑兴趣寝室","M · 导览","BugItGo 18795.798 -52905.585 491.000 0.0000 -129.1721 0","83"},
+        new[]{"teashop","银桦茶铺","M · 导览","BugItGo 4797.948 -47649.341 703.700 0.5245 -68.9202 0","110"},
+        new[]{"folio","图书馆西湖书展","M · 导览","BugItGo -20808.838 3704.434 913.600 2.8824 -159.8449 0","82"}
     };
     bool fullscreen=false,help=false,options=false,inPreview=false;
     Dictionary<string,ImageBrush> images=new Dictionary<string,ImageBrush>();
@@ -180,7 +195,7 @@ public sealed class Welcome : Window {
     }
     public Welcome(bool preview) {
         inPreview=preview;
-        Title="清水河 · 校园漫游";Background=BrushOf(Dark);WindowStyle=WindowStyle.None;
+        Title="清水河 · 校园漫游 1.5";Background=BrushOf(Dark);WindowStyle=WindowStyle.None;
         WindowStartupLocation=WindowStartupLocation.CenterScreen;
         ResizeMode=ResizeMode.CanMinimize;UseLayoutRounding=true;SnapsToDevicePixels=true;
         double r=Math.Min(1.0,Math.Min((SystemParameters.WorkArea.Width-54.0)/W,(SystemParameters.WorkArea.Height-54.0)/H));
@@ -195,6 +210,7 @@ public sealed class Welcome : Window {
         else if(places && (k==Key.Left || k==Key.Right))OpenPlaces((category+(k==Key.Left?categories.Length-1:1))%categories.Length);
         else if(places && (k==Key.D1 || k==Key.D2 || k==Key.D3)){choice=(int)k-(int)Key.D1;Draw();}
         else if(places && (k==Key.G || k==Key.H))OpenPlaces(k==Key.H?2:0);
+        else if(!help && !options && (k==Key.U || k==Key.I)) OpenPlaces(k==Key.U?7:8);
         else if(!help && !options && (k==Key.L || k==Key.P)) OpenPlaces(k==Key.L?5:6);
         else if(!help && !options && (k==Key.J || k==Key.K)) OpenPlaces(k==Key.J?3:4);
         else if(help || options || places)return;
@@ -217,9 +233,9 @@ public sealed class Welcome : Window {
         var bar=Add(p,new Border{Width=W,Height=78,Background=Brushes.Transparent},0,0);
         bar.MouseLeftButtonDown+=delegate(object sender,MouseButtonEventArgs e){if(!inPreview && e.ButtonState==MouseButtonState.Pressed)DragMove();};
         Leaf(p,41,29,Gold);
-        Text(p,"清水河校园",98,27,20,Paper,true);
+        Text(p,"清水河校园  1.5",98,27,20,Paper,true);
         Text(p,"U E S T C     /     Q I N G S H U I H E",99,57,9.2,"#ECEDE6",true,RomanUI);
-        var go=Hot(p,"地标直达",690,29,117,37,delegate{OpenPlaces(0);});
+        var go=Hot(p,"地标直达",690,29,117,37,delegate{OpenPlaces(7);});
         Box(go,0,0,117,37,BrushOf("#6D091B1D"),18,"#90FFDC90");
         Vector(go,18,9,"M8,20 C4,15 0,11 0,7 A8,8 0 0 1 16,7 C16,11 13,15 8,20 Z M5.4,7 A2.6,2.6 0 1 1 10.6,7 A2.6,2.6 0 1 1 5.4,7",Gold,1.35);
         Text(go,"地标直达",44,8,14,Gold);
@@ -278,14 +294,14 @@ public sealed class Welcome : Window {
         Box(blocker,0,0,W,H,BrushOf("#BC081215"));
         var p=Add(Page,new Canvas {Width=970,Height=598,Background=Brushes.Transparent},85,53);
         Box(p,0,0,970,598,BrushOf("#112427"),18,"#435954");
-        Text(p,"地标直达",36,26,25,Paper,true);
-        Text(p,tones[choice]+"    /    "+modes[category==0?mode:0],174,36,14.3,Gold,true);
+        Text(p,"地标直达",36,13,21,Paper,true);
+        Text(p,tones[choice]+"    /    "+modes[category==0?mode:0],36,45,12.5,Gold,true);
         for(int index=0;index<categories.Length;index++){
             int tab=index;
             bool active=tab==category;
-            var selector=Hot(p,categories[tab],305+tab*83,23,78,37,delegate{OpenPlaces(tab);});
-            Box(selector,0,0,78,37,BrushOf(active?"#334641":"#192F31"),9,active?"#BEA974":"#30474A");
-            Text(selector,categories[tab],0,8,14,active?Gold:Soft,active,CN,78,TextAlignment.Center);
+            var selector=Hot(p,categories[tab],176+tab*79,21,74,38,delegate{OpenPlaces(tab);});
+            Box(selector,0,0,74,38,BrushOf(active?"#334641":"#192F31"),9,active?"#BEA974":"#30474A");
+            Text(selector,categories[tab],0,9,13.6,active?Gold:Soft,active,CN,74,TextAlignment.Center);
         }
         var back=Hot(p,"返回",893,18,50,50,delegate{places=false;Draw();});
         Vector(back,17,18,"M0,0 L14,14 M14,0 L0,14",Paper,1.7);
@@ -296,7 +312,10 @@ public sealed class Welcome : Window {
             int cols=(category==0 || category>=3)?4:category==2 && k<2?2:3;
             int row=category==2?(k<2?0:1):k/cols;
             int col=category==2 && row==1?k-2:k%cols;
-            double w=(898.0-(cols-1)*12)/cols, h=category==5?216:(category==0 || category>=3)?140:216;
+            if(category==8 && items.Length==7){
+                cols=k<3?3:4;row=k<3?0:1;col=k<3?k:k-3;
+            }
+            double w=(898.0-(cols-1)*12)/cols, h=(category==5 || category>=7)?216:(category==0 || category>=3)?140:216;
             double x=36+col*(w+12),y=94+row*(h+12);
             double keyW=category>=3?81:category==2?74:36;
             var tile=Hot(p,land[i][1],x,y,w,h,delegate{stopping=i;StartGame();stopping=-1;});
@@ -307,7 +326,7 @@ public sealed class Welcome : Window {
             Text(tile,land[i][1],15,h-40,(category==0 || category>=3)?16:18,Paper,true);
             Vector(tile,w-32,h-32,"M0,11 L10,1 M1,1 L10,1 10,10",Gold,1.65);
         }
-        string hint=category>=5?"点选画面即可出发。进入后按 M 打开地图，按 Esc 暂停或修改设置。":category>=3?"近景使用慢速自由视角。按 1、2、3 换时段，漫游时用图上的组合键直达。":category==0?"选择图片即可出发。按 1、2、3 切换白昼、黄昏和夜晚。":"室内自动切换到慢速自由视角。按 1、2、3 选择时段，出发后按 X 恢复巡游速度。";
+        string hint=category>=5?"选图出发。按 1、2、3 换时段。进入后按 M 看地图，按 P 构图。":category>=3?"近景使用慢速自由视角。按 1、2、3 换时段，漫游时用图上的组合键直达。":category==0?"选择图片即可出发。按 1、2、3 切换白昼、黄昏和夜晚。":"室内自动切换到慢速自由视角。按 1、2、3 选择时段，出发后按 X 恢复巡游速度。";
         Text(p,hint,37,553,14,Soft);
         Text(p,"←  →   切换分类        Esc   返回",646,553,14,Soft,false,CN,286,TextAlignment.Right);
     }
@@ -338,7 +357,7 @@ public sealed class Welcome : Window {
                 Text(p,list[i][1],x+119,y+6.2,15,Paper);
             }
             Line(p,38,431,750,431,"#375051");
-            Text(p,"漫游中按 Esc 暂停、设置或退出，按 M 看地图，按 H 查看按键。启动器按 L、P 浏览新景点。",40,450,14,Soft);
+            Text(p,"按 U 或 I 看新景。漫游时按 M 打开地图，C 看当前位置，X 看所选视点，F 收藏。",40,450,14,Soft);
         } else {
             Text(p,"画质",39,114,15,Soft,true);
             string[] hints={"适合低功耗模式","适合日常漫游","适合大屏和截图"};
@@ -390,7 +409,7 @@ public sealed class Welcome : Window {
     }
     void Test(string dir){
         Directory.CreateDirectory(dir);
-        string[] pn={"Day","Dusk","Night","Air","Guide","Settings","Landmarks","Rooms","Lobbies","Lakeside","Autumn","Westwalk","Courts"};
+        string[] pn={"Day","Dusk","Night","Air","Guide","Settings","Landmarks","Rooms","Lobbies","Lakeside","Autumn","Westwalk","Courts","GinkgoLake","CampusLife"};
         for(int i=0;i<pn.Length;i++) {
             choice=i<6?i%3:0; mode=(i==3 || i==4)?1:0; help=i==4;options=i==5;places=i>=6;category=places?i-6:0;
             Draw();Preview(PathIO.Combine(dir,pn[i]+".png"));

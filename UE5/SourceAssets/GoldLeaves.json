@@ -1,0 +1,118 @@
+{
+  "objects": [
+    {
+      "id": "SM_G15_GinkgoVerge",
+      "name": "银杏大道 · 原有石缘与草带",
+      "tri": 12868,
+      "role": "Litter",
+      "collision": false
+    },
+    {
+      "id": "SM_G15_GinkgoFans_01",
+      "name": "银杏大道 · 分叉扇叶 01",
+      "tri": 4160,
+      "role": "Herbarium",
+      "collision": false,
+      "max_distance": 98
+    },
+    {
+      "id": "SM_G15_GinkgoFans_02",
+      "name": "银杏大道 · 分叉扇叶 02",
+      "tri": 16614,
+      "role": "Herbarium",
+      "collision": false,
+      "max_distance": 75
+    },
+    {
+      "id": "SM_G15_GinkgoFans_03",
+      "name": "银杏大道 · 分叉扇叶 03",
+      "tri": 53916,
+      "role": "Herbarium",
+      "collision": false,
+      "max_distance": 73
+    },
+    {
+      "id": "SM_G15_GinkgoFans_04",
+      "name": "银杏大道 · 分叉扇叶 04",
+      "tri": 41566,
+      "role": "Herbarium",
+      "collision": false,
+      "max_distance": 74
+    },
+    {
+      "id": "SM_G15_GinkgoFans_05",
+      "name": "银杏大道 · 分叉扇叶 05",
+      "tri": 25830,
+      "role": "Herbarium",
+      "collision": false,
+      "max_distance": 80
+    },
+    {
+      "id": "SM_G15_GinkgoFans_06",
+      "name": "银杏大道 · 分叉扇叶 06",
+      "tri": 3430,
+      "role": "Herbarium",
+      "collision": false,
+      "max_distance": 95
+    },
+    {
+      "id": "SM_G15_GinkgoFans_07",
+      "name": "银杏大道 · 分叉扇叶 07",
+      "tri": 3830,
+      "role": "Herbarium",
+      "collision": false,
+      "max_distance": 96
+    },
+    {
+      "id": "SM_G15_GinkgoFans_08",
+      "name": "银杏大道 · 分叉扇叶 08",
+      "tri": 3340,
+      "role": "Herbarium",
+      "collision": false,
+      "max_distance": 94
+    }
+  ],
+  "cameras": [
+    {
+      "key": "leafcarpet",
+      "title": "银杏大道 · 扇叶近景",
+      "eye": [
+        -124.43599328273788,
+        -397.68630172453095,
+        0.656
+      ],
+      "look": [
+        -124.12977446947214,
+        -397.42139412101204,
+        0.189
+      ],
+      "fov": 61.0
+    }
+  ],
+  "lights": [],
+  "triangles": 165554,
+  "replaces": [
+    "SM_Roads_LeafLitter"
+  ],
+  "metres": true,
+  "leaf_count": 12690,
+  "original_edge_vertices": 8744,
+  "original_edge_triangles": 12868,
+  "old_triangles": 43168,
+  "retained_exact_float32": true,
+  "original_world_rounding_m": 3.814697265625e-06,
+  "grades": {
+    "eight_sectors": 9540,
+    "fourteen_sectors": 2837,
+    "twenty_six_sectors": 313
+  },
+  "adjustment_counts": {
+    "rotated": 1416,
+    "nudged": 928,
+    "old_buried_roots": 470,
+    "footprint_corrections": 306,
+    "old_raised_roots": 600,
+    "stepped_surfaces": 9
+  },
+  "note": "原路缘与绿带顶点、三角和颜色按 1.4 场景保留。旧纸片叶逐一改为卷边扇叶。与石缘交错时调整朝向或轻移位置。原有叶堆与空中叶片保持原样。"
+}

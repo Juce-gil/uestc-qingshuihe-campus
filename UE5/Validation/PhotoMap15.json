@@ -1,0 +1,570 @@
+{
+  "step": "Complete",
+  "errors": [],
+  "data": {
+    "SwanLake": {
+      "SM_RefugeCane": {
+        "tris": 43256,
+        "delta": 0,
+        "label": "天鹅浮舍 · 竹架与桩筏",
+        "role": "Cedar"
+      },
+      "SM_RefugeRoof": {
+        "tris": 724,
+        "delta": 0,
+        "label": "天鹅浮舍 · 青绿屋瓦与草坪",
+        "role": "Herbarium"
+      },
+      "SM_RefugePlants": {
+        "tris": 1024,
+        "delta": 0,
+        "label": "天鹅浮舍 · 吊兰和草茎",
+        "role": "Orchard"
+      },
+      "SM_RefugeCord": {
+        "tris": 1952,
+        "delta": 0,
+        "label": "天鹅浮舍 · 缆绳与盆钵",
+        "role": "Stone"
+      },
+      "SM_SwanLacquer": {
+        "tris": 11360,
+        "delta": 0,
+        "label": "西湖游禽 · 天鹅 · 黑羽",
+        "role": "Plumage"
+      },
+      "SM_SwanPearl": {
+        "tris": 11548,
+        "delta": 0,
+        "label": "西湖游禽 · 天鹅 · 白羽",
+        "role": "Plumage"
+      },
+      "SM_SwanShale": {
+        "tris": 11360,
+        "delta": 0,
+        "label": "西湖游禽 · 天鹅 · 灰领",
+        "role": "Plumage"
+      },
+      "SM_SwanWheat": {
+        "tris": 8376,
+        "delta": 0,
+        "label": "西湖游禽 · 雏鸟 · 绒羽",
+        "role": "Plumage"
+      },
+      "SM_SwanWake": {
+        "tris": 198,
+        "delta": 0,
+        "label": "西湖游禽 · 划水波纹",
+        "role": "Pool"
+      }
+    },
+    "AvenueLife": {
+      "SM_AlShell": {
+        "tris": 9220,
+        "delta": 0,
+        "label": "银杏大道 · 电瓶车烤漆与轮罩",
+        "role": "Bronze"
+      },
+      "SM_AlRubber": {
+        "tris": 24176,
+        "delta": 0,
+        "label": "银杏大道 · 车胎与防滑脚垫",
+        "role": "Plumage"
+      },
+      "SM_AlCyclework": {
+        "tris": 38668,
+        "delta": 0,
+        "label": "银杏大道 · 铝圈铬件与车篮",
+        "role": "Bronze"
+      },
+      "SM_AlParking": {
+        "tris": 1620,
+        "delta": 0,
+        "label": "银杏大道 · 树池旁停车砖与弧架",
+        "role": "Stone"
+      },
+      "SM_AlLenses": {
+        "tris": 2036,
+        "delta": 0,
+        "label": "银杏大道 · 透镜和反光片",
+        "role": "Lantern"
+      },
+      "SM_AlCabinet": {
+        "tris": 1416,
+        "delta": 0,
+        "label": "三角木屋 · 墙架与槛梁",
+        "role": "Cedar"
+      },
+      "SM_AlAlmanac": {
+        "tris": 21920,
+        "delta": 0,
+        "label": "三角木屋 · 藏书与山水画",
+        "role": "Plumage"
+      },
+      "SM_AlTablelights": {
+        "tris": 360,
+        "delta": 0,
+        "label": "三角木屋 · 檐缝与书灯",
+        "role": "Lantern"
+      },
+      "SM_AlReading": {
+        "tris": 4252,
+        "delta": 0,
+        "label": "三角木屋 · 黄铜书挡与支座",
+        "role": "Bronze"
+      },
+      "SM_AlStepstone": {
+        "tris": 360,
+        "delta": 0,
+        "label": "三角木屋 · 踏石底座",
+        "role": "Stone"
+      },
+      "SM_AlWicker": {
+        "tris": 5512,
+        "delta": 0,
+        "label": "树影草坪 · 竹提篮与靠凳",
+        "role": "Cedar"
+      },
+      "SM_AlPicnic": {
+        "tris": 8902,
+        "delta": 0,
+        "label": "树影草坪 · 格纹毯和茶点",
+        "role": "Plumage"
+      },
+      "SM_AlFern": {
+        "tris": 2276,
+        "delta": 0,
+        "label": "树影草坪 · 草花与叶簇",
+        "role": "Herbarium"
+      }
+    },
+    "StudyLife": {
+      "SM_S15_PIN_Pavilion": {
+        "tris": 12396,
+        "delta": 0,
+        "label": "品学楼 · 波形实验课与桌椅",
+        "role": "Atrium"
+      },
+      "SM_S15_PIN_Graphic": {
+        "tris": 10202,
+        "delta": 0,
+        "label": "品学楼 · 波形实验课图案",
+        "role": "Print"
+      },
+      "SM_S15_PIN_Lamps": {
+        "tris": 1032,
+        "delta": 0,
+        "label": "品学楼 · 波形实验课灯带",
+        "role": "Lantern"
+      },
+      "SM_S15_LIR_Pavilion": {
+        "tris": 12260,
+        "delta": 0,
+        "label": "立人楼 · 校园模型工作室与桌椅",
+        "role": "Atrium"
+      },
+      "SM_S15_LIR_Graphic": {
+        "tris": 13032,
+        "delta": 0,
+        "label": "立人楼 · 校园模型工作室图案",
+        "role": "Print"
+      },
+      "SM_S15_LIR_Lamps": {
+        "tris": 390,
+        "delta": 0,
+        "label": "立人楼 · 校园模型工作室灯带",
+        "role": "Lantern"
+      },
+      "SM_S15_DOR_Pavilion": {
+        "tris": 19070,
+        "delta": 0,
+        "label": "学知苑 · 兴趣寝室与桌椅",
+        "role": "Atrium"
+      },
+      "SM_S15_DOR_Graphic": {
+        "tris": 4469,
+        "delta": 0,
+        "label": "学知苑 · 兴趣寝室图案",
+        "role": "Print"
+      },
+      "SM_S15_DOR_Lamps": {
+        "tris": 268,
+        "delta": 0,
+        "label": "学知苑 · 兴趣寝室灯带",
+        "role": "Lantern"
+      },
+      "SM_S15_DIN_Pavilion": {
+        "tris": 14936,
+        "delta": 0,
+        "label": "银桦餐厅 · 银杏茶铺与桌椅",
+        "role": "Atrium"
+      },
+      "SM_S15_DIN_Graphic": {
+        "tris": 7134,
+        "delta": 0,
+        "label": "银桦餐厅 · 银杏茶铺图案",
+        "role": "Print"
+      },
+      "SM_S15_DIN_Lamps": {
+        "tris": 3146,
+        "delta": 0,
+        "label": "银桦餐厅 · 银杏茶铺灯带",
+        "role": "Lantern"
+      },
+      "SM_S15_LIB_Pavilion": {
+        "tris": 10198,
+        "delta": 0,
+        "label": "图书馆 · 西湖书展与桌椅",
+        "role": "Atrium"
+      },
+      "SM_S15_LIB_Graphic": {
+        "tris": 26692,
+        "delta": 0,
+        "label": "图书馆 · 西湖书展图案",
+        "role": "Print"
+      },
+      "SM_S15_LIB_Lamps": {
+        "tris": 4704,
+        "delta": 0,
+        "label": "图书馆 · 西湖书展灯带",
+        "role": "Lantern"
+      }
+    },
+    "MuseumLife": {
+      "SM_MuShell": {
+        "tris": 236,
+        "delta": 0,
+        "label": "电子博物馆 · 八角基座与报告厅",
+        "role": "Cladding"
+      },
+      "SM_MuAshlar": {
+        "tris": 7080,
+        "delta": 0,
+        "label": "电子博物馆 · 浅石分缝和檐带",
+        "role": "Cladding"
+      },
+      "SM_MuFenestration": {
+        "tris": 1860,
+        "delta": 0,
+        "label": "电子博物馆 · 墨蓝纵窗与玻璃门",
+        "role": "Stone"
+      },
+      "SM_MuFinials": {
+        "tris": 18688,
+        "delta": 0,
+        "label": "电子博物馆 · 拉丝立梃和檐沟",
+        "role": "Bronze"
+      },
+      "SM_MuName": {
+        "tris": 9712,
+        "delta": 0,
+        "label": "电子博物馆 · 中英文馆名",
+        "role": "Bronze"
+      },
+      "SM_MuTimber": {
+        "tris": 5856,
+        "delta": 0,
+        "label": "电子博物馆 · 滨湖木平台与吊顶",
+        "role": "Cedar"
+      },
+      "SM_MuVerge": {
+        "tris": 7544,
+        "delta": 0,
+        "label": "电子博物馆 · 林下花境",
+        "role": "Herbarium"
+      },
+      "SM_MuLake": {
+        "tris": 528,
+        "delta": 0,
+        "label": "电子博物馆 · 长凳与水岸基石",
+        "role": "Stone"
+      },
+      "SM_MuSconces": {
+        "tris": 3620,
+        "delta": 0,
+        "label": "电子博物馆 · 铜灯透片与廊下引导",
+        "role": "Lantern"
+      },
+      "SM_MuHall": {
+        "tris": 2400,
+        "delta": 0,
+        "label": "电子博物馆 · 展厅内衬与展台",
+        "role": "Plumage"
+      },
+      "SM_MuInstrument": {
+        "tris": 2496,
+        "delta": 0,
+        "label": "电子博物馆 · 胡桃木箱与音响网布",
+        "role": "Cedar"
+      },
+      "SM_MuReceiver": {
+        "tris": 18080,
+        "delta": 0,
+        "label": "电子博物馆 · 收音机与示波器",
+        "role": "Bronze"
+      },
+      "SM_MuPanel": {
+        "tris": 9252,
+        "delta": 0,
+        "label": "电子博物馆 · 调频刻度与表盘文字",
+        "role": "Plumage"
+      },
+      "SM_MuTrace": {
+        "tris": 8364,
+        "delta": 0,
+        "label": "电子博物馆 · 信号波形与走线",
+        "role": "Amber"
+      },
+      "SM_MuCove": {
+        "tris": 1436,
+        "delta": 0,
+        "label": "电子博物馆 · 顶灯与侧柜照明",
+        "role": "Letter"
+      },
+      "SM_MuGraphics": {
+        "tris": 1999,
+        "delta": 0,
+        "label": "电子博物馆 · 电波图文与展品名牌",
+        "role": "Lantern"
+      }
+    },
+    "GoldLeaves": {
+      "SM_G15_GinkgoVerge": {
+        "tris": 12868,
+        "delta": 0,
+        "label": "银杏大道 · 原有石缘与草带",
+        "role": "Litter"
+      },
+      "SM_G15_GinkgoFans_01": {
+        "tris": 4160,
+        "delta": 0,
+        "label": "银杏大道 · 分叉扇叶 01",
+        "role": "Herbarium"
+      },
+      "SM_G15_GinkgoFans_02": {
+        "tris": 16614,
+        "delta": 0,
+        "label": "银杏大道 · 分叉扇叶 02",
+        "role": "Herbarium"
+      },
+      "SM_G15_GinkgoFans_03": {
+        "tris": 53916,
+        "delta": 0,
+        "label": "银杏大道 · 分叉扇叶 03",
+        "role": "Herbarium"
+      },
+      "SM_G15_GinkgoFans_04": {
+        "tris": 41566,
+        "delta": 0,
+        "label": "银杏大道 · 分叉扇叶 04",
+        "role": "Herbarium"
+      },
+      "SM_G15_GinkgoFans_05": {
+        "tris": 25830,
+        "delta": 0,
+        "label": "银杏大道 · 分叉扇叶 05",
+        "role": "Herbarium"
+      },
+      "SM_G15_GinkgoFans_06": {
+        "tris": 3430,
+        "delta": 0,
+        "label": "银杏大道 · 分叉扇叶 06",
+        "role": "Herbarium"
+      },
+      "SM_G15_GinkgoFans_07": {
+        "tris": 3830,
+        "delta": 0,
+        "label": "银杏大道 · 分叉扇叶 07",
+        "role": "Herbarium"
+      },
+      "SM_G15_GinkgoFans_08": {
+        "tris": 3340,
+        "delta": 0,
+        "label": "银杏大道 · 分叉扇叶 08",
+        "role": "Herbarium"
+      }
+    }
+  },
+  "maps": {
+    "Day": {
+      "woodland": {},
+      "removed": [],
+      "new": 62,
+      "lights": [
+        "林间书屋 · 台灯 01",
+        "林间书屋 · 山水画暖光 01",
+        "林间书屋 · 台灯 02",
+        "林间书屋 · 山水画暖光 02",
+        "林间书屋 · 台灯 03",
+        "林间书屋 · 山水画暖光 03",
+        "品学楼 · 波形实验课 · 1",
+        "品学楼 · 波形实验课 · 2",
+        "立人楼 · 校园模型工作室 · 3",
+        "立人楼 · 校园模型工作室 · 4",
+        "学知苑 · 兴趣寝室 · 5",
+        "学知苑 · 兴趣寝室 · 6",
+        "银桦餐厅 · 银杏茶铺 · 7",
+        "银桦餐厅 · 银杏茶铺 · 8",
+        "图书馆 · 西湖书展 · 9",
+        "图书馆 · 西湖书展 · 10",
+        "博物馆 · 电波展柜 1",
+        "博物馆 · 电波展柜 2",
+        "博物馆 · 电波展柜 3",
+        "博物馆 · 电波展柜 4",
+        "博物馆 · 电波展柜 5",
+        "博物馆 · 电波展柜 6"
+      ],
+      "cameras": [
+        "西湖天鹅浮舍 · raft",
+        "黑天鹅与雏鸟 · swans",
+        "白羽掠波 · fledglings",
+        "银杏树下停车处 · ebikes",
+        "木屋书桌 · bookhut",
+        "林间野餐 · picnic",
+        "品学楼 · 波形实验课 · wavebench",
+        "立人楼 · 校园模型工作室 · modeldesk",
+        "学知苑 · 兴趣寝室 · roomtone",
+        "银桦餐厅 · 银杏茶铺 · teashop",
+        "图书馆 · 西湖书展 · folio",
+        "电子科技博物馆 · museum",
+        "无线电小展厅 · radios",
+        "西湖展廊 · lakegallery",
+        "银杏大道 · 扇叶近景 · leafcarpet"
+      ],
+      "animation": {
+        "SwanLake_SM_SwanLacquer": 2,
+        "SwanLake_SM_SwanShale": 2,
+        "SwanLake_SM_SwanWheat": 3,
+        "SwanLake_SM_SwanPearl": 1,
+        "SwanLake_SM_SwanWake": 3
+      }
+    },
+    "Dusk": {
+      "woodland": {},
+      "removed": [],
+      "new": 62,
+      "lights": [
+        "林间书屋 · 台灯 01",
+        "林间书屋 · 山水画暖光 01",
+        "林间书屋 · 台灯 02",
+        "林间书屋 · 山水画暖光 02",
+        "林间书屋 · 台灯 03",
+        "林间书屋 · 山水画暖光 03",
+        "品学楼 · 波形实验课 · 1",
+        "品学楼 · 波形实验课 · 2",
+        "立人楼 · 校园模型工作室 · 3",
+        "立人楼 · 校园模型工作室 · 4",
+        "学知苑 · 兴趣寝室 · 5",
+        "学知苑 · 兴趣寝室 · 6",
+        "银桦餐厅 · 银杏茶铺 · 7",
+        "银桦餐厅 · 银杏茶铺 · 8",
+        "图书馆 · 西湖书展 · 9",
+        "图书馆 · 西湖书展 · 10",
+        "博物馆 · 电波展柜 1",
+        "博物馆 · 电波展柜 2",
+        "博物馆 · 电波展柜 3",
+        "博物馆 · 电波展柜 4",
+        "博物馆 · 电波展柜 5",
+        "博物馆 · 电波展柜 6"
+      ],
+      "cameras": [
+        "西湖天鹅浮舍 · raft",
+        "黑天鹅与雏鸟 · swans",
+        "白羽掠波 · fledglings",
+        "银杏树下停车处 · ebikes",
+        "木屋书桌 · bookhut",
+        "林间野餐 · picnic",
+        "品学楼 · 波形实验课 · wavebench",
+        "立人楼 · 校园模型工作室 · modeldesk",
+        "学知苑 · 兴趣寝室 · roomtone",
+        "银桦餐厅 · 银杏茶铺 · teashop",
+        "图书馆 · 西湖书展 · folio",
+        "电子科技博物馆 · museum",
+        "无线电小展厅 · radios",
+        "西湖展廊 · lakegallery",
+        "银杏大道 · 扇叶近景 · leafcarpet"
+      ],
+      "animation": {
+        "SwanLake_SM_SwanLacquer": 2,
+        "SwanLake_SM_SwanShale": 2,
+        "SwanLake_SM_SwanWheat": 3,
+        "SwanLake_SM_SwanPearl": 1,
+        "SwanLake_SM_SwanWake": 3
+      }
+    },
+    "Night": {
+      "woodland": {},
+      "removed": [],
+      "new": 62,
+      "lights": [
+        "浮舍 · 檐下补光",
+        "西湖 · 竹筏边缘柔光",
+        "西湖 · 天鹅月色",
+        "西湖 · 湖面冷光",
+        "林间书屋 · 台灯 01",
+        "林间书屋 · 山水画暖光 01",
+        "林间书屋 · 台灯 02",
+        "林间书屋 · 山水画暖光 02",
+        "林间书屋 · 台灯 03",
+        "林间书屋 · 山水画暖光 03",
+        "银杏大道 · 车架路灯",
+        "银杏大道 · 野餐毯暖光",
+        "品学楼 · 波形实验课 · 1",
+        "品学楼 · 波形实验课 · 2",
+        "立人楼 · 校园模型工作室 · 3",
+        "立人楼 · 校园模型工作室 · 4",
+        "学知苑 · 兴趣寝室 · 5",
+        "学知苑 · 兴趣寝室 · 6",
+        "银桦餐厅 · 银杏茶铺 · 7",
+        "银桦餐厅 · 银杏茶铺 · 8",
+        "图书馆 · 西湖书展 · 9",
+        "图书馆 · 西湖书展 · 10",
+        "博物馆 · 馆前照明 1",
+        "博物馆 · 馆前照明 2",
+        "博物馆 · 馆前照明 3",
+        "博物馆 · 电波展柜 1",
+        "博物馆 · 电波展柜 2",
+        "博物馆 · 电波展柜 3",
+        "博物馆 · 电波展柜 4",
+        "博物馆 · 电波展柜 5",
+        "博物馆 · 电波展柜 6",
+        "博物馆 · 西廊 1",
+        "博物馆 · 西廊 2",
+        "博物馆 · 西廊 3",
+        "展廊 · 上层泛光",
+        "展廊 · 北沿冷光",
+        "展廊 · 南沿冷光",
+        "展馆 · 檐上暖光"
+      ],
+      "cameras": [
+        "西湖天鹅浮舍 · raft",
+        "黑天鹅与雏鸟 · swans",
+        "白羽掠波 · fledglings",
+        "银杏树下停车处 · ebikes",
+        "木屋书桌 · bookhut",
+        "林间野餐 · picnic",
+        "品学楼 · 波形实验课 · wavebench",
+        "立人楼 · 校园模型工作室 · modeldesk",
+        "学知苑 · 兴趣寝室 · roomtone",
+        "银桦餐厅 · 银杏茶铺 · teashop",
+        "图书馆 · 西湖书展 · folio",
+        "电子科技博物馆 · museum",
+        "无线电小展厅 · radios",
+        "西湖展廊 · lakegallery",
+        "银杏大道 · 扇叶近景 · leafcarpet"
+      ],
+      "animation": {
+        "SwanLake_SM_SwanLacquer": 2,
+        "SwanLake_SM_SwanShale": 2,
+        "SwanLake_SM_SwanWheat": 3,
+        "SwanLake_SM_SwanPearl": 1,
+        "SwanLake_SM_SwanWake": 3
+      }
+    }
+  },
+  "retired": [
+    "Shells_SM_B_806848401",
+    "Shells_SM_B_806848402",
+    "Site_SM_Roads_LeafLitter"
+  ]
+}

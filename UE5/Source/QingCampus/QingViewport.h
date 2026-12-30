@@ -19,6 +19,8 @@ struct FQingPlace
     FRotator Angle=FRotator::ZeroRotator;
     float Fov=90.f;
     bool bQuiet=false;
+    bool bNew=false;
+    bool bWater=false;
 };
 
 struct FQingHit
@@ -36,7 +38,8 @@ namespace QingCmd
     constexpr int32 Resume=1, Guide=2, Controls=3, Prefs=4, Exit=5, Back=6, Quit=7, Leave=8, HideHints=9, Jump=10;
     constexpr int32 ShiftLeft=11, ShiftRight=12, Prev=13, Next=14, Reset=15, Detail=16;
     constexpr int32 Scene=20, Mode=30, Pace=40, Quality=50, Look=60, People=70, Hint=80, Reverse=90;
-    constexpr int32 Light=100, Place=110, Pin=200;
+    constexpr int32 Light=100, Filter=120, Star=130, ZoomIn=131, ZoomOut=132, Recenter=133, Names=134;
+    constexpr int32 ClosePin=135, Here=136, Chosen=137, Place=200, Spot=500, Pin=1000;
 }
 
 UCLASS(Transient)
@@ -57,6 +60,11 @@ private:
     TObjectPtr<UTexture2D> Plan;
     UPROPERTY(Transient)
     TObjectPtr<UTexture2D> Card;
+    UPROPERTY(Transient)
+    TMap<int32,TObjectPtr<UTexture2D>> TileMap;
+    TArray<int32> TileKeys;
+    bool bShowNames=true;
+    void UpdatePlanTiles();
     TSharedPtr<FCompositeFont> Face;
     TSharedPtr<FCompositeFont> Latin;
     TWeakObjectPtr<APawn> BoundPawn;
@@ -103,6 +111,44 @@ private:
     TSet<FKey> Held;
     int32 TrialFrame=0;
     TMultiMap<int32,FString> Trials;
+    static constexpr int32 RowsPerPage=6;
+    static constexpr int32 FilterCount=6;
+    static constexpr int32 PlanGridSize=16;
+    static constexpr int32 DetailZoom=3; // 8x and above use the full-resolution tiles.
+    TArray<int32> Results;
+    TSet<FString> Stars;
+    TArray<TArray<int32>> Clusters;
+    int32 Category=0;
+    int32 ExpandedPin=INDEX_NONE;
+    int32 Zoom=0;
+    FVector2D MapCenter=FVector2D(.5,.5);
+    FVector2D DragStart=FVector2D::ZeroVector;
+    FVector2D DragOrigin=FVector2D::ZeroVector;
+    bool bMapHeld=false;
+    bool bDragged=false;
+    bool bPhoto=false;
+    bool bGrid=true;
+    bool bPhotoShot=false;
+    float PhotoFov=74.f;
+    float PreviousFov=90.f;
+    FString CapturePath;
+    FQingPlace LastView;
+    bool bLastFlight=false;
+    bool bHasLast=false;
+    void BuildResults(int32 Filter,bool Keep=true);
+    void ToggleStar();
+    bool InPlan(FVector2D Pt) const;
+    FVector2D ToPlan(const FVector& WorldPt) const;
+    FVector2D Chart(const FVector& WorldPt) const;
+    void SetCenter(FVector2D Point);
+    void ZoomChart(int32 By,FVector2D Around);
+    void MapMotion(FVector2D Current);
+    void FocusMap();
+    void SetPhoto(bool Enabled);
+    void ZoomPhoto(float By);
+    void TakePhoto();
+    void RecordView();
+    void ReturnView();
     void Trial();
     void LogState() const;
     void Setup();

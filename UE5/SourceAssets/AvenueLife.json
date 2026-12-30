@@ -1,0 +1,354 @@
+{
+  "objects": [
+    {
+      "id": "SM_AlShell",
+      "name": "银杏大道 · 电瓶车烤漆与轮罩",
+      "tri": 9220,
+      "role": "Bronze",
+      "collision": false,
+      "max_distance": 108
+    },
+    {
+      "id": "SM_AlRubber",
+      "name": "银杏大道 · 车胎与防滑脚垫",
+      "tri": 24176,
+      "role": "Plumage",
+      "collision": false,
+      "max_distance": 108
+    },
+    {
+      "id": "SM_AlCyclework",
+      "name": "银杏大道 · 铝圈铬件与车篮",
+      "tri": 38668,
+      "role": "Bronze",
+      "collision": false,
+      "max_distance": 108
+    },
+    {
+      "id": "SM_AlParking",
+      "name": "银杏大道 · 树池旁停车砖与弧架",
+      "tri": 1620,
+      "role": "Stone",
+      "collision": false,
+      "max_distance": 108
+    },
+    {
+      "id": "SM_AlLenses",
+      "name": "银杏大道 · 透镜和反光片",
+      "tri": 2036,
+      "role": "Lantern",
+      "collision": false,
+      "max_distance": 108,
+      "shadow": false
+    },
+    {
+      "id": "SM_AlCabinet",
+      "name": "三角木屋 · 墙架与槛梁",
+      "tri": 1416,
+      "role": "Cedar",
+      "collision": false,
+      "max_distance": 108
+    },
+    {
+      "id": "SM_AlAlmanac",
+      "name": "三角木屋 · 藏书与山水画",
+      "tri": 21920,
+      "role": "Plumage",
+      "collision": false,
+      "max_distance": 108
+    },
+    {
+      "id": "SM_AlTablelights",
+      "name": "三角木屋 · 檐缝与书灯",
+      "tri": 360,
+      "role": "Lantern",
+      "collision": false,
+      "max_distance": 108,
+      "shadow": false
+    },
+    {
+      "id": "SM_AlReading",
+      "name": "三角木屋 · 黄铜书挡与支座",
+      "tri": 4252,
+      "role": "Bronze",
+      "collision": false,
+      "max_distance": 108
+    },
+    {
+      "id": "SM_AlStepstone",
+      "name": "三角木屋 · 踏石底座",
+      "tri": 360,
+      "role": "Stone",
+      "collision": false,
+      "max_distance": 108
+    },
+    {
+      "id": "SM_AlWicker",
+      "name": "树影草坪 · 竹提篮与靠凳",
+      "tri": 5512,
+      "role": "Cedar",
+      "collision": false,
+      "max_distance": 108
+    },
+    {
+      "id": "SM_AlPicnic",
+      "name": "树影草坪 · 格纹毯和茶点",
+      "tri": 8902,
+      "role": "Plumage",
+      "collision": false,
+      "max_distance": 108
+    },
+    {
+      "id": "SM_AlFern",
+      "name": "树影草坪 · 草花与叶簇",
+      "tri": 2276,
+      "role": "Herbarium",
+      "collision": false,
+      "max_distance": 69
+    }
+  ],
+  "cameras": [
+    {
+      "key": "ebikes",
+      "title": "银杏树下停车处",
+      "eye": [
+        -126.93183135986328,
+        -412.28265380859375,
+        1.2990000247955322
+      ],
+      "look": [
+        -126.02888488769531,
+        -407.929931640625,
+        0.8930000066757202
+      ],
+      "fov": 57.0
+    },
+    {
+      "key": "bookhut",
+      "title": "木屋书桌",
+      "eye": [
+        -103.08161163330078,
+        -390.56201171875,
+        2.1110000610351562
+      ],
+      "look": [
+        -100.86161804199219,
+        -391.44598388671875,
+        1.3569999933242798
+      ],
+      "fov": 91.0
+    },
+    {
+      "key": "picnic",
+      "title": "林间野餐",
+      "eye": [
+        -100.21076202392578,
+        -382.07647705078125,
+        1.1039999723434448
+      ],
+      "look": [
+        -99.57823181152344,
+        -385.0196228027344,
+        0.2529999911785126
+      ],
+      "fov": 65.0
+    }
+  ],
+  "lights": [
+    {
+      "name": "林间书屋 · 台灯 01",
+      "point": [
+        -113.866455078125,
+        -406.7359924316406,
+        1.503999948501587
+      ],
+      "power": 0.48,
+      "radius": 1.46,
+      "rgb": [
+        1.0,
+        0.872,
+        0.639
+      ],
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 7.0,
+      "max_draw_distance_cm": 2210.0
+    },
+    {
+      "name": "林间书屋 · 山水画暖光 01",
+      "point": [
+        -112.29235076904297,
+        -407.5528259277344,
+        2.3340001106262207
+      ],
+      "power": 3.4,
+      "radius": 3.29,
+      "rgb": [
+        1.0,
+        0.814,
+        0.621
+      ],
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 23.0,
+      "max_draw_distance_cm": 2380.0
+    },
+    {
+      "name": "林间书屋 · 台灯 02",
+      "point": [
+        -108.07521057128906,
+        -398.89227294921875,
+        1.503999948501587
+      ],
+      "power": 0.48,
+      "radius": 1.46,
+      "rgb": [
+        1.0,
+        0.872,
+        0.639
+      ],
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 7.0,
+      "max_draw_distance_cm": 2210.0
+    },
+    {
+      "name": "林间书屋 · 山水画暖光 02",
+      "point": [
+        -106.50110626220703,
+        -399.7091064453125,
+        2.3340001106262207
+      ],
+      "power": 3.4,
+      "radius": 3.29,
+      "rgb": [
+        1.0,
+        0.814,
+        0.621
+      ],
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 23.0,
+      "max_draw_distance_cm": 2380.0
+    },
+    {
+      "name": "林间书屋 · 台灯 03",
+      "point": [
+        -102.28396606445312,
+        -391.04852294921875,
+        1.503999948501587
+      ],
+      "power": 0.48,
+      "radius": 1.46,
+      "rgb": [
+        1.0,
+        0.872,
+        0.639
+      ],
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 7.0,
+      "max_draw_distance_cm": 2210.0
+    },
+    {
+      "name": "林间书屋 · 山水画暖光 03",
+      "point": [
+        -100.7098617553711,
+        -391.8653564453125,
+        2.3340001106262207
+      ],
+      "power": 3.4,
+      "radius": 3.29,
+      "rgb": [
+        1.0,
+        0.814,
+        0.621
+      ],
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk"
+      ],
+      "source_radius_cm": 23.0,
+      "max_draw_distance_cm": 2380.0
+    },
+    {
+      "name": "银杏大道 · 车架路灯",
+      "point": [
+        -128.63,
+        -410.09,
+        3.373
+      ],
+      "power": 39.8,
+      "radius": 8.6,
+      "rgb": [
+        1.0,
+        0.822,
+        0.602
+      ],
+      "night_only": true,
+      "source_radius_cm": 63,
+      "max_draw_distance_cm": 5800,
+      "specular": 0.265
+    },
+    {
+      "name": "银杏大道 · 野餐毯暖光",
+      "point": [
+        -100.71,
+        -384.68,
+        1.97
+      ],
+      "power": 7.76,
+      "radius": 3.52,
+      "rgb": [
+        1.0,
+        0.705,
+        0.383
+      ],
+      "night_only": true,
+      "source_radius_cm": 34,
+      "max_draw_distance_cm": 4600,
+      "specular": 0.19
+    }
+  ],
+  "triangles": 120718,
+  "features": {
+    "wheels": 10,
+    "baskets": 4,
+    "scooters": 5,
+    "staples": 4,
+    "parking_pads": 2,
+    "stone_bearings": 18,
+    "reading_books": 5,
+    "shelf_books": 275,
+    "planters": 4,
+    "hut_interiors": 3,
+    "blankets": 1,
+    "fruit_baskets": 1,
+    "flasks": 3,
+    "backpacks": 2
+  },
+  "references": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "metres": true,
+  "summary": "林荫道两侧增设电瓶车与树下野餐角。为三座木屋补齐桌面、支座与吊灯结构。车位、室内布置和随身物品为创作示意。"
+}

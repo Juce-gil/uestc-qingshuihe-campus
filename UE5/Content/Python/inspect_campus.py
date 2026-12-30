@@ -27,7 +27,11 @@ def inspect():
     report['starts']=[xyz(a.get_actor_location()) for a in actors if isinstance(a,u.PlayerStart)]
     rev=ROOT/'SourceAssets'/'Campus14.json'
     live=json.loads(rev.read_text(encoding='utf8')) if TAG!='Campus' and rev.exists() else dict(sets=[],retired=[])
-    excluded=set(live['retired'])
+    update=ROOT/'SourceAssets'/'Campus15.json'
+    edition=json.loads(update.read_text(encoding='utf8')) if TAG!='Campus' and update.exists() else dict(sets=[],retired=[],views=[])
+    live['sets']+=edition['sets']
+    report['locations15']=[v['key']for v in edition['views']]
+    excluded=set(live['retired']+edition['retired'])
     report['removed_meshes']=sorted(excluded)
     rows=[r for r in MANIFEST['objects'] if r['id'] not in excluded]
     desc={r['file'].split('.')[0]+'_'+r['id']:r for r in rows}
@@ -220,6 +224,20 @@ def inspect():
             report['leaf_animation']=cfg
             if not (cfg['asset']=='LS_Leaves_'+TAG and cfg['tracks']==moving==simple==len(drifts)==n and cfg['frames']==288 and cfg['fps']==24 and cfg['autoplay'] and cfg['loop']==-1 and cfg['camera_cuts_disabled']):
                 report['failures'].append('Unexpected leaf animation settings')
+        pulse=[a for a in actors if isinstance(a,u.LevelSequenceActor) and a.get_actor_label()=='西湖 · 天鹅嬉水']
+        if len(pulse)!=1:
+            report['failures'].append('Missing or duplicated swans actor')
+        else:
+            a=pulse[0]
+            seq=a.get_sequence()
+            playback=a.get_editor_property('playback_settings')
+            settings={'asset':seq.get_name() if seq else None,'tracks':len(seq.get_bindings()) if seq else 0,
+                      'autoplay':playback.get_editor_property('auto_play'),
+                      'loop':playback.get_editor_property('loop_count').get_editor_property('value'),
+                      'camera_cuts_disabled':playback.get_editor_property('disable_camera_cuts')}
+            report['swans']=settings
+            if not (settings['asset']=='LS_WestLake_'+TAG and settings['tracks']==11 and settings['autoplay'] and settings['loop']==-1 and settings['camera_cuts_disabled']):
+                report['failures'].append('Waterfowl playback settings changed')
         pulse=[a for a in actors if isinstance(a,u.LevelSequenceActor) and a.get_actor_label()=='西湖 · 喷泉律动']
         if len(pulse)!=1:
             report['failures'].append('Missing or duplicated fountain actor')

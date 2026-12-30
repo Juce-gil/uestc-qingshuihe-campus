@@ -27,6 +27,18 @@ void UQingViewport::Setup()
     const FString Root=FPaths::ProjectContentDir()/TEXT("CampusData");
     TArray<FString> Lines;
     FFileHelper::LoadFileToStringArray(Lines,*(Root/TEXT("places.tsv")));
+    TArray<FString> Keywords;
+    FFileHelper::LoadFileToStringArray(Keywords,*(Root/TEXT("themes.tsv")));
+    TSet<FString> NewList,WaterList;
+    for(const FString& Entry:Keywords)
+    {
+        FString Code,Kind;
+        if(Entry.Split(TEXT("\t"),&Code,&Kind))
+        {
+            if(Kind.Contains(TEXT("new")))NewList.Add(Code);
+            if(Kind.Contains(TEXT("water")))WaterList.Add(Code);
+        }
+    }
     for(const auto& Row:Lines)
     {
         TArray<FString> Col;
@@ -37,8 +49,16 @@ void UQingViewport::Setup()
         V.Angle=FRotator(FCString::Atod(*Col[7]),FCString::Atod(*Col[8]),0);
         V.Fov=FMath::Clamp(FCString::Atof(*Col[9]),30.f,110.f);
         V.bQuiet=Col[10]==TEXT("1");
+        V.bNew=NewList.Contains(V.Code);
+        V.bWater=WaterList.Contains(V.Code);
     }
     if(!Places.Num()) UE_LOG(LogTemp,Warning,TEXT("[Qing] No navigation data in %s"),*Root);
+    if(bSaving)
+    {
+        TArray<FString> SavedStars;
+        FFileHelper::LoadFileToStringArray(SavedStars,*(FPaths::ProjectSavedDir()/TEXT("Qingshuihe/Favorites.txt")));
+        for(const auto& Code:SavedStars)if(PlaceIndex(Code)>=0)Stars.Add(Code);
+    }
     FString Settings;
     if(bSaving && FFileHelper::LoadFileToString(Settings,*SavePath()))
     {
@@ -130,7 +150,16 @@ void UQingViewport::Tick(float DeltaTime)
     if(BoundPawn.Get()!=PC->GetPawn())BindPawn(PC->GetPawn());
     if(bWaiting)return;
     CheckCrowd();
+    if(bPhotoShot && !FScreenshotRequest::IsScreenshotRequested())
+    {
+        bPhotoShot=false;
+        const bool Saved=IFileManager::Get().FileSize(*CapturePath)>0;
+        Announce(Saved?TEXT("照片已保存"):TEXT("照片保存失败"));
+        UE_LOG(LogTemp,Display,TEXT("[Guide15] photo saved=%d"),int32(Saved));
+    }
     if(!bSaving)Trial();
+    if(bMapHeld)MapMotion(Pointer());
+    UpdatePlanTiles();
     if(Page==EQingPage::Live)
     {
         const float Step=FMath::Min(DeltaTime,.1f);
@@ -158,7 +187,7 @@ void UQingViewport::Tick(float DeltaTime)
         }
         const FVector2D Cur=Pointer();
         Hover=Hit(Cur);
-        if(!Cur.Equals(LastPointer,.5) && Hover>=0)Focus=Hover;
+        if(!bMapHeld && !Cur.Equals(LastPointer,.5) && Hover>=0)Focus=Hover;
         LastPointer=Cur;
     }
 }
@@ -177,7 +206,7 @@ void UQingViewport::Position()
     }
     Nearest=D<9800.*9800. && Which>=0?Places[Which].Title:TEXT("清水河校区");
     if(Where.Z>11200)Nearest=TEXT("校园上空");
-    if(Page==EQingPage::Live && Which>=0){Index=Which;Offset=Index/7*7;}
+    if(Page==EQingPage::Live && Which>=0){Index=Which;}
 }
 
 void UQingViewport::Announce(const FString& Message)
@@ -253,6 +282,8 @@ void UQingViewport::Travel(int32 When,bool Flight,int32 Destination)
     if(bWaiting || !BoundPawn.IsValid())return;
     When=FMath::Clamp(When,0,2);
     const bool HasTarget=Places.IsValidIndex(Destination);
+    if(HasTarget)RecordView();
+    SetPhoto(false);
     if(HasTarget && Places[Destination].bQuiet)Flight=false;
     if(When==Tone && Flight==bFlight)
     {
@@ -285,8 +316,10 @@ void UQingViewport::PageTo(EQingPage Target)
     if(!GetWorld()||Page==Target)return;
     APlayerController* PC=GetWorld()->GetFirstPlayerController();
     if(!PC)return;
+    bMapHeld=false;bDragged=false;
     if(Page==EQingPage::Live)
     {
+        SetPhoto(false);
         Position();
         bPreviouslyPaused=UGameplayStatics::IsGamePaused(GetWorld());
         if(!bPreviouslyPaused)UGameplayStatics::SetGamePaused(GetWorld(),true);
@@ -310,6 +343,10 @@ void UQingViewport::PageTo(EQingPage Target)
     Focus=Page==EQingPage::Guide?QingCmd::Place+Index:
         Page==EQingPage::Prefs?QingCmd::Pace+Pace:Page==EQingPage::Keys?QingCmd::Back:
         Page==EQingPage::Exit?QingCmd::Leave:QingCmd::Resume;
+    if(Page==EQingPage::Guide)
+    {
+        Zoom=0;SetCenter(FVector2D(.5,.5));BuildResults(0);
+    }
     Hover=INDEX_NONE;Hits.Reset();Order.Reset();
     UE_LOG(LogTemp,Display,TEXT("[Qing] Page=%d paused=%d cursor=%d"),int32(Page),UGameplayStatics::IsGamePaused(GetWorld()),int32(PC->bShowMouseCursor));
 }

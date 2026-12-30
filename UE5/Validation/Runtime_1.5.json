@@ -1,0 +1,109 @@
+{
+  "version": "1.5.0",
+  "engine": "UE 5.5.4",
+  "configuration": "Windows x64 Development / Direct3D 11",
+  "windows_archive_sha256": "8260d4f91215b7b8e967802b17ea642bb9dafe75808100d0bf18264da4bb72e8",
+  "gallery_archive_sha256": "cf66d923d1c075635a098e1a72e0bd8cc2d9156a2872d4e04c39671a4c2f3d97",
+  "game_binary_sha256": "42f1a5e15160e789b593d1acff0d653b12c9926b50581e9a7fab3b8aaa7dda9d",
+  "editor_module_sha256": "c360c00aacada1a8b0a6dea24736a4c13ce7a3c94fee9b1f58e128e4bd5439e5",
+  "launcher": {
+    "landmarks": 82,
+    "profiles": 36,
+    "preview_screens": 33,
+    "extracted_launcher_verified": true
+  },
+  "map": {
+    "zoom_steps": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "runs": 5,
+    "tiles": 256,
+    "edges": 90,
+    "flat_samples": 181609,
+    "position_pairs": 30
+  },
+  "menu_pages": [
+    "live",
+    "pause",
+    "guide",
+    "help",
+    "settings",
+    "confirm exit"
+  ],
+  "categories": {
+    "all": 82,
+    "new": 15,
+    "indoor": 26,
+    "water": 21,
+    "nearby": 82,
+    "empty favorites": 0
+  },
+  "controls": [
+    "overlapping pin list",
+    "select third entry",
+    "favorite and remove",
+    "photo zoom, grid and save",
+    "return to prior position",
+    "preserve position between all three times",
+    "confirmed exit"
+  ],
+  "navigation": {
+    "Day": {
+      "cards": 82,
+      "extracted_destinations": 82,
+      "max_position_error_cm": 0,
+      "flight": true
+    },
+    "Dusk": {
+      "cards": 82,
+      "extracted_destinations": 82,
+      "max_position_error_cm": 0,
+      "flight": true
+    },
+    "Night": {
+      "cards": 82,
+      "extracted_destinations": 82,
+      "max_position_error_cm": 0,
+      "flight": true
+    }
+  },
+  "MapTest15": {
+    "screen_sizes": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        340,
+        715
+      ]
+    ],
+    "errors": []
+  },
+  "Offline15": {
+    "screen_sizes": [
+      [
+        1366,
+        870
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "errors": []
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "checks": [
+    {
+      "width": 1440,
+      "height": 900,
+      "all": 82,
+      "fresh": 15,
+      "stars": true,
+      "cluster": true,
+      "link": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "all": 82,
+      "fresh": 15,
+      "stars": true,
+      "cluster": true,
+      "link": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "all": 82,
+      "fresh": 15,
+      "stars": true,
+      "cluster": true,
+      "link": true
+    },
+    {
+      "width": 340,
+      "height": 715,
+      "all": 82,
+      "fresh": 15,
+      "stars": true,
+      "cluster": true,
+      "link": true
+    }
+  ],
+  "verifiedPictures": 246,
+  "errors": []
+}

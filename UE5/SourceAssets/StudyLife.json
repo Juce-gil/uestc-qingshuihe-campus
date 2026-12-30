@@ -1,0 +1,473 @@
+{
+  "objects": [
+    {
+      "id": "SM_S15_PIN_Pavilion",
+      "name": "品学楼 · 波形实验课与桌椅",
+      "tri": 12396,
+      "role": "Atrium",
+      "collision": false,
+      "max_distance": 100
+    },
+    {
+      "id": "SM_S15_PIN_Graphic",
+      "name": "品学楼 · 波形实验课图案",
+      "tri": 10202,
+      "role": "Print",
+      "collision": false,
+      "max_distance": 100,
+      "shadow": false
+    },
+    {
+      "id": "SM_S15_PIN_Lamps",
+      "name": "品学楼 · 波形实验课灯带",
+      "tri": 1032,
+      "role": "Lantern",
+      "collision": false,
+      "max_distance": 100,
+      "shadow": false
+    },
+    {
+      "id": "SM_S15_LIR_Pavilion",
+      "name": "立人楼 · 校园模型工作室与桌椅",
+      "tri": 12260,
+      "role": "Atrium",
+      "collision": false,
+      "max_distance": 100
+    },
+    {
+      "id": "SM_S15_LIR_Graphic",
+      "name": "立人楼 · 校园模型工作室图案",
+      "tri": 13032,
+      "role": "Print",
+      "collision": false,
+      "max_distance": 100,
+      "shadow": false
+    },
+    {
+      "id": "SM_S15_LIR_Lamps",
+      "name": "立人楼 · 校园模型工作室灯带",
+      "tri": 390,
+      "role": "Lantern",
+      "collision": false,
+      "max_distance": 100,
+      "shadow": false
+    },
+    {
+      "id": "SM_S15_DOR_Pavilion",
+      "name": "学知苑 · 兴趣寝室与桌椅",
+      "tri": 19070,
+      "role": "Atrium",
+      "collision": false,
+      "max_distance": 100
+    },
+    {
+      "id": "SM_S15_DOR_Graphic",
+      "name": "学知苑 · 兴趣寝室图案",
+      "tri": 4469,
+      "role": "Print",
+      "collision": false,
+      "max_distance": 100,
+      "shadow": false
+    },
+    {
+      "id": "SM_S15_DOR_Lamps",
+      "name": "学知苑 · 兴趣寝室灯带",
+      "tri": 268,
+      "role": "Lantern",
+      "collision": false,
+      "max_distance": 100,
+      "shadow": false
+    },
+    {
+      "id": "SM_S15_DIN_Pavilion",
+      "name": "银桦餐厅 · 银杏茶铺与桌椅",
+      "tri": 14936,
+      "role": "Atrium",
+      "collision": false,
+      "max_distance": 100
+    },
+    {
+      "id": "SM_S15_DIN_Graphic",
+      "name": "银桦餐厅 · 银杏茶铺图案",
+      "tri": 7134,
+      "role": "Print",
+      "collision": false,
+      "max_distance": 100,
+      "shadow": false
+    },
+    {
+      "id": "SM_S15_DIN_Lamps",
+      "name": "银桦餐厅 · 银杏茶铺灯带",
+      "tri": 3146,
+      "role": "Lantern",
+      "collision": false,
+      "max_distance": 100,
+      "shadow": false
+    },
+    {
+      "id": "SM_S15_LIB_Pavilion",
+      "name": "图书馆 · 西湖书展与桌椅",
+      "tri": 10198,
+      "role": "Atrium",
+      "collision": false,
+      "max_distance": 100
+    },
+    {
+      "id": "SM_S15_LIB_Graphic",
+      "name": "图书馆 · 西湖书展图案",
+      "tri": 26692,
+      "role": "Print",
+      "collision": false,
+      "max_distance": 100,
+      "shadow": false
+    },
+    {
+      "id": "SM_S15_LIB_Lamps",
+      "name": "图书馆 · 西湖书展灯带",
+      "tri": 4704,
+      "role": "Lantern",
+      "collision": false,
+      "max_distance": 100,
+      "shadow": false
+    }
+  ],
+  "cameras": [
+    {
+      "key": "wavebench",
+      "title": "品学楼 · 波形实验课",
+      "eye": [
+        288.975830078125,
+        56.79422378540039,
+        5.587000370025635
+      ],
+      "look": [
+        289.6495666503906,
+        52.88780975341797,
+        5.841000080108643
+      ],
+      "fov": 85
+    },
+    {
+      "key": "modeldesk",
+      "title": "立人楼 · 校园模型工作室",
+      "eye": [
+        132.44541931152344,
+        -182.43515014648438,
+        5.725000381469727
+      ],
+      "look": [
+        132.3334197998047,
+        -184.6500244140625,
+        5.52400016784668
+      ],
+      "fov": 62
+    },
+    {
+      "key": "roomtone",
+      "title": "学知苑 · 兴趣寝室",
+      "eye": [
+        187.95797729492188,
+        529.0558471679688,
+        4.909999847412109
+      ],
+      "look": [
+        185.89852905273438,
+        531.58349609375,
+        4.909999847412109
+      ],
+      "fov": 83
+    },
+    {
+      "key": "teashop",
+      "title": "银桦餐厅 · 银杏茶铺",
+      "eye": [
+        47.97948455810547,
+        476.493408203125,
+        7.0370001792907715
+      ],
+      "look": [
+        49.158119201660156,
+        479.5511169433594,
+        7.067000389099121
+      ],
+      "fov": 110
+    },
+    {
+      "key": "folio",
+      "title": "图书馆 · 西湖书展",
+      "eye": [
+        -208.08837890625,
+        -37.044342041015625,
+        9.13599967956543
+      ],
+      "look": [
+        -213.43936157226562,
+        -35.080322265625,
+        9.42300033569336
+      ],
+      "fov": 82
+    }
+  ],
+  "lights": [
+    {
+      "name": "品学楼 · 波形实验课 · 1",
+      "point": [
+        288.62255859375,
+        53.568416595458984,
+        7.391000270843506
+      ],
+      "rgb": [
+        1.0,
+        0.789,
+        0.56
+      ],
+      "power": 19,
+      "radius": 4.71,
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk",
+        "Night"
+      ],
+      "specular": 0.28,
+      "source_radius_cm": 26,
+      "max_draw_distance_cm": 5400.0
+    },
+    {
+      "name": "品学楼 · 波形实验课 · 2",
+      "point": [
+        290.72906494140625,
+        56.13849639892578,
+        7.229000091552734
+      ],
+      "rgb": [
+        0.79,
+        0.92,
+        1.0
+      ],
+      "power": 15,
+      "radius": 4.054,
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk",
+        "Night"
+      ],
+      "specular": 0.28,
+      "source_radius_cm": 26,
+      "max_draw_distance_cm": 5400.0
+    },
+    {
+      "name": "立人楼 · 校园模型工作室 · 3",
+      "point": [
+        129.361083984375,
+        -184.76034545898438,
+        7.391000270843506
+      ],
+      "rgb": [
+        1.0,
+        0.789,
+        0.56
+      ],
+      "power": 19,
+      "radius": 4.71,
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk",
+        "Night"
+      ],
+      "specular": 0.28,
+      "source_radius_cm": 26,
+      "max_draw_distance_cm": 5400.0
+    },
+    {
+      "name": "立人楼 · 校园模型工作室 · 4",
+      "point": [
+        132.6694793701172,
+        -184.44818115234375,
+        7.229000091552734
+      ],
+      "rgb": [
+        1.0,
+        0.844,
+        0.614
+      ],
+      "power": 15,
+      "radius": 4.054,
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk",
+        "Night"
+      ],
+      "specular": 0.28,
+      "source_radius_cm": 26,
+      "max_draw_distance_cm": 5400.0
+    },
+    {
+      "name": "学知苑 · 兴趣寝室 · 5",
+      "point": [
+        186.20970153808594,
+        532.3850708007812,
+        6.02400016784668
+      ],
+      "rgb": [
+        1.0,
+        0.86,
+        0.721
+      ],
+      "power": 12.1,
+      "radius": 3.68,
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk",
+        "Night"
+      ],
+      "specular": 0.28,
+      "source_radius_cm": 26,
+      "max_draw_distance_cm": 5400.0
+    },
+    {
+      "name": "学知苑 · 兴趣寝室 · 6",
+      "point": [
+        187.1192626953125,
+        530.3303833007812,
+        4.940999984741211
+      ],
+      "rgb": [
+        0.821,
+        0.953,
+        1.0
+      ],
+      "power": 6.3,
+      "radius": 2.86,
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk",
+        "Night"
+      ],
+      "specular": 0.28,
+      "source_radius_cm": 26,
+      "max_draw_distance_cm": 5400.0
+    },
+    {
+      "name": "银桦餐厅 · 银杏茶铺 · 7",
+      "point": [
+        46.936466217041016,
+        479.2564392089844,
+        8.918000221252441
+      ],
+      "rgb": [
+        1.0,
+        0.819,
+        0.545
+      ],
+      "power": 32,
+      "radius": 5.086,
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk",
+        "Night"
+      ],
+      "specular": 0.28,
+      "source_radius_cm": 26,
+      "max_draw_distance_cm": 5400.0
+    },
+    {
+      "name": "银桦餐厅 · 银杏茶铺 · 8",
+      "point": [
+        50.60720443725586,
+        477.8415222167969,
+        8.918000221252441
+      ],
+      "rgb": [
+        1.0,
+        0.819,
+        0.545
+      ],
+      "power": 32,
+      "radius": 5.086,
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk",
+        "Night"
+      ],
+      "specular": 0.28,
+      "source_radius_cm": 26,
+      "max_draw_distance_cm": 5400.0
+    },
+    {
+      "name": "图书馆 · 西湖书展 · 9",
+      "point": [
+        -212.11724853515625,
+        -35.9715461730957,
+        11.176000595092773
+      ],
+      "rgb": [
+        1.0,
+        0.855,
+        0.597
+      ],
+      "power": 21.4,
+      "radius": 4.779,
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk",
+        "Night"
+      ],
+      "specular": 0.28,
+      "source_radius_cm": 26,
+      "max_draw_distance_cm": 5400.0
+    },
+    {
+      "name": "图书馆 · 西湖书展 · 10",
+      "point": [
+        -209.2024688720703,
+        -33.490055084228516,
+        11.241000175476074
+      ],
+      "rgb": [
+        0.81,
+        0.884,
+        1.0
+      ],
+      "power": 16.3,
+      "radius": 4.094,
+      "night_only": false,
+      "tones": [
+        "Day",
+        "Dusk",
+        "Night"
+      ],
+      "specular": 0.28,
+      "source_radius_cm": 26,
+      "max_draw_distance_cm": 5400.0
+    }
+  ],
+  "triangles": 139929,
+  "details": {
+    "plant_pots": 20,
+    "seat_pairs": 24,
+    "lettering": 61,
+    "oscilloscopes": 6,
+    "notebooks": 5,
+    "maquettes": 3,
+    "model_kits": 7,
+    "satchels": 4,
+    "displays": 4,
+    "headsets": 4,
+    "cups": 6,
+    "art_books": 102,
+    "open_books": 4,
+    "featured_entrances": 5
+  },
+  "illustrative": true,
+  "metres": true,
+  "description": "以校园学习、设计和休息为主题的二楼创作样板空间。桌上钟楼与 A 字木屋轮廓参考用户所给实景照片 9、12、3。房间的使用、装饰、课程、商品均为创作示意。"
+}

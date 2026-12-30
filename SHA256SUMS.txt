@@ -1,3 +1,3 @@
-9780a4251e48b9e405145a47d9b50f94af6ac3d066e0472d6bad0f0dab17932a  Qingshuihe-Campus-Win64-1.4.0.zip
-e104acbf5da1be8fc7529715d096fa2c1027a4ba7c0eb6084b6da2b0c458c6f7  Qingshuihe-Campus-Creator-1.4.0.zip
-6207c3b92fcd6974cc2564870694f3adaf769e93e7e8c58afc381b39aad01ef1  Qingshuihe-Campus-Gallery-1.4.0.zip
+8260d4f91215b7b8e967802b17ea642bb9dafe75808100d0bf18264da4bb72e8  Qingshuihe-Campus-Win64-1.5.0.zip
+161311970f1c584627d9b6658e40b8026708b6de7b1fd0c2c3b31cced8bacf31  Qingshuihe-Campus-Creator-1.5.0.zip
+cf66d923d1c075635a098e1a72e0bd8cc2d9156a2872d4e04c39671a4c2f3d97  Qingshuihe-Campus-Gallery-1.5.0.zip

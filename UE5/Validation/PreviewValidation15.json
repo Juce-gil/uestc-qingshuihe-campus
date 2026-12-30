@@ -1,0 +1,1084 @@
+{
+ "count": 246,
+ "unique": 246,
+ "resolution": [
+  1600,
+  900
+ ],
+ "order": [
+  "avenue",
+  "clock",
+  "main",
+  "time_square",
+  "motto",
+  "waterlight",
+  "central",
+  "cabins",
+  "atrium",
+  "commons",
+  "workshop",
+  "seminar",
+  "dormitory",
+  "canteen",
+  "LIB",
+  "PIN",
+  "LIR",
+  "DOR",
+  "DIN",
+  "raft",
+  "swans",
+  "fledglings",
+  "ebikes",
+  "bookhut",
+  "picnic",
+  "wavebench",
+  "modeldesk",
+  "roomtone",
+  "teashop",
+  "folio",
+  "museum",
+  "radios",
+  "lakegallery",
+  "leafcarpet",
+  "sports",
+  "arena",
+  "stand",
+  "training",
+  "westwalk",
+  "westrail",
+  "westisland",
+  "canal",
+  "ginkgobridge",
+  "parterre",
+  "flagcourt",
+  "dialdetail",
+  "plazalights",
+  "libfront",
+  "libgarden",
+  "egret",
+  "lotus",
+  "southtrack",
+  "northtrack",
+  "walkers",
+  "cycles",
+  "pathside",
+  "football",
+  "tennis",
+  "east_crown",
+  "east_dial",
+  "east_bays",
+  "east_quay",
+  "willow",
+  "boardwalk",
+  "waterbirds",
+  "promenade",
+  "steps",
+  "main_door",
+  "arcade",
+  "basin",
+  "autumnpath",
+  "bough",
+  "hut",
+  "welcome",
+  "counter",
+  "quiet",
+  "books",
+  "display",
+  "worktable",
+  "clubs",
+  "window",
+  "meal"
+ ],
+ "brightness_stdev": {
+  "Day": {
+   "avenue": [
+    94.5,
+    38.4
+   ],
+   "clock": [
+    164.5,
+    50.3
+   ],
+   "main": [
+    186.4,
+    34.0
+   ],
+   "time_square": [
+    193.1,
+    32.9
+   ],
+   "motto": [
+    163.2,
+    53.2
+   ],
+   "waterlight": [
+    157.8,
+    56.1
+   ],
+   "central": [
+    180.4,
+    27.0
+   ],
+   "cabins": [
+    130.9,
+    56.3
+   ],
+   "atrium": [
+    143.5,
+    47.8
+   ],
+   "commons": [
+    164.3,
+    38.9
+   ],
+   "workshop": [
+    160.7,
+    40.1
+   ],
+   "seminar": [
+    162.1,
+    37.9
+   ],
+   "dormitory": [
+    167.5,
+    37.1
+   ],
+   "canteen": [
+    158.1,
+    40.0
+   ],
+   "LIB": [
+    149.1,
+    32.4
+   ],
+   "PIN": [
+    167.5,
+    37.3
+   ],
+   "LIR": [
+    174.2,
+    36.5
+   ],
+   "DOR": [
+    149.2,
+    34.3
+   ],
+   "DIN": [
+    155.1,
+    39.2
+   ],
+   "raft": [
+    127.5,
+    48.7
+   ],
+   "swans": [
+    145.6,
+    56.1
+   ],
+   "fledglings": [
+    127.6,
+    63.4
+   ],
+   "ebikes": [
+    121.5,
+    52.7
+   ],
+   "bookhut": [
+    98.2,
+    55.8
+   ],
+   "picnic": [
+    121.6,
+    44.6
+   ],
+   "wavebench": [
+    131.2,
+    41.8
+   ],
+   "modeldesk": [
+    134.8,
+    39.4
+   ],
+   "roomtone": [
+    168.3,
+    37.3
+   ],
+   "teashop": [
+    152.1,
+    39.8
+   ],
+   "folio": [
+    128.7,
+    40.2
+   ],
+   "museum": [
+    146.4,
+    41.4
+   ],
+   "radios": [
+    56.8,
+    48.6
+   ],
+   "lakegallery": [
+    141.7,
+    64.0
+   ],
+   "leafcarpet": [
+    97.8,
+    34.4
+   ],
+   "sports": [
+    161.1,
+    25.4
+   ],
+   "arena": [
+    170.7,
+    42.4
+   ],
+   "stand": [
+    164.6,
+    39.2
+   ],
+   "training": [
+    169.1,
+    36.0
+   ],
+   "westwalk": [
+    144.8,
+    59.3
+   ],
+   "westrail": [
+    126.3,
+    62.4
+   ],
+   "westisland": [
+    106.6,
+    52.2
+   ],
+   "canal": [
+    120.7,
+    59.2
+   ],
+   "ginkgobridge": [
+    131.9,
+    58.7
+   ],
+   "parterre": [
+    152.4,
+    49.8
+   ],
+   "flagcourt": [
+    176.3,
+    41.5
+   ],
+   "dialdetail": [
+    172.9,
+    43.1
+   ],
+   "plazalights": [
+    195.5,
+    24.9
+   ],
+   "libfront": [
+    187.9,
+    32.9
+   ],
+   "libgarden": [
+    176.0,
+    33.9
+   ],
+   "egret": [
+    93.1,
+    38.0
+   ],
+   "lotus": [
+    99.2,
+    38.6
+   ],
+   "southtrack": [
+    159.2,
+    33.0
+   ],
+   "northtrack": [
+    164.3,
+    21.3
+   ],
+   "walkers": [
+    103.5,
+    41.5
+   ],
+   "cycles": [
+    112.2,
+    42.9
+   ],
+   "pathside": [
+    123.9,
+    53.7
+   ],
+   "football": [
+    172.9,
+    31.8
+   ],
+   "tennis": [
+    181.7,
+    38.7
+   ],
+   "east_crown": [
+    168.6,
+    54.6
+   ],
+   "east_dial": [
+    106.2,
+    47.2
+   ],
+   "east_bays": [
+    114.7,
+    46.3
+   ],
+   "east_quay": [
+    110.2,
+    50.5
+   ],
+   "willow": [
+    130.3,
+    58.0
+   ],
+   "boardwalk": [
+    144.3,
+    43.3
+   ],
+   "waterbirds": [
+    136.6,
+    56.6
+   ],
+   "promenade": [
+    150.1,
+    57.5
+   ],
+   "steps": [
+    127.7,
+    55.1
+   ],
+   "main_door": [
+    96.8,
+    38.7
+   ],
+   "arcade": [
+    145.3,
+    58.2
+   ],
+   "basin": [
+    129.0,
+    57.2
+   ],
+   "autumnpath": [
+    110.2,
+    43.1
+   ],
+   "bough": [
+    105.1,
+    51.8
+   ],
+   "hut": [
+    101.9,
+    49.9
+   ],
+   "welcome": [
+    158.4,
+    61.2
+   ],
+   "counter": [
+    151.7,
+    41.4
+   ],
+   "quiet": [
+    165.2,
+    33.3
+   ],
+   "books": [
+    151.2,
+    41.1
+   ],
+   "display": [
+    141.1,
+    42.8
+   ],
+   "worktable": [
+    158.3,
+    31.1
+   ],
+   "clubs": [
+    160.0,
+    29.7
+   ],
+   "window": [
+    157.5,
+    46.0
+   ],
+   "meal": [
+    152.9,
+    33.2
+   ]
+  },
+  "Dusk": {
+   "avenue": [
+    81.2,
+    34.8
+   ],
+   "clock": [
+    146.8,
+    51.1
+   ],
+   "main": [
+    158.8,
+    27.9
+   ],
+   "time_square": [
+    165.5,
+    33.0
+   ],
+   "motto": [
+    125.7,
+    52.4
+   ],
+   "waterlight": [
+    139.3,
+    59.1
+   ],
+   "central": [
+    153.5,
+    35.5
+   ],
+   "cabins": [
+    101.6,
+    49.0
+   ],
+   "atrium": [
+    137.4,
+    50.1
+   ],
+   "commons": [
+    156.7,
+    38.5
+   ],
+   "workshop": [
+    154.4,
+    41.0
+   ],
+   "seminar": [
+    154.9,
+    40.0
+   ],
+   "dormitory": [
+    160.6,
+    39.9
+   ],
+   "canteen": [
+    151.6,
+    38.6
+   ],
+   "LIB": [
+    142.3,
+    32.9
+   ],
+   "PIN": [
+    160.1,
+    36.7
+   ],
+   "LIR": [
+    168.8,
+    36.3
+   ],
+   "DOR": [
+    141.7,
+    34.4
+   ],
+   "DIN": [
+    145.5,
+    35.6
+   ],
+   "raft": [
+    91.8,
+    58.8
+   ],
+   "swans": [
+    129.9,
+    69.6
+   ],
+   "fledglings": [
+    112.1,
+    70.1
+   ],
+   "ebikes": [
+    85.1,
+    40.0
+   ],
+   "bookhut": [
+    89.1,
+    54.2
+   ],
+   "picnic": [
+    75.0,
+    24.4
+   ],
+   "wavebench": [
+    125.1,
+    42.1
+   ],
+   "modeldesk": [
+    127.7,
+    39.4
+   ],
+   "roomtone": [
+    163.9,
+    39.5
+   ],
+   "teashop": [
+    145.8,
+    40.9
+   ],
+   "folio": [
+    119.0,
+    41.4
+   ],
+   "museum": [
+    91.5,
+    48.6
+   ],
+   "radios": [
+    50.8,
+    47.6
+   ],
+   "lakegallery": [
+    133.9,
+    56.9
+   ],
+   "leafcarpet": [
+    70.9,
+    23.8
+   ],
+   "sports": [
+    139.1,
+    24.0
+   ],
+   "arena": [
+    144.2,
+    44.3
+   ],
+   "stand": [
+    142.5,
+    53.1
+   ],
+   "training": [
+    131.3,
+    51.0
+   ],
+   "westwalk": [
+    129.2,
+    55.7
+   ],
+   "westrail": [
+    105.4,
+    66.2
+   ],
+   "westisland": [
+    81.0,
+    46.9
+   ],
+   "canal": [
+    96.9,
+    62.0
+   ],
+   "ginkgobridge": [
+    112.9,
+    64.5
+   ],
+   "parterre": [
+    130.8,
+    47.4
+   ],
+   "flagcourt": [
+    153.4,
+    32.1
+   ],
+   "dialdetail": [
+    159.4,
+    34.3
+   ],
+   "plazalights": [
+    148.1,
+    32.3
+   ],
+   "libfront": [
+    141.7,
+    52.4
+   ],
+   "libgarden": [
+    104.3,
+    45.2
+   ],
+   "egret": [
+    54.8,
+    32.1
+   ],
+   "lotus": [
+    70.6,
+    40.6
+   ],
+   "southtrack": [
+    126.7,
+    43.6
+   ],
+   "northtrack": [
+    126.1,
+    21.8
+   ],
+   "walkers": [
+    86.1,
+    38.7
+   ],
+   "cycles": [
+    92.5,
+    46.2
+   ],
+   "pathside": [
+    90.6,
+    40.8
+   ],
+   "football": [
+    136.7,
+    49.3
+   ],
+   "tennis": [
+    153.9,
+    33.8
+   ],
+   "east_crown": [
+    168.2,
+    42.3
+   ],
+   "east_dial": [
+    162.2,
+    44.8
+   ],
+   "east_bays": [
+    147.0,
+    43.0
+   ],
+   "east_quay": [
+    98.4,
+    54.9
+   ],
+   "willow": [
+    129.2,
+    52.5
+   ],
+   "boardwalk": [
+    125.7,
+    33.0
+   ],
+   "waterbirds": [
+    117.5,
+    60.6
+   ],
+   "promenade": [
+    126.8,
+    61.9
+   ],
+   "steps": [
+    114.5,
+    45.6
+   ],
+   "main_door": [
+    86.2,
+    40.3
+   ],
+   "arcade": [
+    136.7,
+    44.9
+   ],
+   "basin": [
+    104.3,
+    38.8
+   ],
+   "autumnpath": [
+    91.3,
+    39.8
+   ],
+   "bough": [
+    93.3,
+    45.6
+   ],
+   "hut": [
+    79.8,
+    38.8
+   ],
+   "welcome": [
+    139.4,
+    50.2
+   ],
+   "counter": [
+    143.2,
+    41.6
+   ],
+   "quiet": [
+    155.0,
+    32.5
+   ],
+   "books": [
+    139.2,
+    43.2
+   ],
+   "display": [
+    134.7,
+    42.3
+   ],
+   "worktable": [
+    150.1,
+    31.0
+   ],
+   "clubs": [
+    151.6,
+    29.1
+   ],
+   "window": [
+    151.2,
+    47.3
+   ],
+   "meal": [
+    138.7,
+    33.2
+   ]
+  },
+  "Night": {
+   "avenue": [
+    30.3,
+    26.1
+   ],
+   "clock": [
+    22.4,
+    17.6
+   ],
+   "main": [
+    58.5,
+    42.7
+   ],
+   "time_square": [
+    30.0,
+    15.2
+   ],
+   "motto": [
+    35.4,
+    30.4
+   ],
+   "waterlight": [
+    24.6,
+    25.7
+   ],
+   "central": [
+    32.3,
+    26.5
+   ],
+   "cabins": [
+    39.1,
+    32.6
+   ],
+   "atrium": [
+    118.4,
+    57.4
+   ],
+   "commons": [
+    130.2,
+    46.3
+   ],
+   "workshop": [
+    131.3,
+    45.5
+   ],
+   "seminar": [
+    132.3,
+    46.6
+   ],
+   "dormitory": [
+    140.2,
+    47.7
+   ],
+   "canteen": [
+    130.4,
+    39.8
+   ],
+   "LIB": [
+    132.9,
+    43.0
+   ],
+   "PIN": [
+    140.3,
+    45.0
+   ],
+   "LIR": [
+    154.7,
+    44.1
+   ],
+   "DOR": [
+    118.4,
+    42.5
+   ],
+   "DIN": [
+    113.6,
+    34.4
+   ],
+   "raft": [
+    24.6,
+    24.7
+   ],
+   "swans": [
+    26.4,
+    19.0
+   ],
+   "fledglings": [
+    17.9,
+    18.8
+   ],
+   "ebikes": [
+    52.1,
+    36.2
+   ],
+   "bookhut": [
+    68.2,
+    56.2
+   ],
+   "picnic": [
+    32.8,
+    29.6
+   ],
+   "wavebench": [
+    104.9,
+    45.0
+   ],
+   "modeldesk": [
+    107.4,
+    42.5
+   ],
+   "roomtone": [
+    150.9,
+    45.7
+   ],
+   "teashop": [
+    130.8,
+    47.8
+   ],
+   "folio": [
+    131.1,
+    51.7
+   ],
+   "museum": [
+    54.1,
+    39.0
+   ],
+   "radios": [
+    36.7,
+    46.9
+   ],
+   "lakegallery": [
+    30.2,
+    25.0
+   ],
+   "leafcarpet": [
+    78.0,
+    26.3
+   ],
+   "sports": [
+    18.6,
+    18.1
+   ],
+   "arena": [
+    36.7,
+    29.6
+   ],
+   "stand": [
+    37.1,
+    13.3
+   ],
+   "training": [
+    39.3,
+    33.9
+   ],
+   "westwalk": [
+    25.0,
+    20.8
+   ],
+   "westrail": [
+    17.2,
+    17.1
+   ],
+   "westisland": [
+    19.3,
+    36.9
+   ],
+   "canal": [
+    15.1,
+    15.2
+   ],
+   "ginkgobridge": [
+    23.9,
+    21.7
+   ],
+   "parterre": [
+    72.2,
+    51.9
+   ],
+   "flagcourt": [
+    74.0,
+    47.7
+   ],
+   "dialdetail": [
+    46.6,
+    25.3
+   ],
+   "plazalights": [
+    35.8,
+    28.0
+   ],
+   "libfront": [
+    49.0,
+    47.5
+   ],
+   "libgarden": [
+    84.8,
+    56.7
+   ],
+   "egret": [
+    16.3,
+    16.5
+   ],
+   "lotus": [
+    15.3,
+    15.0
+   ],
+   "southtrack": [
+    37.7,
+    17.0
+   ],
+   "northtrack": [
+    30.5,
+    20.0
+   ],
+   "walkers": [
+    38.5,
+    31.6
+   ],
+   "cycles": [
+    34.9,
+    28.8
+   ],
+   "pathside": [
+    46.1,
+    35.4
+   ],
+   "football": [
+    70.2,
+    61.0
+   ],
+   "tennis": [
+    94.3,
+    74.7
+   ],
+   "east_crown": [
+    36.8,
+    20.0
+   ],
+   "east_dial": [
+    54.8,
+    47.6
+   ],
+   "east_bays": [
+    41.8,
+    28.2
+   ],
+   "east_quay": [
+    15.5,
+    18.9
+   ],
+   "willow": [
+    25.8,
+    22.3
+   ],
+   "boardwalk": [
+    46.5,
+    31.3
+   ],
+   "waterbirds": [
+    17.2,
+    16.7
+   ],
+   "promenade": [
+    33.4,
+    33.1
+   ],
+   "steps": [
+    85.1,
+    49.3
+   ],
+   "main_door": [
+    150.7,
+    46.5
+   ],
+   "arcade": [
+    60.0,
+    45.3
+   ],
+   "basin": [
+    62.8,
+    46.9
+   ],
+   "autumnpath": [
+    32.9,
+    26.3
+   ],
+   "bough": [
+    27.2,
+    18.6
+   ],
+   "hut": [
+    34.7,
+    38.1
+   ],
+   "welcome": [
+    59.9,
+    39.9
+   ],
+   "counter": [
+    132.1,
+    47.9
+   ],
+   "quiet": [
+    127.7,
+    37.0
+   ],
+   "books": [
+    151.0,
+    49.4
+   ],
+   "display": [
+    110.6,
+    39.4
+   ],
+   "worktable": [
+    124.1,
+    33.4
+   ],
+   "clubs": [
+    130.9,
+    37.8
+   ],
+   "window": [
+    136.7,
+    52.7
+   ],
+   "meal": [
+    102.0,
+    36.5
+   ]
+  }
+ }
+}

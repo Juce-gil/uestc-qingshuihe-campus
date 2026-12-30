@@ -34,15 +34,45 @@ int32 UQingViewport::Hit(const FVector2D& At)const
 void UQingViewport::Pick(int32 Id)
 {
     if(!Places.IsValidIndex(Id))return;
-    Index=Id;Offset=Index/7*7;
+    const int32 Rank=Results.IndexOfByKey(Id);
+    if(Rank<0)return;
+    ExpandedPin=INDEX_NONE;
+    Index=Id;Offset=Rank/RowsPerPage*RowsPerPage;
+    FocusMap();
     Focus=QingCmd::Place+Index;
 }
 
 void UQingViewport::Perform(int32 A)
 {
     namespace C=QingCmd;
-    if(A<0 || bWaiting)return;
-    if(A>=C::Pin){Pick(A-C::Pin);return;}
+    if(bWaiting)return;
+    const int32 PreviousPin=ExpandedPin;
+    ExpandedPin=INDEX_NONE;
+    if(A<0 || A==C::ClosePin)return;
+    if(A>=C::Pin)
+    {
+        const int32 At=A-C::Pin;
+        if(!Clusters.IsValidIndex(At) || !Clusters[At].Num())return;
+        const auto& Group=Clusters[At];
+        const int32 Selected=Group[0];
+        const bool bOpen=Group.Num()>1 && Zoom==5 && !Group.Contains(PreviousPin);
+        if(Group.Num()>1 && Zoom<5)
+        {
+            Zoom=FMath::Min(Zoom+2,5);SetCenter(Chart(Places[Selected].Position));
+        }
+        Pick(Selected);
+        if(bOpen)ExpandedPin=Selected;
+        return;
+    }
+    if(A>=C::Spot)
+    {
+        Pick(A-C::Spot);
+        return;
+    }
+    if(A>=C::Filter && A<C::Filter+FilterCount)
+    {
+        Zoom=0;SetCenter(FVector2D(.5,.5));BuildResults(A-C::Filter,false);return;
+    }
     if(A>=C::Place)
     {
         const int32 At=A-C::Place;
@@ -66,13 +96,42 @@ void UQingViewport::Perform(int32 A)
             }
             return;
         case C::Jump: if(Places.IsValidIndex(Index))Travel(Tone,bFlight,Index);return;
+        case C::Names: bShowNames=!bShowNames;return;
+        case C::Star: ToggleStar();return;
+        case C::Here:
+        case C::Chosen:
+        {
+            const bool bHere=A==C::Here;
+            if(bHere ? !BoundPawn.IsValid() : !Places.IsValidIndex(Index))return;
+            // A pending drag must not restore its old origin on the next tick.
+            bMapHeld=false;
+            bDragged=false;
+            Zoom=FMath::Max(DetailZoom,Zoom);
+            const FVector Target=bHere ? BoundPawn->GetActorLocation() : Places[Index].Position;
+            SetCenter(Chart(Target));
+            if(!bSaving)
+            {
+                UE_LOG(LogTemp,Display,TEXT("[Guide15] focus=%s zoom=%d center=%.6f,%.6f"),
+                    bHere?TEXT("here"):TEXT("selected"),1<<Zoom,MapCenter.X,MapCenter.Y);
+            }
+            return;
+        }
+        case C::Recenter: Zoom=0;SetCenter(FVector2D(.5,.5));return;
+        case C::ZoomIn:
+        case C::ZoomOut:
+        {
+            const bool bCenter=(Zoom==0 && A==C::ZoomIn && Places.IsValidIndex(Index));
+            ZoomChart(A==C::ZoomIn?1:-1,FVector2D(722.,372.));
+            if(bCenter)SetCenter(Chart(Places[Index].Position));
+        }
+            return;
         case C::Next:
         case C::Prev:
-            if(Places.Num()>0)
+            if(Results.Num()>0)
             {
-                const int32 End=(Places.Num()-1)/7*7;
-                const int32 NextStart=(A==C::Next?(Offset==End?0:Offset+7):(Offset==0?End:Offset-7));
-                Pick(NextStart);
+                const int32 End=(Results.Num()-1)/RowsPerPage*RowsPerPage;
+                const int32 NextStart=A==C::Next?(Offset==End?0:Offset+RowsPerPage):(Offset==0?End:Offset-RowsPerPage);
+                Pick(Results[NextStart]);
             }
             return;
         case C::Reset:
@@ -96,9 +155,10 @@ void UQingViewport::Perform(int32 A)
 
 void UQingViewport::AdjustFocus(int32 Step)
 {
-    if(Page==EQingPage::Guide && Places.Num())
+    if(Page==EQingPage::Guide && Results.Num())
     {
-        Pick((Index+Step+Places.Num())%Places.Num());return;
+        const int32 Rank=Results.IndexOfByKey(Index);
+        Pick(Results[(Rank+Step+Results.Num())%Results.Num()]);return;
     }
     if(Page==EQingPage::Prefs)
     {
@@ -133,6 +193,8 @@ bool UQingViewport::Navigate(FKey Key)
     const bool Shift=FSlateApplication::IsInitialized() && FSlateApplication::Get().GetModifierKeys().IsShiftDown();
     if(Key==EKeys::Escape || Key==EKeys::Gamepad_Special_Right)
     {
+        if(Page==EQingPage::Guide && ExpandedPin!=INDEX_NONE){ExpandedPin=INDEX_NONE;return true;}
+        if(bPhoto){SetPhoto(false);return true;}
         if(Page==EQingPage::Live)PageTo(EQingPage::Home);
         else if(Page==EQingPage::Home || bQuickMap)PageTo(EQingPage::Live);
         else PageTo(EQingPage::Home);
@@ -155,6 +217,34 @@ bool UQingViewport::Navigate(FKey Key)
     if(Page==EQingPage::Live)
     {
 
+        if(!Shift && Key==EKeys::P){SetPhoto(!bPhoto);return true;}
+        if(Key==EKeys::F9){TakePhoto();return true;}
+        if(bPhoto)
+        {
+            if(Key==EKeys::G){bGrid=!bGrid;return true;}
+            if(Key==EKeys::R){ZoomPhoto(PreviousFov-PhotoFov);return true;}
+            if(Key==EKeys::MouseScrollUp || Key==EKeys::Equals || Key==EKeys::Add){ZoomPhoto(-4);return true;}
+            if(Key==EKeys::MouseScrollDown || Key==EKeys::Hyphen || Key==EKeys::Subtract){ZoomPhoto(4);return true;}
+        }
+        if(Key==EKeys::BackSpace){ReturnView();return true;}
+        // Resolve bookmarked hotkeys in one place. This also preserves a return view
+        // and switches out of character flight for indoor destinations.
+        const FKey Digit[]={EKeys::Zero,EKeys::One,EKeys::Two,EKeys::Three,EKeys::Four,EKeys::Five,EKeys::Six,EKeys::Seven,EKeys::Eight,EKeys::Nine};
+        const FKey Pad[]={EKeys::NumPadOne,EKeys::NumPadTwo,EKeys::NumPadThree,EKeys::NumPadFour,EKeys::NumPadFive};
+        FString Alias;
+        for(int32 j=0;j<10;++j)if(Key==Digit[j])Alias=FString::FromInt(j);
+        if(!Shift)for(int32 j=0;j<5;++j)if(Key==Pad[j])Alias=FString::Printf(TEXT("小键盘 %d"),j+1);
+        if(Key==EKeys::Six && !Shift)Alias=TEXT("F1");
+        if(Key==EKeys::T || Key==EKeys::Y || Key==EKeys::U || Key==EKeys::I ||
+           (Shift && (Key==EKeys::P || Key==EKeys::H || Key==EKeys::O || Key==EKeys::J || Key==EKeys::G ||
+                      Key==EKeys::F1 || Key==EKeys::F2 || Key==EKeys::F3 || Key==EKeys::F4 || Key==EKeys::F5)))
+            Alias=Key.ToString();
+        if(!Alias.IsEmpty())
+        {
+            if(Shift)Alias=TEXT("Shift + ")+Alias;
+            const int32 Id=Places.IndexOfByPredicate([&](const auto& Spot){return Spot.Key==Alias;});
+            if(Id>=0){Travel(Tone,bFlight,Id);return true;}
+        }
         if(Shift)return false;
         if(Key==EKeys::Z || Key==EKeys::X || Key==EKeys::C ||
            Key==EKeys::End || Key==EKeys::PageUp || Key==EKeys::PageDown)
@@ -180,6 +270,32 @@ bool UQingViewport::Navigate(FKey Key)
         return false;
     }
     if(Key==EKeys::F9)return false;
+    if(Page==EQingPage::Guide)
+    {
+        namespace C=QingCmd;
+        if(Key==EKeys::Tab){Perform(C::Filter+(Category+(Shift?-1:1)+FilterCount)%FilterCount);return true;}
+        if(Key==EKeys::C){Perform(C::Here);return true;}
+        if(Key==EKeys::X){Perform(C::Chosen);return true;}
+        if(Key==EKeys::L){Perform(C::Names);return true;}
+        if(Key==EKeys::F){ToggleStar();return true;}
+        if(Key==EKeys::R){Perform(C::Recenter);return true;}
+        if(Key==EKeys::Equals || Key==EKeys::Add){Perform(C::ZoomIn);return true;}
+        if(Key==EKeys::Hyphen || Key==EKeys::Subtract){Perform(C::ZoomOut);return true;}
+        if(Key==EKeys::Enter || Key==EKeys::SpaceBar || Key==EKeys::Gamepad_FaceButton_Bottom){Perform(C::Jump);return true;}
+        const auto At=Pointer();
+        if(InPlan(At))
+        {
+            if(Key==EKeys::MouseScrollUp || Key==EKeys::MouseScrollDown)
+            {
+                ZoomChart(Key==EKeys::MouseScrollUp?1:-1,At);return true;
+            }
+            if(Key==EKeys::LeftMouseButton)
+            {
+                DragOrigin=MapCenter;DragStart=At;bMapHeld=true;bDragged=false;
+                return true;
+            }
+        }
+    }
     if(Key==EKeys::Up || Key==EKeys::Gamepad_DPad_Up)AdjustFocus(-1);
     else if(Key==EKeys::Down || Key==EKeys::Tab || Key==EKeys::Gamepad_DPad_Down)AdjustFocus(Key==EKeys::Tab && Shift?-1:1);
     else if(Key==EKeys::Left || Key==EKeys::Gamepad_DPad_Left)AdjustLine(-1);
@@ -194,6 +310,14 @@ bool UQingViewport::Navigate(FKey Key)
 
 bool UQingViewport::InputKey(const FInputKeyEventArgs& Event)
 {
+    if(Event.Event==IE_Released && Event.Key==EKeys::LeftMouseButton && bMapHeld)
+    {
+        MapMotion(Pointer());
+        bMapHeld=false;Held.Remove(Event.Key);
+        if(!bDragged && Page==EQingPage::Guide)Perform(Hit(DragStart));
+        bDragged=false;
+        return true;
+    }
     if(Event.Event==IE_Released && Held.Remove(Event.Key))return true;
     if(Event.Event==IE_Pressed || Event.Event==IE_DoubleClick)
     {
@@ -227,6 +351,9 @@ bool UQingViewport::InputAxis(FViewport* In,FInputDeviceId Device,FKey Key,float
 void UQingViewport::LogState()const
 {
     if(Crowd.IsValid())Crowd->Report();
+    UE_LOG(LogTemp,Display,TEXT("[Guide15] frame=%d cat=%d places=%d rank=%d rows=%d pins=%d zoom=%d stars=%d photo=%d grid=%d fov=%.1f expanded=%d center=%.9f,%.9f"),
+        TrialFrame,Category,Results.Num(),Results.IndexOfByKey(Index),Offset,Clusters.Num(),1<<Zoom,
+        Stars.Num(),int32(bPhoto),int32(bGrid),PhotoFov,ExpandedPin,MapCenter.X,MapCenter.Y);
     const UWorld* W=GetWorld();
     const APlayerController* PC=W?W->GetFirstPlayerController():nullptr;
     UE_LOG(LogTemp,Display,TEXT("[QingTest] frame=%d page=%d pause=%d cursor=%d focus=%d pos=%s mode=%d scene=%d speed=%d quality=%d visitors=%d hints=%d look=%d invert=%d brightness=%d index=%d map=%d buttons=%d"),
@@ -251,6 +378,20 @@ void UQingViewport::Trial()
         {
             TArray<FString> V;Op.ParseIntoArray(V,TEXT("_"));
             if(V.Num()==3)Perform(Hit(FVector2D(FCString::Atof(*V[1]),FCString::Atof(*V[2]))));
+        }
+        else if((Op.StartsWith(TEXT("pan_")) || Op.StartsWith(TEXT("drag_"))) && Page==EQingPage::Guide)
+        {
+            TArray<FString> V;Op.ParseIntoArray(V,TEXT("_"));
+            if(V.Num()==3)
+            {
+                DragStart=FVector2D(722,372);DragOrigin=MapCenter;bMapHeld=true;
+                MapMotion(DragStart+FVector2D(FCString::Atof(*V[1]),FCString::Atof(*V[2])));
+                if(V[0]==TEXT("pan"))
+                {
+                    bMapHeld=false;
+                    bDragged=false;
+                }
+            }
         }
         else if(Op.StartsWith(TEXT("go_")))
         {
